@@ -190,3 +190,39 @@
     return false; }
   var iv = setInterval(function () { if (go() || ++n > 40) clearInterval(iv); }, 500);
 })();
+
+/* Nexus Terminal · chat de atención al cliente (ES/EN). Respuestas fijas con datos reales de la web; lo que no sabe lo pasa por correo a contacto@. */
+(function () {
+var EN = (document.documentElement.lang || '').slice(0, 2) === 'en', M = 'contacto@nexusterminalalerts.com';
+var T = EN ? { open: 'Help', title: 'Customer support', hi: 'Hi! Ask me about plans, prices, alerts or how Nexus works.', ph: 'Write your question', send: 'Send', un: 'I am not sure about that one. Write to us and a person will answer you:', ch: ['Plans and price', 'Cancel or refund', 'Is it live?', 'Telegram alerts', 'Is it financial advice?'] } : { open: 'Ayuda', title: 'Atención al cliente', hi: '¡Hola! Pregúntame por los planes, el precio, los avisos o cómo funciona Nexus.', ph: 'Escribe tu pregunta', send: 'Enviar', un: 'No estoy seguro de esa respuesta. Escríbenos y una persona te contestará:', ch: ['Planes y precio', 'Darme de baja o devolución', '¿Es en directo?', 'Avisos de Telegram', '¿Es asesoramiento financiero?'] };
+var K = EN ? [
+[/price|cost|pro\b|plan|subscri|pay|free/i, 'Nexus Terminal has a Free plan (€0) and a Pro plan (€5/month). You can see both in the Plans section on the home page. Pro is being switched on step by step: if you subscribe now, your subscription is registered and you get each perk as soon as it opens.'],
+[/cancel|refund|return|unsubscribe|money back/i, 'To cancel or ask for a refund, write to ' + M + '. We review it and answer by email.'],
+[/live|real.?time|delay|update|when|last close/i, 'The data is from the last market close, not live. The robot runs every early morning.'],
+[/telegram|alert|notif/i, 'The Telegram channel is free and sends the day forecasts every morning. You need a free account to join. Personal Telegram alerts based on your plan are coming soon.'],
+[/advice|advis|guarant|profit|return|money|invest|reliab|accura/i, 'Nexus Terminal is automatic technical analysis for information only. It is not financial advice and it does not promise returns: so far we have not shown that the signals beat the market, and we measure it in public in the Signal history.'],
+[/account|sign|log.?in|password|register/i, 'Create your free account with the Sign in button at the top (Google or email). If you forgot your password, use "I forgot my password" in that window.'],
+[/how|work|signal|method/i, 'Every day we analyze thousands of stocks, crypto and forex pairs, log each signal with its date and measure what the price did afterwards. See How it works and Signal history.']
+] : [
+[/precio|cuesta|cuánto|cuanto|pro\b|plan|suscri|pagar|gratis/i, 'Nexus Terminal tiene un plan Gratis (0 €) y un plan Pro de 5 €/mes. Los verás en la sección Planes de la portada. Pro se está activando paso a paso: si te suscribes ahora, tu suscripción queda registrada y tendrás cada ventaja en cuanto se abra.'],
+[/cancel|baja|reembols|devol|dinero/i, 'Para darte de baja o pedir una devolución escribe a ' + M + '. Lo revisamos y te respondemos por correo.'],
+[/directo|tiempo real|en vivo|retraso|actualiza|cuándo|cuando|cierre/i, 'Los datos son del último cierre, no en directo. El robot se ejecuta cada madrugada.'],
+[/telegram|aviso|alerta|notific/i, 'El canal de Telegram es gratis y envía cada mañana los pronósticos del día. Para entrar necesitas una cuenta gratuita. Los avisos personales por Telegram según tu plan llegarán muy pronto.'],
+[/asesor|garant|ganar|ganancia|rentab|consejo|invertir|fiab|acierto/i, 'Nexus Terminal es análisis técnico automático con fines informativos. No es asesoramiento financiero ni promete rentabilidad: por ahora no hemos demostrado que las señales superen al mercado, y lo medimos en público en el Histórico de señales.'],
+[/cuenta|registr|entrar|contraseña|sesión/i, 'Crea tu cuenta gratis con el botón Entrar de arriba (Google o correo). Si olvidaste la contraseña, usa «He olvidado mi contraseña» en esa ventana.'],
+[/cómo|como|funciona|señal|metodo|método/i, 'Cada día analizamos miles de acciones, cripto y pares de divisas, registramos cada señal con su fecha y medimos qué hizo el precio después. Mira Cómo funciona y el Histórico de señales.']
+];
+var css = document.createElement('style');
+css.textContent = '.ntC{position:fixed;right:18px;bottom:18px;z-index:950;font:14px/1.45 system-ui,Arial,sans-serif}.ntC>button{background:#d4af37;color:#1a1405;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}.ntCp{position:absolute;right:0;bottom:52px;width:min(340px,92vw);background:var(--surface,#12151c);color:var(--text,#eceef2);border:1px solid var(--border,#242a36);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.45);overflow:hidden}.ntCh{background:#d4af37;color:#1a1405;font-weight:700;padding:10px 14px}.ntCm{max-height:260px;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}.ntCm div{padding:8px 11px;border-radius:12px;max-width:88%}.ntCm .b{background:var(--surface2,#181c25);align-self:flex-start}.ntCm .u{background:rgba(212,175,55,.22);align-self:flex-end}.ntCq{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}.ntCq button{font:inherit;font-size:.78rem;background:transparent;color:inherit;border:1px solid var(--border,#242a36);border-radius:999px;padding:4px 10px;cursor:pointer}.ntCf{display:flex;gap:6px;padding:10px;border-top:1px solid var(--border,#242a36)}.ntCf input{flex:1;min-width:0;padding:8px;border-radius:8px;border:1px solid var(--border,#242a36);background:transparent;color:inherit;font:inherit}.ntCf button{background:#d4af37;color:#1a1405;border:0;border-radius:8px;padding:8px 12px;font-weight:700;cursor:pointer}';
+document.head.appendChild(css);
+var box = document.createElement('div'); box.className = 'ntC';
+box.innerHTML = '<div class="ntCp" hidden><div class="ntCh">' + T.title + '</div><div class="ntCm"></div><div class="ntCq"></div><form class="ntCf"><input type="text" aria-label="' + T.ph + '" placeholder="' + T.ph + '"><button type="submit">' + T.send + '</button></form></div><button type="button">💬 ' + T.open + '</button>';
+document.body.appendChild(box);
+var p = box.querySelector('.ntCp'), m = box.querySelector('.ntCm'), q = box.querySelector('.ntCq'), f = box.querySelector('form'), i = box.querySelector('input');
+function say(t, c, mail) { var d = document.createElement('div'); d.className = c; d.textContent = t; if (mail) { d.appendChild(document.createTextNode(' ')); var a = document.createElement('a'); a.href = 'mailto:' + M; a.textContent = M; a.style.color = 'inherit'; a.style.fontWeight = '700'; d.appendChild(a); } m.appendChild(d); m.scrollTop = m.scrollHeight; }
+function ask(t) { t = (t || '').trim(); if (!t) return; say(t, 'u'); for (var k = 0; k < K.length; k++) if (K[k][0].test(t)) { say(K[k][1], 'b'); return; } say(T.un, 'b', true); }
+say(T.hi, 'b');
+T.ch.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.onclick = function () { ask(c); }; q.appendChild(b); });
+box.querySelector('.ntC>button').onclick = function () { p.hidden = !p.hidden; if (!p.hidden) i.focus(); };
+f.onsubmit = function (e) { e.preventDefault(); ask(i.value); i.value = ''; };
+})();
