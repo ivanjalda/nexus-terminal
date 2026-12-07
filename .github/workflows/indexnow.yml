@@ -1,0 +1,32 @@
+name: Aviso a Bing (IndexNow)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '29 9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  bing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pruebas en seco
+        run: node --test tests/indexnow.test.mjs
+      - name: Avisar a Bing de las páginas nuevas (gratis y sin cuenta)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
+      - name: Guardar lo enviado
+        run: |
+          git config user.name "nexus-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/indexnow.json || true
+          git commit -m "Aviso a Bing (IndexNow)" || echo "sin cambios"
+          git pull --rebase || true
+          git push || true
