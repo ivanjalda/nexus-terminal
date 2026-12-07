@@ -151,6 +151,7 @@ table.az2{width:100%;border-collapse:collapse;font-size:.85rem;min-width:640px}
 .eqcard .kick{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px;} .eqcard h3{margin:0 0 6px;font-size:1.25rem;font-family:Georgia,'Times New Roman',serif;} .eqcard p{margin:0;color:var(--muted);font-size:.93rem;max-width:62ch;}
 .eqfoot{margin-top:10px;font-size:.85rem;} .eqfoot a{color:var(--gold2,#b8860b);font-weight:600;}
 a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:help;} a.gl:hover{color:var(--blue,#0071e3);}
+@media (max-width:900px){header{flex-wrap:wrap;gap:8px 16px;} header > div[style*="gap"]{gap:6px 14px !important;flex-wrap:wrap;} .updated{width:100%;}}
 </style>
 </head>
 <body>
@@ -683,5 +684,6 @@ window.addEventListener('resize', () => { if(VIEW === 'map') renderOv(); });
   new MutationObserver(() => lk(ab)).observe(ab, {childList:true, subtree:true}); lk(ab);
 })();
 </script>
-<script src="../cuenta-config.js"></script><script src="../cuenta.js"></script></body>
+<script src="../cuenta-config.js"></script><script src="../cuenta.js"></script><script src="/idioma.js" defer></script>
+</body>
 </html>
