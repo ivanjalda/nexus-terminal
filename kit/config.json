@@ -1,0 +1,42 @@
+{
+ "negocio": "Nexus Terminal",
+ "web": "https://nexusterminalalerts.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "fuente_publicaciones": "kit/publicaciones_nexus.json",
+ "minimo_muestras": 3,
+ "meta_version": "v21.0",
+ "metricas_facebook": [
+  "post_impressions_unique",
+  "post_clicks"
+ ],
+ "json_vigilados": [
+  "data/signals.json",
+  "data/signals_mundo.json",
+  "noticias.json",
+  "prediccion.json",
+  "results.json",
+  "results_mundo.json",
+  "mercado_hoy.json",
+  "motor2.json",
+  "motor2_registro.json",
+  "academia.json",
+  "barra.json",
+  "cadena.json",
+  "calendario.json",
+  "verificacion.json"
+ ],
+ "urls_clave": [
+  "https://nexusterminalalerts.com/",
+  "https://nexusterminalalerts.com/historico.html",
+  "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html",
+  "https://nexusterminalalerts.com/herramientas.html"
+ ],
+ "competencia": [
+  "https://www.tradingview.com/",
+  "https://finviz.com/",
+  "https://stockanalysis.com/"
+ ]
+}
