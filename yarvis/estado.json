@@ -3,12 +3,12 @@
  "repo": "nexus-terminal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:24+00:00",
+ "actualizado": "2026-12-07T02:30:38+00:00",
  "dominio": "nexusterminalalerts.com",
  "web": {
   "responde": true,
   "codigo": 200,
-  "boton_cobro_en_portada": false,
+  "boton_cobro_en_portada": true,
   "redes_enlazadas": {
    "instagram": false,
    "facebook": false,
@@ -43,16 +43,17 @@
  "ejecuciones": {
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T17:55:57Z",
+   "fecha": "2026-12-07T00:17:01Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:31Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "cobro",
-   "texto": "Falta un sistema de cobro"
-  },
   {
    "codigo": "meta",
    "texto": "Falta publicación automática en Instagram y Facebook"
