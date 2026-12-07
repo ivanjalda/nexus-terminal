@@ -1,0 +1,74 @@
+name: Kit de motores
+
+# Mantenimiento y reparacion, mejora con la competencia, publicacion con veto de 2 h, viralidad,
+# analitica, suscriptores y prediccion semanal. Sin secretos, cada motor se queda en seco por si solo.
+# A mano: "Run workflow" (por defecto en seco, no envia nada).
+on:
+  workflow_dispatch:
+    inputs:
+      motor:
+        description: "Motor a probar"
+        required: true
+        default: mantenimiento
+        type: choice
+        options: [mantenimiento, competencia, preparar, salir, viralidad, analitica, suscriptores, predicciones]
+      seco:
+        description: "En seco (no envia nada a internet)"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "20 5 * * *"
+    - cron: "5 8 * * *"
+    - cron: "35 * * * *"
+    - cron: "0 8 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kit-motores
+  cancel-in-progress: false
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - name: Pruebas en seco
+        run: python3 kit/test_kit.py
+      - name: Ejecutar motores
+        env:
+          EVENTO: ${{ github.event.schedule }}
+          MOTOR: ${{ inputs.motor }}
+          SECO: ${{ inputs.seco }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_OWNER: ${{ secrets.TELEGRAM_CHAT_OWNER }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          ANALITICA_URL: ${{ secrets.ANALITICA_URL }}
+          ANALITICA_TOKEN: ${{ secrets.ANALITICA_TOKEN }}
+          SUSCRIPTORES_URL: ${{ secrets.SUSCRIPTORES_URL }}
+          SUSCRIPTORES_TOKEN: ${{ secrets.SUSCRIPTORES_TOKEN }}
+        run: |
+          S=""; [ "$SECO" = "true" ] && S="--seco"
+          case "$EVENTO" in
+            "20 5 * * *") L="mantenimiento competencia analitica suscriptores viralidad" ;;
+            "5 8 * * *") L="preparar" ;;
+            "35 * * * *") L="salir" ;;
+            "0 8 * * 1") L="predicciones" ;;
+            *) L="$MOTOR" ;;
+          esac
+          for m in $L; do python3 kit/motores.py $m $S || echo "::warning::motor $m termino con aviso"; done
+      - name: Guardar resultados
+        if: ${{ inputs.seco != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "Kit de motores: estado del dia"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1
