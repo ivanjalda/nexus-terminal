@@ -12,5 +12,9 @@ Un solo archivo, "kit/motores.py", con 8 motores. Cada negocio tiene su propia "
 | suscriptores | Guarda el recuento gratis/Premium (no toca precios ni pagos) | SUSCRIPTORES_URL, SUSCRIPTORES_TOKEN |
 | predicciones | Lunes: resumen y previsión de la semana siguiente; con menos de 3 semanas reales no inventa nada | datos de analítica |
 
+| calidad_datos | Revisa las señales publicadas: ids repetidos, precios raros, fechas al revés, datos viejos | nada |
+| aciertos_indicador | Con señales ya cerradas, mide el acierto por tramo de RSI y de fuerza de tendencia; con pocas muestras no afirma nada | nada |
+| selector_matinal | Elige unos 40 activos con las señales más fuertes y 40 de control al azar, sin resultado, para compararlos al cerrar | nada |
+
 Analítica con consentimiento: "web/analitica.js" (aviso ES/EN, Aceptar/Rechazar iguales) y "web/analitica_worker.js" (colector que solo cuenta, sin IP). Sin colector configurado no se muestra aviso ni se envía nada.
 Pruebas: "python3 kit/test_kit.py" (datos de ejemplo, en carpeta temporal).

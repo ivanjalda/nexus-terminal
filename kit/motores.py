@@ -2,7 +2,7 @@
 """Kit de motores de Community16 (un negocio = un repositorio; la config esta en kit/config.json).
 
 Uso:  python3 kit/motores.py <motor> [--seco]
-Motores: mantenimiento, competencia, preparar, salir, viralidad, analitica, suscriptores, predicciones
+Motores: mantenimiento, competencia, preparar, salir, viralidad, analitica, suscriptores, predicciones, calidad_datos, aciertos_indicador, selector_matinal
 
 --seco  = no envia nada a internet (ni Telegram, ni Meta, ni lecturas externas); solo calcula y muestra.
 Sin secretos configurados, cada motor se queda en seco por si solo y lo dice en su salida.
@@ -449,8 +449,138 @@ def predicciones():
     return 0
 
 
+# ---------------------------------------------------------------- 8) motores propios de Nexus (solo calculan con datos ya publicados)
+def rendimiento(x):
+    """Rendimiento % de una senal cerrada (largo: sube gana; corto: baja gana). None si faltan datos."""
+    try:
+        e, f = float(x["entryPrice"]), float(x["exitPrice"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    if e <= 0 or f <= 0:
+        return None
+    r = (f / e - 1) * 100
+    return r if x.get("verdict") == "long" else -r
+
+
+def todas_senales():
+    out = []
+    for p in ("data/signals.json", "data/signals_mundo.json"):
+        d = leer(p, []) or []
+        if isinstance(d, list):
+            out += [x for x in d if isinstance(x, dict)]
+    return out
+
+
+def calidad_datos():
+    """Revisa que los datos publicados no tengan errores (precios raros, fechas al reves, repetidos, datos viejos)."""
+    problemas, ids, n = [], set(), 0
+    for x in todas_senales():
+        n += 1
+        i = x.get("id")
+        if i in ids:
+            problemas.append({"id": i, "fallo": "id repetido"})
+        ids.add(i)
+        if x.get("status") == "closed":
+            r = rendimiento(x)
+            if r is None:
+                problemas.append({"id": i, "fallo": "cerrada sin precios validos"})
+            elif abs(r) > 60:
+                problemas.append({"id": i, "fallo": "rendimiento extremo (%.0f %%): revisar precio o split" % r})
+            if x.get("entryDate") and x.get("exitDate") and x["exitDate"] < x["entryDate"]:
+                problemas.append({"id": i, "fallo": "salida antes que entrada"})
+    viejos = []
+    for arch in ("results.json", "results_mundo.json"):
+        d = leer(arch, {}) or {}
+        for mercado, v in (d.items() if isinstance(d, dict) else []):
+            f = (v or {}).get("dataDate") if isinstance(v, dict) else None
+            if f:
+                try:
+                    dias = (AHORA().date() - dt.date.fromisoformat(f)).days
+                except ValueError:
+                    dias = None
+                if dias is not None and dias > 4:
+                    viejos.append({"archivo": arch, "mercado": mercado, "dias": dias})
+    out = {"fecha": AHORA().date().isoformat(), "senales_revisadas": n, "problemas": len(problemas),
+           "ejemplos": problemas[:20], "datos_viejos": viejos}
+    guardar("data/calidad_datos.json", out)
+    print("calidad_datos: %d senales, %d problemas, %d fuentes con datos viejos" % (n, len(problemas), len(viejos)))
+    if (problemas or viejos) and n:
+        telegram("%s: control de calidad de datos. %d problemas en %d senales; %d fuentes con datos de mas de 4 dias." % (
+            NEG, len(problemas), n, len(viejos)))
+    return 0
+
+
+def tramo(v, cortes):
+    for c in cortes:
+        if v < c:
+            return "<%g" % c
+    return ">=%g" % cortes[-1]
+
+
+def aciertos_indicador():
+    """Mide, con senales YA cerradas, cuanto acierta cada tramo de RSI y de fuerza de tendencia. Sin muestras suficientes no afirma nada."""
+    minimo = int(CFG.get("minimo_muestras_indicador", 30))
+    grupos = {}
+    for x in todas_senales():
+        if x.get("status") != "closed":
+            continue
+        r = rendimiento(x)
+        if r is None:
+            continue
+        for nombre, valor, cortes in (("rsi", x.get("rsi"), (40, 50, 60, 70)), ("fuerza_tendencia", x.get("trendStrength"), (2, 5, 10, 20))):
+            if isinstance(valor, (int, float)):
+                grupos.setdefault((nombre, x.get("verdict"), tramo(valor, cortes)), []).append(r)
+    tabla = []
+    for (ind, ver, tr), rs in sorted(grupos.items()):
+        fila = {"indicador": ind, "senal": ver, "tramo": tr, "cerradas": len(rs)}
+        if len(rs) >= minimo:
+            fila["aciertos_pct"] = round(100.0 * sum(1 for r in rs if r > 0) / len(rs), 1)
+            fila["rendimiento_medio_pct"] = round(sum(rs) / len(rs), 2)
+        else:
+            fila["nota"] = "pocas muestras (minimo %d): no se afirma nada" % minimo
+        tabla.append(fila)
+    out = {"fecha": AHORA().date().isoformat(), "minimo_muestras": minimo, "tabla": tabla,
+           "aviso": "Resultado pasado de senales cerradas; no garantiza resultados futuros."}
+    guardar("data/aciertos_indicador.json", out)
+    print("aciertos_indicador: %d tramos, %d con muestras suficientes" % (len(tabla), sum(1 for f in tabla if "aciertos_pct" in f)))
+    return 0
+
+
+def selector_matinal():
+    """Cada manana elige unos 40 activos con las senales mas fuertes y, aparte, un grupo de control al azar (misma semilla del dia,
+    reproducible). Los apunta SIN resultado: cuando cierren se compara el grupo del motor contra el azar."""
+    n = int(CFG.get("selector_tamano", 40))
+    hoy = AHORA().date().isoformat()
+    res = leer("results.json", {}) or {}
+    pool = []
+    for mercado in ("stocks", "crypto", "fx"):
+        for x in (res.get(mercado, {}) or {}).get("all", []) or []:
+            if isinstance(x, dict) and x.get("symbol"):
+                pool.append(x)
+    hist = leer("data/selector_matinal.json", {"dias": {}}) or {"dias": {}}
+    if not pool:
+        print("selector_matinal: sin datos del escaner hoy; no elige nada")
+        return 0
+    con_senal = sorted([x for x in pool if x.get("verdict") in ("long", "short")],
+                       key=lambda x: -abs(x.get("trendStrength") or 0))[:n]
+    elegidos = {(x["market"], x["symbol"]) for x in con_senal}
+    resto = sorted([x for x in pool if (x["market"], x["symbol"]) not in elegidos], key=lambda x: (x["market"], x["symbol"]))
+    import random
+    azar = random.Random(hoy).sample(resto, min(n, len(resto)))
+
+    def fila(x):
+        return {"mercado": x["market"], "simbolo": x["symbol"], "precio": x.get("price"), "senal": x.get("verdict")}
+    hist["dias"][hoy] = {"motor": [fila(x) for x in con_senal], "control_azar": [fila(x) for x in azar]}
+    for d in sorted(hist["dias"])[:-60]:
+        del hist["dias"][d]
+    guardar("data/selector_matinal.json", hist)
+    print("selector_matinal: %d elegidos por el motor y %d de control al azar (%s)" % (len(con_senal), len(azar), hoy))
+    return 0
+
+
 MOTORES = {"mantenimiento": mantenimiento, "competencia": competencia, "preparar": preparar, "salir": salir,
-           "viralidad": viralidad, "analitica": analitica, "suscriptores": suscriptores, "predicciones": predicciones}
+           "viralidad": viralidad, "analitica": analitica, "suscriptores": suscriptores, "predicciones": predicciones,
+           "calidad_datos": calidad_datos, "aciertos_indicador": aciertos_indicador, "selector_matinal": selector_matinal}
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]

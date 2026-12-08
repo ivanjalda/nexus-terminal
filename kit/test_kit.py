@@ -85,6 +85,22 @@ def main():
         # 6) motores sin origen autorizado se quedan en seco
         for m in ("analitica", "suscriptores"):
             assert "en seco" in run(t, m)
+        # 7) motores propios de Nexus (datos de EJEMPLO)
+        sen = [{"id": "a", "market": "stocks", "symbol": "AA", "verdict": "long", "status": "closed", "entryPrice": 10, "exitPrice": 11, "entryDate": "2026-01-01", "exitDate": "2026-01-05", "rsi": 55, "trendStrength": 3},
+               {"id": "a", "market": "stocks", "symbol": "BB", "verdict": "short", "status": "closed", "entryPrice": 10, "exitPrice": 0, "entryDate": "2026-01-05", "exitDate": "2026-01-01", "rsi": 65, "trendStrength": 8}]
+        w(t, "data/signals.json", sen)
+        run(t, "calidad_datos")
+        q = r(t, "data/calidad_datos.json")
+        assert q["senales_revisadas"] == 2 and q["problemas"] >= 2, q
+        run(t, "aciertos_indicador")
+        tb = r(t, "data/aciertos_indicador.json")["tabla"]
+        assert tb and all("aciertos_pct" not in f for f in tb), tb  # pocas muestras: no afirma nada
+        w(t, "results.json", {"stocks": {"all": [{"symbol": "S%d" % i, "market": "stocks", "price": 1, "verdict": "long" if i < 5 else "neutral", "trendStrength": i} for i in range(30)]}})
+        w(t, "kit/config.json", {"negocio": "Prueba", "web": "https://ejemplo.test", "json_vigilados": [], "selector_tamano": 5})
+        run(t, "selector_matinal")
+        d = list(r(t, "data/selector_matinal.json")["dias"].values())[0]
+        assert len(d["motor"]) == 5 and len(d["control_azar"]) == 5
+        assert not ({x["simbolo"] for x in d["motor"]} & {x["simbolo"] for x in d["control_azar"]})
     print("PRUEBAS DEL KIT: TODO OK")
 
 

@@ -11,7 +11,7 @@ on:
         required: true
         default: mantenimiento
         type: choice
-        options: [mantenimiento, competencia, preparar, salir, viralidad, analitica, suscriptores, predicciones]
+        options: [mantenimiento, competencia, preparar, salir, viralidad, analitica, suscriptores, predicciones, calidad_datos, aciertos_indicador, selector_matinal]
       seco:
         description: "En seco (no envia nada a internet)"
         type: boolean
@@ -55,7 +55,7 @@ jobs:
         run: |
           S=""; [ "$SECO" = "true" ] && S="--seco"
           case "$EVENTO" in
-            "20 5 * * *") L="mantenimiento competencia analitica suscriptores viralidad" ;;
+            "20 5 * * *") L="mantenimiento competencia analitica suscriptores viralidad calidad_datos aciertos_indicador selector_matinal" ;;
             "5 8 * * *") L="preparar" ;;
             "35 * * * *") L="salir" ;;
             "0 8 * * 1") L="predicciones" ;;
