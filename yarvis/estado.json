@@ -3,7 +3,7 @@
  "repo": "nexus-terminal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:10:26+00:00",
+ "actualizado": "2026-12-08T04:20:16+00:00",
  "dominio": "nexusterminalalerts.com",
  "web": {
   "responde": true,
@@ -21,7 +21,7 @@
  },
  "canales": {
   "stripe": false,
-  "meta": false,
+  "meta": true,
   "threads": false,
   "tiktok": false,
   "youtube": false,
@@ -30,7 +30,7 @@
   "amazon": false,
   "google_merchant": false,
   "correo": false,
-  "telegram": false
+  "telegram": true
  },
  "automatizaciones": {
   "director-yarvis.yml": [
@@ -39,28 +39,43 @@
   "indexnow.yml": [
    "29 9 * * *"
   ],
+  "kit-motores.yml": [
+   "20 5 * * *",
+   "5 8 * * *",
+   "35 * * * *",
+   "0 8 * * 1"
+  ],
   "noticias.yml": [
    "17 */3 * * *"
+  ],
+  "tesoreria.yml": [
+   "17 22 * * *"
   ]
  },
  "ejecuciones": {
+  "indexnow.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T23:05:56Z",
+   "fallos_recientes": 0
+  },
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T08:35:23Z",
+   "fecha": "2026-12-07T22:55:40Z",
+   "fallos_recientes": 0
+  },
+  "tesoreria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T18:19:39Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T02:30:45Z",
+   "fecha": "2026-12-07T13:10:34Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "meta",
-   "texto": "Falta publicación automática en Instagram y Facebook"
-  },
   {
    "codigo": "tiktok",
    "texto": "Falta publicación automática en TikTok"
