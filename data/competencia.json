@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-08",
+ "fuentes": "solo paginas publicas",
+ "https://www.tradingview.com/": {
+  "titulo": "TradingView — Track All Markets",
+  "descripcion": "Where the world charts, chats, and trades markets. We&#39;re a supercharged super-charting platform and social network for traders and investors. Free to sign up.",
+  "h1": 1,
+  "json_ld": true,
+  "faq": false,
+  "hreflang": 20,
+  "idiomas_visibles": 18
+ },
+ "https://finviz.com/": {
+  "titulo": "Finviz - Stock Screener",
+  "descripcion": "Stock screener for investors and traders, financial visualizations.",
+  "h1": 0,
+  "json_ld": false,
+  "faq": false,
+  "hreflang": 0,
+  "idiomas_visibles": 1
+ },
+ "https://stockanalysis.com/": {
+  "titulo": "StockAnalysis.com - Free Online Stock Information for Investors",
+  "descripcion": "Analyze over 150,000 global stocks and funds, including stock prices, detailed financial data, statistics, charts and more.",
+  "h1": 1,
+  "json_ld": true,
+  "faq": false,
+  "hreflang": 0,
+  "idiomas_visibles": 1
+ }
+}
