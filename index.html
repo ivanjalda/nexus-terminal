@@ -266,7 +266,7 @@ a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cu
 </head>
 <body>
 <header>
-  <a class="brand" href="./"><img src="logo.png" alt="Nexus Terminal" onerror="this.style.display='none'">Nexus <span>Terminal</span></a>
+  <a class="brand" href="./"><img src="logo.png" alt="Nexus Terminal" width="34" height="34" onerror="this.style.display='none'">Nexus <span>Terminal</span></a>
   <nav>
     <a href="./" style="color:var(--gold2)">Inicio</a>
     <a href="escaner.html">Escáner</a>
@@ -574,14 +574,14 @@ load();
     if(prod && prod.i){
       const pr = (typeof prod.p === 'number' && prod.p > 0) ? '<div class="adp">' + esc(NT_AD.from) + ' $' + prod.p.toFixed(2) + ' USD</div>' : '';
       return '<a class="adc has" href="' + esc(safe(prod.u)) + '" target="_blank" rel="sponsored noopener">' + head +
-        '<div class="adrow"><img class="adimg" src="' + esc(prod.i) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' +
+        '<div class="adrow"><img class="adimg" src="' + esc(prod.i) + '" alt="" width="104" height="58" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' +
         '<div class="adtx"><div class="adk">' + esc(a.k) + '</div><div class="adh">' + esc(prod.t) + '</div>' + pr + '<span class="btn gold">' + esc(a.b) + '</span></div></div>' + fine + '</a>';
     }
     return '<a class="adc" href="' + esc(a.u) + '" target="_blank" rel="sponsored noopener">' + head + '<div class="adk">' + esc(a.k) + '</div><div class="adh">' + esc(a.h) + '</div><p>' + esc(a.p) + '</p><span class="btn gold">' + esc(a.b) + '</span>' + fine + '</a>';
   }
   function card(n, idx){
     const ok = n.i && /^https:\/\//i.test(n.i);
-    const img = ok ? '<div class="ni-img"><img src="' + esc(n.i) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' : '';
+    const img = ok ? '<div class="ni-img"><img src="' + esc(n.i) + '" alt="" width="160" height="90" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>' : '';
     const big = ok && idx < 2;
     const meta = '<div class="nm"><b>' + esc(n.s) + '</b> · ' + esc(ago(n.d)) + '</div><div class="nt">' + esc(n.t) + '</div>';
     return '<a class="ni ' + (big ? 'big' : 'sm') + '" href="' + esc(safe(n.u)) + '" target="_blank" rel="noopener nofollow">' + img + '<div class="nb">' + meta + '</div></a>';
