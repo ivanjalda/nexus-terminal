@@ -269,6 +269,41 @@ a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cu
     <p class="trust">✓ Results tracked in public, good and bad · ✓ No promises of returns · ✓ Community16 LLC (New Mexico, USA) · <a href="#estado">See the data status →</a></p>
   </section>
 
+  <h2 id="hoy">3 signals from the latest close, free</h2>
+  <style>.nx3{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.nx3 a.card{display:block;text-decoration:none;color:inherit}.nx3 .sym{font-size:1.5rem;font-weight:700;letter-spacing:.02em}.nx3 .tag{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;color:var(--green);background:rgba(53,201,138,.12);margin-left:8px;vertical-align:middle}.nx3 .row{display:flex;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--muted);margin-top:6px}.nx3 .row b{color:var(--text)}.nx3 .row span{color:var(--muted)}.nx3 .go{margin-top:12px;color:var(--gold);font-weight:600;font-size:.9rem}.nx3 a.card:hover{border-color:var(--gold)}</style>
+  <div class="grid3 nx3" id="top3"><div class="note">Loading…</div></div>
+  <div class="note" id="top3n"></div>
+  <div class="btns" style="margin-top:12px"><a class="btn gold" href="escaner.html">See every signal in the scanner</a><a class="btn ghost" href="#planes">Full scanner and alerts with Pro · €5/month</a></div>
+  <script>(function(){
+    var T={sub:'The 3 US stocks with the strongest uptrend in the scanner, out of {n} bullish candidates. This is what the data from the {d} close says, not a buy recommendation.',none:'No bullish stock signals today.',up:'Bullish',rsi:'RSI',hi:'To the 20-session high',hz:'Indicative horizon',go:'Analyze {s} →',vol:'⚠ Very high volatility ({p}% a day)'};
+    var HZ={"sesiones": "sessions"};
+    function e(x){return String(x).replace(/[&<>"']/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]})}
+    function n(x,d){return Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+    fetch('../results.json').then(function(r){return r.json()}).then(function(D){
+      var st=D&&D.stocks||{}, L=(st.longs||[]).slice(0,3), box=document.getElementById('top3');
+      if(!L.length){box.innerHTML='<div class="note">'+T.none+'</div>';return}
+      var hz=function(h){h=String(h||'');for(var k in HZ)h=h.replace(k,HZ[k]);return h};
+      box.innerHTML=L.map(function(s){var sym=String(s.symbol).replace(/^[A-Z]:/,'');
+        return '<a class="panel card" href="escaner.html?s='+encodeURIComponent(sym)+'"><div><span class="sym">'+e(sym)+'</span><span class="tag">'+T.up+'</span></div>'+
+        '<div class="row"><span>Closing price</span><b>$'+n(s.price,2)+'</b></div>'+
+        '<div class="row"><span>'+T.rsi+'</span><b>'+n(s.rsi,1)+'</b></div>'+
+        '<div class="row"><span>'+T.hi+'</span><b>'+n(s.distToHigh,2)+' %</b></div>'+
+        '<div class="row"><span>'+T.hz+'</span><b>'+e(hz(s.horizon))+'</b></div>'+
+        (s.atrPct>=8?'<div class="row" style="color:var(--amber)">'+T.vol.replace('{p}',n(s.atrPct,1))+'</div>':'')+
+        '<div class="go">'+T.go.replace('{s}',e(sym))+'</div></a>'}).join('');
+      var d=st.dataDate?new Date(st.dataDate+'T12:00:00').toLocaleDateString('en-US',{day:'numeric',month:'long'}):'';
+      document.getElementById('top3n').textContent=T.sub.replace('{n}',(st.longs||[]).length).replace('{d}',d);
+    }).catch(function(){document.getElementById('top3').innerHTML='<div class="note">'+T.none+'</div>'});
+  })();</script>
+
+  <h2 id="medido">What we have measured, good or bad</h2>
+  <div class="panel">
+    <div>Every signal is recorded with its date and, five sessions after entry, we note what the price did. Nothing is deleted or touched up.</div>
+    <div id="rec"></div>
+    <div class="honest">So far we have not shown that the signals beat the market. If they ever do, you will see it here with the numbers.</div>
+    <div style="margin-top:14px"><a href="historico.html" style="color:var(--gold);font-weight:600;text-decoration:none">See all the data →</a></div>
+  </div>
+
   <h2>Markets right now</h2>
   <div class="clocks" id="clocks"></div>
   <div class="pills"><span class="pill">Crypto: open 24 h, every day</span><span class="pill">Forex: Sunday night to Friday night</span></div>
@@ -286,14 +321,6 @@ a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cu
   <h2>Overview of the latest close</h2>
   <div class="grid3" id="pan"></div>
   <div style="margin-top:14px"><a href="escaner.html" style="color:var(--gold);font-weight:600;text-decoration:none">See the signals in the scanner →</a></div>
-
-  <h2 id="medido">What we have measured, good or bad</h2>
-  <div class="panel">
-    <div>Every signal is recorded with its date and, five sessions after entry, we note what the price did. Nothing is deleted or touched up.</div>
-    <div id="rec"></div>
-    <div class="honest">So far we have not shown that the signals beat the market. If they ever do, you will see it here with the numbers.</div>
-    <div style="margin-top:14px"><a href="historico.html" style="color:var(--gold);font-weight:600;text-decoration:none">See all the data →</a></div>
-  </div>
 
   <h2>Explore by section</h2>
   <div class="xs"><a href="escaner.html"><b>Scanner</b><span>Stocks, crypto and forex with heat map and analyzer.</span></a><a href="sesion.html"><b>Forecasts</b><span>Probability of a rise for the next open.</span></a><a href="aprender.html"><b>Learn</b><span>A plain-words trading glossary, every term explained.</span></a><a href="herramientas.html"><b>Tools</b><span>Risk calculators and an asset comparer.</span></a><a href="historico.html"><b>Signal history</b><span>What happened to each signal. No makeup.</span></a><a href="como.html"><b>How it works</b><span>How it is calculated and how reliability is measured.</span></a></div>
