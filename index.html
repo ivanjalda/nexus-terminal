@@ -293,6 +293,41 @@ a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cu
     <p class="trust">✓ Resultados medidos en público, buenos y malos · ✓ Sin promesas de rentabilidad · ✓ Community16 LLC (Nuevo México, EE. UU.) · <a href="#estado">Ver el estado de los datos →</a></p>
   </section>
 
+  <h2 id="hoy">3 señales del último cierre, gratis</h2>
+  <style>.nx3{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.nx3 a.card{display:block;text-decoration:none;color:inherit}.nx3 .sym{font-size:1.5rem;font-weight:700;letter-spacing:.02em}.nx3 .tag{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;color:var(--green);background:rgba(53,201,138,.12);margin-left:8px;vertical-align:middle}.nx3 .row{display:flex;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--muted);margin-top:6px}.nx3 .row b{color:var(--text)}.nx3 .row span{color:var(--muted)}.nx3 .go{margin-top:12px;color:var(--gold);font-weight:600;font-size:.9rem}.nx3 a.card:hover{border-color:var(--gold)}</style>
+  <div class="grid3 nx3" id="top3"><div class="note">Cargando…</div></div>
+  <div class="note" id="top3n"></div>
+  <div class="btns" style="margin-top:12px"><a class="btn gold" href="escaner.html">Ver todas las señales en el escáner</a><a class="btn ghost" href="#planes">Escáner completo y avisos con Pro · 5 €/mes</a></div>
+  <script>(function(){
+    var T={sub:'Las 3 acciones de EE. UU. con la tendencia alcista más fuerte del escáner, de {n} candidatas alcistas. Es lo que dicen los datos del cierre del {d}, no una recomendación de compra.',none:'Hoy no hay señales alcistas en acciones.',up:'Alcista',rsi:'RSI',hi:'Al máximo de 20 sesiones',hz:'Horizonte orientativo',go:'Analizar {s} →',vol:'⚠ Volatilidad muy alta ({p} % al día)'};
+    var HZ={};
+    function e(x){return String(x).replace(/[&<>"']/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]})}
+    function n(x,d){return Number(x).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d})}
+    fetch('results.json').then(function(r){return r.json()}).then(function(D){
+      var st=D&&D.stocks||{}, L=(st.longs||[]).slice(0,3), box=document.getElementById('top3');
+      if(!L.length){box.innerHTML='<div class="note">'+T.none+'</div>';return}
+      var hz=function(h){h=String(h||'');for(var k in HZ)h=h.replace(k,HZ[k]);return h};
+      box.innerHTML=L.map(function(s){var sym=String(s.symbol).replace(/^[A-Z]:/,'');
+        return '<a class="panel card" href="escaner.html?s='+encodeURIComponent(sym)+'"><div><span class="sym">'+e(sym)+'</span><span class="tag">'+T.up+'</span></div>'+
+        '<div class="row"><span>Precio de cierre</span><b>$'+n(s.price,2)+'</b></div>'+
+        '<div class="row"><span>'+T.rsi+'</span><b>'+n(s.rsi,1)+'</b></div>'+
+        '<div class="row"><span>'+T.hi+'</span><b>'+n(s.distToHigh,2)+' %</b></div>'+
+        '<div class="row"><span>'+T.hz+'</span><b>'+e(hz(s.horizon))+'</b></div>'+
+        (s.atrPct>=8?'<div class="row" style="color:var(--amber)">'+T.vol.replace('{p}',n(s.atrPct,1))+'</div>':'')+
+        '<div class="go">'+T.go.replace('{s}',e(sym))+'</div></a>'}).join('');
+      var d=st.dataDate?new Date(st.dataDate+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'long'}):'';
+      document.getElementById('top3n').textContent=T.sub.replace('{n}',(st.longs||[]).length).replace('{d}',d);
+    }).catch(function(){document.getElementById('top3').innerHTML='<div class="note">'+T.none+'</div>'});
+  })();</script>
+
+  <h2 id="medido">Lo que hemos medido, sea bueno o malo</h2>
+  <div class="panel">
+    <div>Cada señal se registra con su fecha y, cinco sesiones después de entrar, apuntamos qué hizo el precio. Nada se borra ni se retoca.</div>
+    <div id="rec"></div>
+    <div class="honest">Por ahora no hemos demostrado que las señales superen al mercado. Si algún día lo hacen, lo verás aquí con sus números.</div>
+    <div style="margin-top:14px"><a href="historico.html" style="color:var(--gold);font-weight:600;text-decoration:none">Ver todos los datos →</a></div>
+  </div>
+
   <h2>Los mercados ahora</h2>
   <div class="clocks" id="clocks"></div>
   <div class="pills"><span class="pill">Cripto: abierto 24 h, todos los días</span><span class="pill">Forex: de domingo noche a viernes noche</span></div>
@@ -310,14 +345,6 @@ a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cu
   <h2>Panorama del último cierre</h2>
   <div class="grid3" id="pan"></div>
   <div style="margin-top:14px"><a href="escaner.html" style="color:var(--gold);font-weight:600;text-decoration:none">Ver las señales en el escáner →</a></div>
-
-  <h2 id="medido">Lo que hemos medido, sea bueno o malo</h2>
-  <div class="panel">
-    <div>Cada señal se registra con su fecha y, cinco sesiones después de entrar, apuntamos qué hizo el precio. Nada se borra ni se retoca.</div>
-    <div id="rec"></div>
-    <div class="honest">Por ahora no hemos demostrado que las señales superen al mercado. Si algún día lo hacen, lo verás aquí con sus números.</div>
-    <div style="margin-top:14px"><a href="historico.html" style="color:var(--gold);font-weight:600;text-decoration:none">Ver todos los datos →</a></div>
-  </div>
 
   <h2>Explora por secciones</h2>
   <div class="xs"><a href="escaner.html"><b>Escáner</b><span>Acciones, cripto y forex con mapa de calor y analizador.</span></a><a href="sesion.html"><b>Pronósticos</b><span>Probabilidad de subida para la próxima apertura.</span></a><a href="aprender.html"><b>Aprender</b><span>Glosario sencillo de trading, con cada término explicado.</span></a><a href="herramientas.html"><b>Herramientas</b><span>Calculadoras de riesgo y comparador de activos.</span></a><a href="historico.html"><b>Histórico de señales</b><span>Qué pasó con cada señal. Sin maquillaje.</span></a><a href="como.html"><b>Cómo funciona</b><span>Cómo se calcula y cómo se mide la fiabilidad.</span></a></div>
