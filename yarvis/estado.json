@@ -3,7 +3,7 @@
  "repo": "nexus-terminal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:13:05+00:00",
+ "actualizado": "2026-12-09T05:40:41+00:00",
  "dominio": "nexusterminalalerts.com",
  "web": {
   "responde": true,
@@ -55,27 +55,27 @@
  "ejecuciones": {
   "kit-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T16:53:26Z",
+   "fecha": "2026-12-09T04:18:16Z",
    "fallos_recientes": 0
   },
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T10:57:42Z",
+   "fecha": "2026-12-08T23:35:33Z",
+   "fallos_recientes": 0
+  },
+  "indexnow.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T21:29:16Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T18:13:13Z",
    "fallos_recientes": 0
   },
   "tesoreria.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T07:43:58Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T04:20:23Z",
-   "fallos_recientes": 0
-  },
-  "indexnow.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T23:05:56Z",
    "fallos_recientes": 0
   }
  },
