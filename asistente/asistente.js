@@ -13,7 +13,7 @@
   })();
   var KB = null, CFG = null, IDX = null, IDX_LANG = '';
   var root, fab, panel, msgs, input, chipsBox;
-  var asked = 0, open = false, greeted = false;
+  var asked = 0, open = false, greeted = false, CUR = '';
 
   /* ---------- idioma: sigue el de la página ---------- */
   function lang() {
@@ -43,15 +43,17 @@
     var L = lang();
     if (IDX && IDX_LANG === L) return;
     var docs = [], df = {};
+    var nL = 0; (KB.pages || []).forEach(function (p) { if (p.l === L) nL++; });
+    var any = nL < 4; /* si casi no hay páginas en este idioma, se usan todas */
     (KB.pages || []).forEach(function (p) {
-      if (p.l !== L) return;
+      if (p.l !== L && !any) return;
       docs.push({ u: p.u, t: p.t, d: p.d || '', f: toks(p.t), d2: toks(p.d), x: toks(p.x || ''), kind: 'page' });
       (p.s || []).forEach(function (s) {
         docs.push({ u: p.u + (s.a ? '#' + s.a : ''), t: s.h, d: s.p, pt: p.t, f: toks(s.h), d2: [], x: toks(s.p), kind: 'sec' });
       });
     });
     (KB.faq || []).forEach(function (q) {
-      if (q.l !== L) return;
+      if (q.l !== L && !any) return;
       docs.push({ u: q.u || '', t: q.q, d: q.a, f: toks(q.q), d2: toks(q.a), x: [], kind: 'faq', boost: 1.6 });
     });
     docs.forEach(function (d) {
@@ -63,6 +65,7 @@
   }
   function count(arr, w) { var c = 0; for (var i = 0; i < arr.length; i++) if (arr[i] === w) c++; return c; }
   function search(q) {
+    if (!KB) return [];
     build();
     var qt = toks(q);
     if (!qt.length) return [];
@@ -157,10 +160,11 @@
     panel.querySelector('.x').addEventListener('click', function () { toggle(false); });
     panel.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var v = input.value.trim(); if (v) { input.value = ''; ask(v); } });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) toggle(false); });
+    CUR = lang();
     texts();
     /* si la página cambia de idioma (botón ES/EN), el asistente lo sigue */
     try {
-      new MutationObserver(function () { if (IDX_LANG && IDX_LANG !== lang()) { texts(); resetChat(); } })
+      new MutationObserver(function () { if (CUR !== lang()) { CUR = lang(); texts(); resetChat(); } })
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang', 'data-lang'] });
     } catch (e) {}
   }
@@ -203,6 +207,16 @@
       var d = el('div', 'c16a-links');
       links.forEach(function (l, i) {
         var u = tr(l.u), a = el('a'); a.href = u; a.textContent = tr(l.t);
+        if (/^act:/.test(u)) {
+          (function (name, a) {
+            a.href = '#';
+            a.addEventListener('click', function (ev) {
+              ev.preventDefault();
+              var f = window.C16A_ACTIONS && window.C16A_ACTIONS[name];
+              if (f) { try { toggle(false); f(); } catch (e) {} } else { location.href = '/'; }
+            });
+          })(u.slice(4), a);
+        }
         if (/^https?:/.test(u) && u.indexOf(location.host) < 0) { a.target = '_blank'; a.rel = 'noopener'; }
         if (l.main || i === 0 && l.main !== false && kind === 'bot' && l.cta) a.className = 'main';
         
@@ -242,7 +256,7 @@
     asked++;
     var wait = bubble('bot', '<span class="c16a-typing"><i></i><i></i><i></i></span>');
     var t0 = Date.now();
-    answer(q, intentId).then(function (r) {
+    load().then(function () { return answer(q, intentId); }).then(function (r) {
       var delay = Math.max(0, 380 - (Date.now() - t0));
       setTimeout(function () {
         wait.remove();
@@ -262,18 +276,22 @@
     return new Promise(function (resolve) {
       /* 1) intención pedida por un botón */
       if (intentId) { var it0 = find(intentId); if (it0) return resolve(fromIntent(it0)); }
-      /* 2) intenciones de la marca, por frases clave */
+      /* 2) gancho propio de la web (por ejemplo, buscar una empresa por símbolo) */
+      if (typeof window.C16A_HOOK === 'function') {
+        try { var hk = window.C16A_HOOK(q, L); if (hk) return resolve({ html: hk, links: [], cta: false }); } catch (e) {}
+      }
+      /* 3) intenciones de la marca, por frases clave */
       var its = CFG.intents || [];
       for (var i = 0; i < its.length; i++) {
         try { if (its[i].re && new RegExp('\\b(?:' + its[i].re + ')', 'i').test(n)) return resolve(fromIntent(its[i])); } catch (e) {}
       }
-      /* 3) personas / saludos / gracias */
+      /* 4) personas / saludos / gracias */
       if (/^(hola|buenas|buenos dias|hello|hi|hey)\b/.test(n) && n.length < 20) return resolve({ html: esc(tr(CFG.greet)), links: ctaLinks(), cta: false });
       if (/\b(gracias|thanks|thank you|genial|perfecto|great)\b/.test(n) && n.length < 30) return resolve({ html: L === 'en' ? 'You are welcome! Anything else I can help with?' : '¡De nada! ¿Te ayudo con algo más?', cta: false });
       if (/\b(persona|humano|agente|soporte|human|agent|person|support|contacto|contact)\b/.test(n)) {
         return resolve({ html: L === 'en' ? 'Of course. I am a virtual assistant; a person from the team can pick this up:' : 'Claro. Soy un asistente virtual; una persona del equipo puede seguir contigo:', links: humanLinks(), human: 1, cta: false });
       }
-      /* 4) conocimiento de la web */
+      /* 5) conocimiento de la web */
       var hits = search(q);
       var best = hits[0];
       var proxy = CFG.ai_proxy && CFG.ai_proxy.url;
@@ -313,24 +331,27 @@
       });
   }
 
-  /* ---------- carga ---------- */
-  var loading = null;
+  /* ---------- carga: la configuración es pequeña y va primero; el conocimiento se pide al abrir ---------- */
+  var loading = null, cfgLoading = null;
+  function loadCfg() {
+    if (CFG) return Promise.resolve();
+    if (cfgLoading) return cfgLoading;
+    cfgLoading = fetch(BASE + 'cfg.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { CFG = j; }).catch(function () {});
+    return cfgLoading;
+  }
   function load() {
     if (KB) return Promise.resolve();
     if (loading) return loading;
     loading = fetch(BASE + 'kb.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
-      KB = j; CFG = j.cfg;
-    }).catch(function () {
-      KB = { pages: [], faq: [], cfg: CFG };
-    });
+      KB = j; if (!CFG) CFG = j.cfg;
+    }).catch(function () { KB = { pages: [], faq: [] }; });
     return loading;
   }
 
   function init() {
-    load().then(function () {
+    loadCfg().then(function () {
       if (!CFG) return;
       mount();
-      build();
       /* saludo discreto en pantallas grandes, una sola vez por visita */
       try {
         if (window.innerWidth > 900 && !sessionStorage.getItem('c16a_hi') && CFG.nudge !== false) {

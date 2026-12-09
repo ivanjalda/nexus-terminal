@@ -181,12 +181,15 @@ def idioma_de(rel, p, conf):
 
 
 def inyectar(ruta, conf):
+    ya = conf.get("ya_tiene", [])
     try:
         with open(ruta, encoding="utf8") as f:
             t = f.read()
     except Exception:
         return False
-    if MARCA in t or "</body>" not in t:
+    if 'src="/asistente/asistente.js"' in t or "</body>" not in t:
+        return False
+    if any(x in t for x in ya):
         return False
     i = t.rfind("</body>")
     nuevo = t[:i] + TAG + "\n" + t[i:]
@@ -219,7 +222,7 @@ def main():
         if inyect and conf.get("inyectar", True) and not casa(rel, excl_iny):
             if inyectar(ruta, conf):
                 inyectadas += 1
-        if p.noindex:
+        if p.noindex or casa(rel, conf.get("no_kb", [])):
             continue
         titulo = limpiar(p.title) or p.h1
         titulo = re.split(r"\s[|·—–-]\s", titulo)[0][:90] if titulo else ""
@@ -263,6 +266,15 @@ def main():
             faq2.append(q)
     kb = {"motor": "asistente", "negocio": cfg.get("brand") or cfg.get("name"), "actualizado": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
           "paginas": len(out), "cfg": cfg, "pages": out, "faq": faq2[:120]}
+    ruta_cfg = os.path.join(AQUI, "cfg.json")
+    nuevo_cfg = json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))
+    try:
+        viejo_cfg = open(ruta_cfg, encoding="utf8").read()
+    except Exception:
+        viejo_cfg = None
+    if viejo_cfg != nuevo_cfg:
+        with open(ruta_cfg, "w", encoding="utf8") as f:
+            f.write(nuevo_cfg)
     ruta_kb = os.path.join(AQUI, "kb.json")
     # solo reescribe si cambia el contenido (ignora la fecha) para no llenar el historial
     try:
