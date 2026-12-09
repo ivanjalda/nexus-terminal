@@ -1,0 +1,90 @@
+{
+ "estado": "aviso",
+ "resumen": "4626 activos revisados · 55 con datos dudosos (1.19 %)",
+ "detalle": {
+  "ACCV|stocks": [
+   "medias"
+  ],
+  "AGLT|stocks": [
+   "medias"
+  ],
+  "AIOK|stocks": [
+   "medias"
+  ],
+  "AKAN|stocks": [
+   "atr extremo"
+  ],
+  "APGE|stocks": [
+   "medias"
+  ],
+  "APOpA|stocks": [
+   "medias"
+  ],
+  "ATEST|stocks": [
+   "medias"
+  ],
+  "AVB|stocks": [
+   "medias"
+  ],
+  "AXIA|stocks": [
+   "medias"
+  ],
+  "BBBY|stocks": [
+   "medias"
+  ],
+  "BBLX|stocks": [
+   "medias"
+  ],
+  "BBTX|stocks": [
+   "medias"
+  ],
+  "CCIX|stocks": [
+   "medias"
+  ],
+  "CRNX|stocks": [
+   "medias"
+  ],
+  "CTY|stocks": [
+   "medias"
+  ],
+  "EA|stocks": [
+   "medias"
+  ],
+  "EQR|stocks": [
+   "medias"
+  ],
+  "FBRX|stocks": [
+   "medias"
+  ],
+  "HLX|stocks": [
+   "medias"
+  ],
+  "IAM|stocks": [
+   "medias"
+  ],
+  "IRLA|stocks": [
+   "medias"
+  ],
+  "ISSC|stocks": [
+   "medias"
+  ],
+  "LBRDA|stocks": [
+   "medias"
+  ],
+  "LBRDK|stocks": [
+   "medias"
+  ],
+  "LEG|stocks": [
+   "medias"
+  ]
+ },
+ "metricas": {
+  "dudosos": 55
+ },
+ "segundos": 0.5,
+ "ventas": false,
+ "rol": "Analista de Datos y Señales",
+ "motor": "calidad_senales",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

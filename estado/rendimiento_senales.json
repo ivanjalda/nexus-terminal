@@ -1,0 +1,68 @@
+{
+ "resumen": "2298 señales cerradas · acierto 50.0 % · retorno medio -0.63 % · exceso sobre la base -6.55 % (publicado tal cual, sea bueno o malo)",
+ "detalle": {
+  "total": {
+   "n": 2298,
+   "acierto_pct": 50.0,
+   "retorno_medio_pct": -0.63,
+   "mediana_pct": 0.0,
+   "base_media_pct": 5.92,
+   "exceso_pct": -6.55
+  },
+  "stocks": {
+   "n": 2193,
+   "acierto_pct": 49.2,
+   "retorno_medio_pct": -0.76,
+   "mediana_pct": -0.06,
+   "base_media_pct": 6.37,
+   "exceso_pct": -7.13
+  },
+  "crypto": {
+   "n": 62,
+   "acierto_pct": 67.7,
+   "retorno_medio_pct": 3.11,
+   "mediana_pct": 0.28,
+   "base_media_pct": -5.31,
+   "exceso_pct": 8.42
+  },
+  "fx": {
+   "n": 43,
+   "acierto_pct": 62.8,
+   "retorno_medio_pct": 0.53,
+   "mediana_pct": 0.41,
+   "base_media_pct": -0.96,
+   "exceso_pct": 1.48
+  },
+  "long": {
+   "n": 989,
+   "acierto_pct": 48.8,
+   "retorno_medio_pct": -1.44,
+   "mediana_pct": -0.02,
+   "base_media_pct": 5.8,
+   "exceso_pct": -7.24
+  },
+  "short": {
+   "n": 1309,
+   "acierto_pct": 50.8,
+   "retorno_medio_pct": -0.02,
+   "mediana_pct": 0.15,
+   "base_media_pct": 6.01,
+   "exceso_pct": -6.02
+  }
+ },
+ "metricas": {
+  "n": 2298,
+  "acierto_pct": 50.0,
+  "retorno_medio_pct": -0.63,
+  "mediana_pct": 0.0,
+  "base_media_pct": 5.92,
+  "exceso_pct": -6.55
+ },
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": false,
+ "rol": "Analista de Datos y Señales",
+ "motor": "rendimiento_senales",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

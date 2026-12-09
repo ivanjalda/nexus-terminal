@@ -1,0 +1,13 @@
+{
+ "estado": "ok",
+ "resumen": "286 señales abiertas (largos 128, cortos 158) · por mercado {'stocks': 276, 'fx': 7, 'crypto': 3} · 2 con más de 20 días",
+ "metricas": {
+  "abiertas": 286
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Datos y Señales",
+ "motor": "senales_abiertas_riesgo",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

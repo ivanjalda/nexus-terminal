@@ -1,0 +1,13 @@
+{
+ "resumen": "Propuesta de pruebas de precio y plan anual (sin cambiar nada)",
+ "dueno": [
+  "Decidir si se prueba un precio mayor o un plan anual (propuestas/pricing_propuesta.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Crecimiento",
+ "motor": "pricing_propuesta",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefe de Crecimiento"
+}

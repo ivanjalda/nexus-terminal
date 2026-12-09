@@ -1,0 +1,23 @@
+{
+ "fecha": "2026-12-09",
+ "maximos": [
+  "BOXX",
+  "CBOE",
+  "CRNX",
+  "AWK",
+  "DIS",
+  "WBD",
+  "USFR",
+  "EA"
+ ],
+ "minimos": [
+  "USHY",
+  "JNK",
+  "HYG",
+  "SGOV",
+  "BIL",
+  "SHV",
+  "JAAA",
+  "JPST"
+ ]
+}

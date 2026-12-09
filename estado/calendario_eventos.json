@@ -1,0 +1,13 @@
+{
+ "resumen": "6 eventos económicos en los próximos 14 días: 12-10 Consumer Price Index; 12-15 Producer Price Index; 12-16 Advance Monthly Sales for Retail and Food Services",
+ "metricas": {
+  "eventos": 6
+ },
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Editor de Contenido Educativo",
+ "motor": "calendario_eventos",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
+}

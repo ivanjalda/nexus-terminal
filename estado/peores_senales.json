@@ -1,0 +1,13 @@
+{
+ "resumen": "10 peores señales analizadas: RSI medio 43.3, fuerza media -13.8",
+ "acciones": [
+  "Probar en seco un filtro para activos de fuerza extrema"
+ ],
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": false,
+ "rol": "Analista de Datos y Señales",
+ "motor": "peores_senales",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

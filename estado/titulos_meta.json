@@ -1,0 +1,52 @@
+{
+ "estado": "aviso",
+ "resumen": "22 páginas revisadas · 9 avisos de longitud/vacíos · 0 títulos duplicados",
+ "acciones": [],
+ "detalle": {
+  "problemas": [
+   [
+    "analisis-tecnico-para-principiantes.html",
+    "título largo (78)"
+   ],
+   [
+    "analisis-tecnico-para-principiantes.html",
+    "descripción fuera de 40-175 (181)"
+   ],
+   [
+    "index.html",
+    "título largo (82)"
+   ],
+   [
+    "escaner-de-acciones-gratis.html",
+    "título largo (73)"
+   ],
+   [
+    "escaner-de-acciones-gratis.html",
+    "descripción fuera de 40-175 (193)"
+   ],
+   [
+    "en/index.html",
+    "título largo (72)"
+   ],
+   [
+    "en/technical-analysis-for-beginners.html",
+    "título largo (81)"
+   ],
+   [
+    "en/escaner.html",
+    "descripción fuera de 40-175 (181)"
+   ],
+   [
+    "en/free-stock-scanner.html",
+    "descripción fuera de 40-175 (177)"
+   ]
+  ],
+  "duplicados": []
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "titulos_meta",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
+}

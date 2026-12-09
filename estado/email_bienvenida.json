@@ -1,0 +1,13 @@
+{
+ "resumen": "Secuencias de bienvenida ES/EN redactadas; solo se envían tras aprobación en Brevo",
+ "dueno": [
+  "Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Telegram",
+ "motor": "email_bienvenida",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Responsable de Email y Telegram"
+}

@@ -1,0 +1,13 @@
+{
+ "resumen": "FAQ pública ES/EN publicada (7 preguntas) con datos estructurados",
+ "metricas": {
+  "preguntas": 7
+ },
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Editor de Contenido Educativo",
+ "motor": "faq_nexus",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
+}

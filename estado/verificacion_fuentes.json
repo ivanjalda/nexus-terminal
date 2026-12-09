@@ -1,0 +1,13 @@
+{
+ "estado": "ok",
+ "resumen": "6 mercados con verificación · sin datos de verificación: es, gb, de, fr, jp · con diferencias: ninguno",
+ "acciones": [
+  "Ampliar la verificación a: es, gb, de"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Datos y Señales",
+ "motor": "verificacion_fuentes",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

@@ -1,0 +1,23 @@
+{
+ "estado": "ok",
+ "resumen": "2 páginas con problemas de encabezados de 22",
+ "detalle": [
+  [
+   "espacio.html",
+   "salto de nivel"
+  ],
+  [
+   "en/espacio.html",
+   "salto de nivel"
+  ]
+ ],
+ "acciones": [
+  "Corregir encabezados de espacio.html"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "encabezados",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
+}
