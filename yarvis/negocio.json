@@ -42,5 +42,6 @@
     "noticias.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "publicar_redes": "auto_con_veto"
 }
