@@ -8,8 +8,9 @@
   "gancho": "gratis",
   "hora_utc": 22,
   "salir_a": "2026-12-08T22:05+00:00",
-  "estado": "en_veto",
+  "estado": "lista_sin_cuenta",
   "motivo": "rotación para aprender (aún sin datos suficientes)",
-  "redes": {}
+  "redes": {},
+  "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
  }
 ]
