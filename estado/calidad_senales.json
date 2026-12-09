@@ -81,7 +81,7 @@
  "metricas": {
   "dudosos": 55
  },
- "segundos": 0.5,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calidad_senales",

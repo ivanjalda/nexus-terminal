@@ -3,7 +3,7 @@
  "resumen": "2298 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)",
  "acciones": [],
  "dueno": [],
- "segundos": 0.2,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "historial_integridad",

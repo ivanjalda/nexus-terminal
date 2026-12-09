@@ -34,8 +34,8 @@ Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a cliente
 | 24 | disclaimers | Cumplimiento y Transparencia | Comprueba que cada página con contenido de inversión lleve el aviso «no es asesoramiento financiero / riesgo de pérdida» | HTML del repo | diaria |  | ok |
 | 25 | secretos_pii | Cumplimiento y Transparencia | Busca claves, tokens y correos personales en un repositorio público (se avisa sin mostrar el valor) | todo el repo | diaria |  | aviso |
 | 26 | email_marca | Cumplimiento y Transparencia | Verifica que el único contacto visible sea el correo de la marca y que no aparezca ningún gmail personal en las páginas | HTML del repo | diaria |  | ok |
-| 27 | uptime_urls | Ingeniería Web | Comprueba que la portada, el escáner, los datos y las guías respondan 200 desde internet | nexusterminalalerts.com | diaria |  | aviso |
-| 28 | actions_salud | Ingeniería Web | Lee las últimas ejecuciones de GitHub Actions de este repo y avisa de las que fallaron en las últimas 24 h | GitHub API | diaria |  | ok |
+| 27 | uptime_urls | Ingeniería Web | Comprueba que la portada, el escáner, los datos y las guías respondan 200 desde internet | nexusterminalalerts.com | diaria |  | ok |
+| 28 | actions_salud | Ingeniería Web | Lee las últimas ejecuciones de GitHub Actions de este repo y avisa de las que fallaron en las últimas 24 h | GitHub API | diaria |  | aviso |
 | 29 | cobertura_legal | Cumplimiento y Transparencia | Comprueba que legal.html ES y EN existan y estén enlazadas en el pie de las páginas principales y generadas | HTML del repo | diaria |  | ok |
 | 30 | peso_paginas | Ingeniería Web | Mide el peso de páginas, imágenes y JSON públicos (results.json pesa en cada visita) y propone aligerar | archivos del repo | diaria |  | ok |
 | 31 | json_publicos_salud | Ingeniería Web | Valida que todos los JSON públicos de la raíz y de data/ sean correctos y que sus fechas «generado» no estén caducadas | *.json del repo | diaria |  | aviso |

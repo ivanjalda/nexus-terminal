@@ -1,8 +1,19 @@
 {
  "estado": "ok",
- "resumen": "0 páginas con menos de 150 palabras (la más corta: -)",
- "acciones": [],
- "detalle": [],
+ "resumen": "2 páginas con menos de 150 palabras (la más corta: en/indicators/index.html)",
+ "acciones": [
+  "Ampliar con FAQ y contexto: en/indicators/index.html, indicadores/index.html"
+ ],
+ "detalle": [
+  [
+   92,
+   "en/indicators/index.html"
+  ],
+  [
+   97,
+   "indicadores/index.html"
+  ]
+ ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Editor de Contenido Educativo",

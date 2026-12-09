@@ -1,8 +1,8 @@
 {
  "estado": "ok",
- "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 31} · personales en páginas: 0 · de otras marcas: 0",
+ "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 135} · personales en páginas: 0 · de otras marcas: 0",
  "acciones": [],
- "segundos": 0.1,
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Cumplimiento y Transparencia",
  "motor": "email_marca",

@@ -1,8 +1,8 @@
 {
  "estado": "ok",
- "resumen": "23 bloques JSON-LD · 0 inválidos · tipos: {'WebPage': 16, 'FAQPage': 4, 'BreadcrumbList': 4, 'WebSite': 2, 'WebApplication': 2, 'Organization': 1}",
+ "resumen": "117 bloques JSON-LD · 0 inválidos · tipos: {'Article': 92, 'FAQPage': 18, 'WebPage': 16, 'BreadcrumbList': 4, 'WebSite': 2, 'WebApplication': 2}",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "schema_json",

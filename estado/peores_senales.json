@@ -4,7 +4,7 @@
   "Probar en seco un filtro para activos de fuerza extrema"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "peores_senales",

@@ -11,8 +11,6 @@ Búsquedas objetivo aún sin una página que las responda (crear con datos reale
 - qué es el drawdown
 - cómo funciona el mapa de calor de acciones
 ## EN
-- support and resistance explained
-- stocks near 20 day high
 - what is drawdown
 - stock market heat map explained
 - is technical analysis reliable
