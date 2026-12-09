@@ -1,0 +1,787 @@
+{
+ "fecha": "2026-12-09",
+ "ventana": 30,
+ "motores": {
+  "accesibilidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "fd4ad0b5b5",
+    "v": 0,
+    "r": "0 fallos básicos en 122 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   }
+  ],
+  "actions_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 1.5,
+    "a": 1,
+    "h": "0b29978b85",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 1 fallidas en 24 h: Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)"
+   }
+  ],
+  "afiliados_brokers": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "8092fcc42e",
+    "v": 1,
+    "r": "Lista de socios y plantilla de contacto actualizadas"
+   }
+  ],
+  "alianzas_educadores": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6048707c4c",
+    "v": 1,
+    "r": "Mensaje de alianzas con educadores preparado"
+   }
+  ],
+  "alt_imagenes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "263a7f8d91",
+    "v": 0,
+    "r": "0 imágenes sin alt arregladas en 0 páginas de contenido · quedan 0 en páginas generadas por otros motores"
+   }
+  ],
+  "amplitud_mercado": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "fb2de8c60d",
+    "v": 1,
+    "r": "Amplitud: 26.4 % suben, 48.6 % sobre media de 50. Texto diario listo."
+   }
+  ],
+  "backlinks_prospectos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "5a220763e2",
+    "v": 1,
+    "r": "Prospectos de enlaces actualizados"
+   }
+  ],
+  "calendario_estacional": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5bffa2d76",
+    "v": 1,
+    "r": "Calendario con 6 hitos económicos próximos"
+   }
+  ],
+  "calendario_eventos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8b5551fb66",
+    "v": 1,
+    "r": "6 eventos económicos en los próximos 14 días: 12-10 Consumer Price Index; 12-15 Producer Price Index; 12-16 Advance Monthly Sales for Retail"
+   }
+  ],
+  "calibracion_pronosticos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "452ede2928",
+    "v": 0,
+    "r": "Calibración: {'stocks': 'sin_ventaja', 'es': 'sin_ventaja', 'gb': 'sin_ventaja', 'de': 'sin_ventaja', 'fr': 'sin_ventaja', 'jp': 'sin_ventaj"
+   }
+  ],
+  "calidad_senales": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 0,
+    "h": "5df52d923c",
+    "v": 0,
+    "r": "4626 activos revisados · 55 con datos dudosos (1.19 %)"
+   }
+  ],
+  "cerca_maximos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "bbc12989e6",
+    "v": 1,
+    "r": "8 cerca de máximos de 20 sesiones y 8 cerca de mínimos entre los más líquidos"
+   }
+  ],
+  "claims_cumplimiento": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "303bf9f429",
+    "v": 0,
+    "r": "125 archivos revisados · 0 con frases que parecen promesa de ganancias"
+   }
+  ],
+  "cobertura_legal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ddcf42be26",
+    "v": 0,
+    "r": "Páginas legales presentes · 0 páginas de contenido sin enlace legal en el pie"
+   }
+  ],
+  "cobertura_mercados": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "fdc5a2e0e5",
+    "v": 0,
+    "r": "Cobertura: {'stocks': 4579, 'crypto': 19, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}"
+   }
+  ],
+  "competencia_posicion": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "59cd70f329",
+    "v": 1,
+    "r": "3 competidores analizados; diferencial: transparencia pública de resultados"
+   }
+  ],
+  "consistencia_mercados": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "8aeaa731e5",
+    "v": 0,
+    "r": "Fechas de cierre EE. UU.: {'results': '2026-12-07', 'mercado_hoy': '2026-12-07', 'prediccion': '2026-12-07'} · coherentes"
+   }
+  ],
+  "contenido_delgado": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "5d94fc851d",
+    "v": 0,
+    "r": "2 páginas con menos de 150 palabras (la más corta: en/indicators/index.html)"
+   }
+  ],
+  "cro_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "73e46127e5",
+    "v": 1,
+    "r": "6 páginas puntuadas · media 8.2/10 · la más floja: como.html (6/10)"
+   }
+  ],
+  "cruces_sma": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "a3b7d66cfd",
+    "v": 1,
+    "r": "88 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: SGOV, VBIL, VCSH, PCAR, BIL"
+   }
+  ],
+  "cta_variantes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "f7f1cc6038",
+    "v": 1,
+    "r": "Variantes de CTA propuestas"
+   }
+  ],
+  "directorios_gratis": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "e77afae58b",
+    "v": 1,
+    "r": "Fichas de directorios listas (8 sitios)"
+   }
+  ],
+  "disclaimers": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "6177d67a8a",
+    "v": 0,
+    "r": "0 páginas de contenido sin aviso legal de inversión"
+   }
+  ],
+  "email_bienvenida": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "c46adcdb6d",
+    "v": 1,
+    "r": "Secuencias de bienvenida ES/EN redactadas; solo se envían tras aprobación en Brevo"
+   }
+  ],
+  "email_free_a_pro": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "856518662e",
+    "v": 1,
+    "r": "Flujo gratis→Pro redactado (3 correos)"
+   }
+  ],
+  "email_marca": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "80ddf36557",
+    "v": 0,
+    "r": "Correos visibles: {'contacto@nexusterminalalerts.com': 135} · personales en páginas: 0 · de otras marcas: 0"
+   }
+  ],
+  "embudo_gratis_pro": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.3,
+    "a": 1,
+    "h": "79bfeb29ed",
+    "v": 1,
+    "r": "9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html"
+   }
+  ],
+  "encabezados": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "ead6f3ba70",
+    "v": 0,
+    "r": "2 páginas con problemas de encabezados de 122"
+   }
+  ],
+  "enlaces_externos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 1.1,
+    "a": 0,
+    "h": "1b46d2c978",
+    "v": 0,
+    "r": "7 de 7 enlaces externos probados · 0 rotos"
+   }
+  ],
+  "enlaces_rotos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "c39bc95e30",
+    "v": 0,
+    "r": "1932 enlaces internos revisados · 0 destinos rotos"
+   }
+  ],
+  "faq_nexus": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "30b1386a46",
+    "v": 1,
+    "r": "FAQ pública ES/EN publicada (7 preguntas) con datos estructurados"
+   }
+  ],
+  "frescura_datos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "dec0cfe2c6",
+    "v": 0,
+    "r": "Edad en días: {'stocks': 2, 'crypto': 2, 'fx': 2, 'noticias': 0, 'pronosticos': 0}"
+   }
+  ],
+  "historial_integridad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "b85b7027bb",
+    "v": 0,
+    "r": "2298 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)"
+   }
+  ],
+  "hreflang_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.6,
+    "a": 0,
+    "h": "e619b9f7a9",
+    "v": 0,
+    "r": "122 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
+   }
+  ],
+  "i18n_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "7f8e28e4e4",
+    "v": 0,
+    "r": "2 páginas sin hreflang · 0 hreflang a páginas inexistentes"
+   }
+  ],
+  "indicadores_hub": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "91ed0b27a4",
+    "v": 1,
+    "r": "14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner"
+   }
+  ],
+  "instagram_carruseles": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "dbba46715a",
+    "v": 1,
+    "r": "Carrusel: Volatilidad: ATR en 1 minuto"
+   }
+  ],
+  "json_publicos_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.5,
+    "a": 1,
+    "h": "41cff5cffc",
+    "v": 0,
+    "r": "27 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json"
+   }
+  ],
+  "landing_hispanos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "69de96372d",
+    "v": 1,
+    "r": "2 búsquedas hispanas sin cubrir"
+   }
+  ],
+  "lead_magnets": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 2,
+    "h": "8113d19f91",
+    "v": 1,
+    "r": "3 imanes propuestos para captar suscriptores"
+   }
+  ],
+  "linkedin_post": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "dda69b652f",
+    "v": 1,
+    "r": "Post de LinkedIn preparado"
+   }
+  ],
+  "liquidez_volumen": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "31d9669d13",
+    "v": 0,
+    "r": "0 de 963 señales de EE. UU. (0.0 %) están en activos con menos de 2 M$ de volumen diario"
+   }
+  ],
+  "newsletter_semanal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "b18f3cfc4c",
+    "v": 1,
+    "r": "Boletín semanal redactado"
+   }
+  ],
+  "noticias_calidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b3ff83f07a",
+    "v": 0,
+    "r": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 5, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3,"
+   }
+  ],
+  "paginas_simbolos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "d1bde58559",
+    "v": 1,
+    "r": "0 páginas de valores publicadas/actualizadas con el cierre del 2026-12-07 (40 valores × 2 idiomas + hubs)"
+   }
+  ],
+  "peores_senales": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "d232cf6aa6",
+    "v": 0,
+    "r": "10 peores señales analizadas: RSI medio 43.3, fuerza media -13.8"
+   }
+  ],
+  "peso_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "86dd5d93c9",
+    "v": 0,
+    "r": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1821 KB) · página HTML más pesada: aprender.html (74 KB)"
+   }
+  ],
+  "prensa_pitches": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "c67c1ff29c",
+    "v": 1,
+    "r": "3 ángulos de prensa renovados"
+   }
+  ],
+  "pricing_propuesta": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "fd4664ed33",
+    "v": 1,
+    "r": "Propuesta de pruebas de precio y plan anual (sin cambiar nada)"
+   }
+  ],
+  "producthunt_lanzamiento": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "24642bb37d",
+    "v": 1,
+    "r": "Kit de lanzamiento preparado"
+   }
+  ],
+  "reddit_respuestas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "03ff548f73",
+    "v": 1,
+    "r": "Respuestas tipo preparadas"
+   }
+  ],
+  "referidos_propuesta": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "40e26e0e0c",
+    "v": 1,
+    "r": "Programa de referidos diseñado (propuesta)"
+   }
+  ],
+  "rendimiento_senales": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "670a8f707e",
+    "v": 0,
+    "r": "2298 señales cerradas · acierto 50.0 % · retorno medio -0.63 % · exceso sobre la base -6.55 % (publicado tal cual, sea bueno o malo)"
+   }
+  ],
+  "resenas_reales": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "93e23f8354",
+    "v": 1,
+    "r": "0 opiniones reales válidas; no se inventa ninguna"
+   }
+  ],
+  "resumen_diario_email": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6a27643676",
+    "v": 1,
+    "r": "Resumen diario del 2026-12-07 preparado para aprobar (correo y Telegram)"
+   }
+  ],
+  "rsi_extremos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "38ca13b5c9",
+    "v": 1,
+    "r": "RSI más alto: BOXX 94, INSM 89, SNXX 89 · más bajo: SNDK 5, INTU 18, KRE 19"
+   }
+  ],
+  "schema_json": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "4d9ffcb05f",
+    "v": 0,
+    "r": "117 bloques JSON-LD · 0 inválidos · tipos: {'Article': 92, 'FAQPage': 18, 'WebPage': 16, 'BreadcrumbList': 4, 'WebSite': 2, 'WebApplication'"
+   }
+  ],
+  "secretos_pii": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 1.4,
+    "a": 1,
+    "h": "e73b59a168",
+    "v": 0,
+    "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   }
+  ],
+  "senales_abiertas_riesgo": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9fa7627242",
+    "v": 0,
+    "r": "286 señales abiertas (largos 128, cortos 158) · por mercado {'stocks': 276, 'fx': 7, 'crypto': 3} · 2 con más de 20 días"
+   }
+  ],
+  "seo_brechas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 2,
+    "h": "e3a8370a5a",
+    "v": 1,
+    "r": "7 búsquedas objetivo sin página (4 ES, 3 EN)"
+   }
+  ],
+  "sitemap_cobertura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "455041a6b6",
+    "v": 0,
+    "r": "118 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   }
+  ],
+  "telegram_comunidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "1974ec4498",
+    "v": 1,
+    "r": "Plan semanal de Telegram renovado"
+   }
+  ],
+  "tesoreria_auditoria": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9b615ae5c8",
+    "v": 0,
+    "r": "Cartera de prueba: 2026-12-09 · valor 8203.22 USD (-17.97 %) · operaciones 2458 · aviso de dinero ficticio presente · sumas coherentes"
+   }
+  ],
+  "tiktok_guiones": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "2120f777d0",
+    "v": 1,
+    "r": "3 guiones de TikTok"
+   }
+  ],
+  "titulos_meta": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "dc0fb9146b",
+    "v": 0,
+    "r": "122 páginas revisadas · 18 avisos de longitud/vacíos · 0 títulos duplicados"
+   }
+  ],
+  "transparencia_pagina": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "ae580b46d0",
+    "v": 1,
+    "r": "Página de transparencia actualizada: 2298 señales cerradas, acierto 50.0 %, exceso -6.55 % (se publica aunque sea negativo)"
+   }
+  ],
+  "uptime_urls": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 2.2,
+    "a": 0,
+    "h": "5815e38079",
+    "v": 0,
+    "r": "8/8 direcciones responden 200"
+   }
+  ],
+  "verificacion_fuentes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "df9dfa28c1",
+    "v": 0,
+    "r": "6 mercados con verificación · sin datos de verificación: es, gb, de, fr, jp · con diferencias: ninguno"
+   }
+  ],
+  "volatilidad_ranking": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b9b9eee753",
+    "v": 0,
+    "r": "ATR mediano de los 300 más líquidos: 3.37 %; más volátiles: SNDK 74.6%, SOXL 25.7%, SOXS 23.4%, NVD 22.1%"
+   }
+  ],
+  "x_hilos_diarios": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "657209d084",
+    "v": 1,
+    "r": "Hilo diario preparado"
+   }
+  ],
+  "youtube_guiones": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "aa07c89811",
+    "v": 1,
+    "r": "Guion de YouTube: Gestión del riesgo: cuánto arriesgar por operación"
+   }
+  ]
+ }
+}

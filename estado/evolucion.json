@@ -1,0 +1,44 @@
+{
+ "motor": "evolucion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Vector · Nexus Terminal",
+ "estado": "ok",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "sustituciones": [
+  {
+   "unidad": "director-yarvis.yml",
+   "tipo": "workflow",
+   "score": 95,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "valor",
+   "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  }
+ ],
+ "huecos": [],
+ "cobertura_por_area": {
+  "SEO y páginas nuevas": 40,
+  "Ventas y conversión": 24,
+  "Captación por email": 22,
+  "Redes sociales": 24,
+  "Marketplaces y afiliados": 12,
+  "Comunidad y soporte": 22,
+  "Datos y producto": 44,
+  "Calidad y cumplimiento": 40,
+  "Fiabilidad y coste": 123,
+  "Analítica y competencia": 11,
+  "Retención y recuperación": 4,
+  "Mercados e idiomas": 12
+ },
+ "solo_propone": true
+}

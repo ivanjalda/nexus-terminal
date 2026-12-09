@@ -1,0 +1,11 @@
+{
+ "firma": "— Equipo Vector · Nexus Terminal",
+ "min_motores_por_area": 3,
+ "ideas_extra": [
+  {
+   "area": "Ventas y conversión",
+   "id": "paginas_sin_registro",
+   "idea": "Detectar páginas con visitas y sin altas en alertas para proponer mejoras"
+  }
+ ]
+}

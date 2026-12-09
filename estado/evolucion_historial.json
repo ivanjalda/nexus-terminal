@@ -1,0 +1,12 @@
+{
+ "propuestos": {
+  "presupuesto_minutos": {
+   "fecha": "2026-12-09",
+   "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+  },
+  "pruebas_de_humo": {
+   "fecha": "2026-12-09",
+   "idea": "Prueba de humo semanal de las páginas clave en móvil"
+  }
+ }
+}
