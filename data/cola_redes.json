@@ -12,5 +12,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx02-2026-12-09",
+  "origen": "nx02",
+  "fecha": "2026-12-09",
+  "es": "Guardamos cada señal con su fecha y, 5 sesiones después, anotamos qué hizo el precio. Sin borrar nada. Hasta hoy no hemos demostrado ventaja sobre el mercado y lo decimos. Historial: https://nexusterminalalerts.com/historico.html?utm_source=redes&utm_campaign=nx02-2026-12-09\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "numero",
+  "hora_utc": 1,
+  "salir_a": "2026-12-10T01:10+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
