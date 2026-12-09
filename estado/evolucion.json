@@ -12,16 +12,7 @@
    "area": "Fiabilidad y coste",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [
-    {
-     "id": "presupuesto_minutos",
-     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
-    },
-    {
-     "id": "pruebas_de_humo",
-     "idea": "Prueba de humo semanal de las páginas clave en móvil"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -35,7 +26,7 @@
   "Comunidad y soporte": 22,
   "Datos y producto": 44,
   "Calidad y cumplimiento": 40,
-  "Fiabilidad y coste": 123,
+  "Fiabilidad y coste": 125,
   "Analítica y competencia": 11,
   "Retención y recuperación": 4,
   "Mercados e idiomas": 12
