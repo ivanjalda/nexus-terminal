@@ -1,0 +1,35 @@
+# Nexus Terminal
+
+> Escáner de análisis técnico de acciones, criptomonedas y divisas con lectura en palabras sencillas y resultados medidos en público. Datos del último cierre, no en directo. Solo informativo: no es asesoramiento financiero y por ahora no hemos demostrado que las señales superen al mercado.
+
+Idiomas: español e inglés. Contacto: contacto@nexusterminalalerts.com.
+
+## Páginas clave
+- [Escáner gratis](https://nexusterminalalerts.com/escaner.html)
+- [Transparencia: resultados medidos](https://nexusterminalalerts.com/transparencia/)
+- [Preguntas frecuentes](https://nexusterminalalerts.com/preguntas/)
+- [Glosario](https://nexusterminalalerts.com/glosario/)
+- [Por dónde empezar](https://nexusterminalalerts.com/empezar/)
+- [Mercado hoy](https://nexusterminalalerts.com/mercado-hoy/)
+- [Prensa](https://nexusterminalalerts.com/prensa/)
+
+## Indicadores
+- [ATR: cómo medir la volatilidad y dimensionar un stop](https://nexusterminalalerts.com/indicadores/atr-volatilidad.html)
+- [Gestión del riesgo básica: cuánto puede perderse en una operación](https://nexusterminalalerts.com/indicadores/gestion-del-riesgo-basica.html)
+- [Guías de indicadores técnicos](https://nexusterminalalerts.com/indicadores/)
+- [Medias móviles (SMA 20 y SMA 50): qué son y para qué sirven](https://nexusterminalalerts.com/indicadores/medias-moviles.html)
+- [RSI (índice de fuerza relativa): qué mide y cómo leerlo](https://nexusterminalalerts.com/indicadores/rsi.html)
+- [Soportes y resistencias: máximos y mínimos de 20 sesiones](https://nexusterminalalerts.com/indicadores/soportes-y-resistencias.html)
+- [Tendencia alcista, bajista o lateral: cómo se clasifica](https://nexusterminalalerts.com/indicadores/tendencia-alcista-y-bajista.html)
+
+## English
+- [Free scanner](https://nexusterminalalerts.com/en/escaner.html)
+- [Transparency](https://nexusterminalalerts.com/en/transparency/)
+- [FAQ](https://nexusterminalalerts.com/en/faq/)
+- [Glossary](https://nexusterminalalerts.com/en/glossary/)
+- [Where to start](https://nexusterminalalerts.com/en/start/)
+- [Press](https://nexusterminalalerts.com/en/press/)
+
+## Más
+- [Mapa del sitio](https://nexusterminalalerts.com/sitemap.xml)
+- [Feed Mercado hoy](https://nexusterminalalerts.com/feeds/mercado-hoy.xml)

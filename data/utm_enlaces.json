@@ -1,0 +1,68 @@
+{
+ "portada": {
+  "x": "https://nexusterminalalerts.com/?utm_source=x&utm_medium=social&utm_campaign=portada",
+  "tiktok": "https://nexusterminalalerts.com/?utm_source=tiktok&utm_medium=social&utm_campaign=portada",
+  "youtube": "https://nexusterminalalerts.com/?utm_source=youtube&utm_medium=social&utm_campaign=portada",
+  "instagram": "https://nexusterminalalerts.com/?utm_source=instagram&utm_medium=social&utm_campaign=portada",
+  "linkedin": "https://nexusterminalalerts.com/?utm_source=linkedin&utm_medium=social&utm_campaign=portada",
+  "telegram": "https://nexusterminalalerts.com/?utm_source=telegram&utm_medium=social&utm_campaign=portada",
+  "reddit": "https://nexusterminalalerts.com/?utm_source=reddit&utm_medium=community&utm_campaign=portada",
+  "email": "https://nexusterminalalerts.com/?utm_source=email&utm_medium=email&utm_campaign=portada",
+  "bio": "https://nexusterminalalerts.com/?utm_source=bio&utm_medium=social&utm_campaign=portada"
+ },
+ "escaner_gratis": {
+  "x": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=x&utm_medium=social&utm_campaign=escaner_gratis",
+  "tiktok": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=tiktok&utm_medium=social&utm_campaign=escaner_gratis",
+  "youtube": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=youtube&utm_medium=social&utm_campaign=escaner_gratis",
+  "instagram": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=instagram&utm_medium=social&utm_campaign=escaner_gratis",
+  "linkedin": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=linkedin&utm_medium=social&utm_campaign=escaner_gratis",
+  "telegram": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=telegram&utm_medium=social&utm_campaign=escaner_gratis",
+  "reddit": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=reddit&utm_medium=community&utm_campaign=escaner_gratis",
+  "email": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=email&utm_medium=email&utm_campaign=escaner_gratis",
+  "bio": "https://nexusterminalalerts.com/escaner-de-acciones-gratis.html?utm_source=bio&utm_medium=social&utm_campaign=escaner_gratis"
+ },
+ "planes": {
+  "x": "https://nexusterminalalerts.com/?utm_source=x&utm_medium=social&utm_campaign=planes#planes",
+  "tiktok": "https://nexusterminalalerts.com/?utm_source=tiktok&utm_medium=social&utm_campaign=planes#planes",
+  "youtube": "https://nexusterminalalerts.com/?utm_source=youtube&utm_medium=social&utm_campaign=planes#planes",
+  "instagram": "https://nexusterminalalerts.com/?utm_source=instagram&utm_medium=social&utm_campaign=planes#planes",
+  "linkedin": "https://nexusterminalalerts.com/?utm_source=linkedin&utm_medium=social&utm_campaign=planes#planes",
+  "telegram": "https://nexusterminalalerts.com/?utm_source=telegram&utm_medium=social&utm_campaign=planes#planes",
+  "reddit": "https://nexusterminalalerts.com/?utm_source=reddit&utm_medium=community&utm_campaign=planes#planes",
+  "email": "https://nexusterminalalerts.com/?utm_source=email&utm_medium=email&utm_campaign=planes#planes",
+  "bio": "https://nexusterminalalerts.com/?utm_source=bio&utm_medium=social&utm_campaign=planes#planes"
+ },
+ "transparencia": {
+  "x": "https://nexusterminalalerts.com/transparencia/?utm_source=x&utm_medium=social&utm_campaign=transparencia",
+  "tiktok": "https://nexusterminalalerts.com/transparencia/?utm_source=tiktok&utm_medium=social&utm_campaign=transparencia",
+  "youtube": "https://nexusterminalalerts.com/transparencia/?utm_source=youtube&utm_medium=social&utm_campaign=transparencia",
+  "instagram": "https://nexusterminalalerts.com/transparencia/?utm_source=instagram&utm_medium=social&utm_campaign=transparencia",
+  "linkedin": "https://nexusterminalalerts.com/transparencia/?utm_source=linkedin&utm_medium=social&utm_campaign=transparencia",
+  "telegram": "https://nexusterminalalerts.com/transparencia/?utm_source=telegram&utm_medium=social&utm_campaign=transparencia",
+  "reddit": "https://nexusterminalalerts.com/transparencia/?utm_source=reddit&utm_medium=community&utm_campaign=transparencia",
+  "email": "https://nexusterminalalerts.com/transparencia/?utm_source=email&utm_medium=email&utm_campaign=transparencia",
+  "bio": "https://nexusterminalalerts.com/transparencia/?utm_source=bio&utm_medium=social&utm_campaign=transparencia"
+ },
+ "indicadores": {
+  "x": "https://nexusterminalalerts.com/indicadores/?utm_source=x&utm_medium=social&utm_campaign=indicadores",
+  "tiktok": "https://nexusterminalalerts.com/indicadores/?utm_source=tiktok&utm_medium=social&utm_campaign=indicadores",
+  "youtube": "https://nexusterminalalerts.com/indicadores/?utm_source=youtube&utm_medium=social&utm_campaign=indicadores",
+  "instagram": "https://nexusterminalalerts.com/indicadores/?utm_source=instagram&utm_medium=social&utm_campaign=indicadores",
+  "linkedin": "https://nexusterminalalerts.com/indicadores/?utm_source=linkedin&utm_medium=social&utm_campaign=indicadores",
+  "telegram": "https://nexusterminalalerts.com/indicadores/?utm_source=telegram&utm_medium=social&utm_campaign=indicadores",
+  "reddit": "https://nexusterminalalerts.com/indicadores/?utm_source=reddit&utm_medium=community&utm_campaign=indicadores",
+  "email": "https://nexusterminalalerts.com/indicadores/?utm_source=email&utm_medium=email&utm_campaign=indicadores",
+  "bio": "https://nexusterminalalerts.com/indicadores/?utm_source=bio&utm_medium=social&utm_campaign=indicadores"
+ },
+ "faq": {
+  "x": "https://nexusterminalalerts.com/preguntas/?utm_source=x&utm_medium=social&utm_campaign=faq",
+  "tiktok": "https://nexusterminalalerts.com/preguntas/?utm_source=tiktok&utm_medium=social&utm_campaign=faq",
+  "youtube": "https://nexusterminalalerts.com/preguntas/?utm_source=youtube&utm_medium=social&utm_campaign=faq",
+  "instagram": "https://nexusterminalalerts.com/preguntas/?utm_source=instagram&utm_medium=social&utm_campaign=faq",
+  "linkedin": "https://nexusterminalalerts.com/preguntas/?utm_source=linkedin&utm_medium=social&utm_campaign=faq",
+  "telegram": "https://nexusterminalalerts.com/preguntas/?utm_source=telegram&utm_medium=social&utm_campaign=faq",
+  "reddit": "https://nexusterminalalerts.com/preguntas/?utm_source=reddit&utm_medium=community&utm_campaign=faq",
+  "email": "https://nexusterminalalerts.com/preguntas/?utm_source=email&utm_medium=email&utm_campaign=faq",
+  "bio": "https://nexusterminalalerts.com/preguntas/?utm_source=bio&utm_medium=social&utm_campaign=faq"
+ }
+}

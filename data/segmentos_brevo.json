@@ -1,0 +1,32 @@
+{
+ "eeuu": {
+  "nombre": "Acciones de EE. UU.",
+  "regla": "se apuntó desde /acciones/ o el escáner de acciones",
+  "envio": "resumen de amplitud y RSI extremos",
+  "atributo_brevo": "INTERES=eeuu"
+ },
+ "cripto": {
+  "nombre": "Criptomonedas",
+  "regla": "clics en cripto",
+  "envio": "lectura técnica de las criptos del escáner",
+  "atributo_brevo": "INTERES=cripto"
+ },
+ "divisas": {
+  "nombre": "Divisas",
+  "regla": "clics en forex",
+  "envio": "lectura de los 28 pares del escáner",
+  "atributo_brevo": "INTERES=divisas"
+ },
+ "europa": {
+  "nombre": "Mercados europeos",
+  "regla": "visita a Europa (Pro)",
+  "envio": "resumen de Madrid, Londres, Fráncfort y París",
+  "atributo_brevo": "INTERES=europa"
+ },
+ "aprender": {
+  "nombre": "Aprender análisis técnico",
+  "regla": "visita a /indicadores/ o /aprender.html",
+  "envio": "una guía de indicador por semana",
+  "atributo_brevo": "INTERES=aprender"
+ }
+}

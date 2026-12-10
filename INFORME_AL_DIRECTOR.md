@@ -1,106 +1,239 @@
-# INFORME AL DIRECTOR — Nexus Terminal · 2026-12-09
+# INFORME AL DIRECTOR — Nexus Terminal · 2026-12-10
 
 Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector · Nexus Terminal, Jefatura de Vector.
+**Motores reales del equipo: 159** (13 existentes + 146 nuevos) · de ventas y captación: 100.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 71 de 71 (ok 65 · avisos 6 · errores 0) en 2 s.
-- Total del equipo: 84 motores reales (13 existentes + 71 nuevos).
-- Cambios aplicados hoy en la web: 2 · propuestas listas: 27.
+- Motores nuevos ejecutados hoy: 146 de 146 (ok 125 · avisos 21 · errores 0) en 4 s.
+- Total del equipo: 159 motores reales (13 existentes + 146 nuevos).
+- Cambios aplicados hoy en la web: 59 · propuestas listas: 52.
 
 ## Ventas y captación de clientes
 - **afiliados_brokers**: Lista de socios y plantilla de contacto actualizadas
 - **alianzas_educadores**: Mensaje de alianzas con educadores preparado
-- **amplitud_mercado**: Amplitud: 26.4 % suben, 48.6 % sobre media de 50. Texto diario listo.
+- **amplitud_mercado**: Amplitud: 47.6 % suben, 46.5 % sobre media de 50. Texto diario listo.
+- **amplitud_mundo**: es: 56 % sobre su SMA50 (RSI mediano 54); gb: 67 % sobre su SMA50 (RSI mediano 65); de: 68 % sobre su SMA50 (RSI mediano 56); fr: 78 % sobre su SMA50 (RSI mediano 60); jp: 55 % sobre su SMA50 (RSI mediano 52)
 - **backlinks_prospectos**: Prospectos de enlaces actualizados
+- **benchmark_semanal**: Nexus: 156 páginas con datos estructurados, 18 con FAQ, 164 con hreflang; competidores medidos: 3
+- **bienvenida_pro**: Bienvenida a Pro redactada; se usa cuando el dueño la apruebe
+- **cadena_resumen**: 5 enlaces entre mercados, 0 vigentes hoy; los porcentajes del historial describen el pasado y no incluyen el acierto de «siempre lo mismo»
 - **calendario_estacional**: Calendario con 6 hitos económicos próximos
 - **calendario_eventos**: 6 eventos económicos en los próximos 14 días: 12-10 Consumer Price Index; 12-15 Producer Price Index; 12-16 Advance Monthly Sales for Retail and Food Services
 - **cerca_maximos**: 8 cerca de máximos de 20 sesiones y 8 cerca de mínimos entre los más líquidos
+- **checkout_friccion**: 6 puntos de fricción en el camino de pago
+- **colaboraciones_micro**: Kit de 20 colaboraciones listo (hoja de seguimiento vacía: no se inventan cuentas)
+- **comparativas_borradores**: Borrador de comparativa «Nexus vs stockanalysis.com» listo (esquema con datos medidos)
 - **competencia_posicion**: 3 competidores analizados; diferencial: transparencia pública de resultados
-- **cro_paginas**: 6 páginas puntuadas · media 8.2/10 · la más floja: como.html (6/10)
-- **cruces_sma**: 88 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: SGOV, VBIL, VCSH, PCAR, BIL
+- **cripto_resumen**: 18 criptos: 1 en tendencia alcista, RSI mediano 31; RSI>70: ninguna; RSI<30: BTCEUR, BTCGBP, BTCUSD, ETHUSD, LINKUSD, QNTUSD, TAOUSD; más volátiles: XMRUSD 15.6 %, ZECUSD 14.9 %, ETHUSD 11.4 % (descriptivo, no recomendación)
+- **cro_paginas**: 6 páginas puntuadas · media 8.3/10 · la más floja: como.html (6/10)
+- **cruces_sma**: 91 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: BIL, SGOV, SHY, VBIL, VGSH
+- **cta_sobre_el_pliegue**: 4 páginas con botón tarde y 0 sin botón
 - **cta_variantes**: Variantes de CTA propuestas
 - **directorios_gratis**: Fichas de directorios listas (8 sitios)
+- **distribucion_retornos**: Retornos de 2344 señales: mediana 0.00 %, 5 % peores por debajo de -19.65 %, peor -169.46 %, mejor 92.02 %; 25.0 % perdieron más del 5 %
 - **email_bienvenida**: Secuencias de bienvenida ES/EN redactadas; solo se envían tras aprobación en Brevo
+- **email_entregabilidad_dns**: Consulta DNS no disponible desde esta ejecución; se repite la semana próxima
 - **email_free_a_pro**: Flujo gratis→Pro redactado (3 correos)
+- **emails_postsuscripcion**: 3 correos tras la suscripción redactados (plantilla)
 - **embudo_gratis_pro**: 9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html
+- **encuesta_baja**: Encuesta de baja de una pregunta lista
+- **enlaces_portada**: Franja de enlaces internos en la portada al día
+- **exceso_por_mes**: 3 meses con datos; el exceso sobre la base fue negativo en 3
 - **faq_nexus**: FAQ pública ES/EN publicada (7 preguntas) con datos estructurados
+- **formulario_salida**: Propuesta de mensaje de salida lista
+- **fuente_alternativa**: Segunda fuente: sin respuesta hoy (red o fuente); se repite mañana
+- **fx_resumen**: Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.4), más débil AUD (-1.8). Descriptivo; no predice.
+- **glosario_trading**: Glosario ES/EN al día (20 términos)
+- **hitos_cliente**: Mensajes de hito (mes 1 y 3) redactados
+- **hora_optima**: Horas de publicación de partida (aún sin datos propios medidos)
+- **indexnow_cobertura**: 55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí
 - **indicadores_hub**: 14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner
-- **instagram_carruseles**: Carrusel: Volatilidad: ATR en 1 minuto
+- **instagram_carruseles**: Carrusel: Cómo medimos nuestras señales en público (y por qué)
+- **intencion_comercial**: 6 búsquedas de comprador sin página propia de 14
+- **jsonld_cobertura**: Cada clase de página tiene su tipo de dato estructurado
+- **kit_prensa_pagina**: Kit de prensa ES/EN al día
 - **landing_hispanos**: 2 búsquedas hispanas sin cubrir
 - **lead_magnets**: 3 imanes propuestos para captar suscriptores
+- **limites_gratis_pro**: Planes coherentes en ES/EN (5 ventajas Gratis, 4 Pro; 1 pendientes de activar, avisadas)
 - **linkedin_post**: Post de LinkedIn preparado
+- **llms_txt**: llms.txt al día (36 líneas)
+- **localizacion_ejemplos**: Sin fechas europeas en páginas EN; 5 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)
+- **mercado_hoy_pagina**: Mercado hoy: 6 mercados, historial de 1 días
+- **moderacion_comunidad**: Telegram enlazado en 82 páginas ES y 82 EN
+- **motor2_honestidad**: 33 evaluaciones; 15 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica
+- **nap_consistencia**: El correo de contacto coincide en todas las páginas (contacto@nexusterminalalerts.com)
 - **newsletter_semanal**: Boletín semanal redactado
-- **paginas_simbolos**: 0 páginas de valores publicadas/actualizadas con el cierre del 2026-12-07 (40 valores × 2 idiomas + hubs)
+- **objeciones_faq**: 6 páginas clave con 11 dudas sin contestar junto al plan Pro
+- **ofertas_de_entrada**: 3 ofertas de entrada diseñadas (plantilla); ningún precio tocado
+- **opengraph_twitter**: 2 páginas con etiquetas de compartir incompletas
+- **pagina_404_recupera**: Página 404 de la marca al día
+- **pagina_links_bio**: Página de enlaces para la bio al día (noindex)
+- **paginas_cripto**: 0 páginas escritas/actualizadas (16 activos × 2 idiomas + hubs) con el cierre del 2026-12-08
+- **paginas_forex**: 58 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-08
+- **paginas_huerfanas**: Todas las páginas reciben algún enlace interno
+- **paginas_long_tail**: 1 borradores de cola larga (de 1 búsquedas sin página; 0 con IA)
+- **paginas_simbolos**: 0 páginas de valores publicadas/actualizadas con el cierre del 2026-12-08 (40 valores × 2 idiomas + hubs)
+- **pixels_medicion**: Medición activa: Cloudflare Web Analytics · sin instalar: 5
+- **preguntas_sin_respuesta**: 1 de 30 preguntas típicas sin respuesta en la base de conocimiento
 - **prensa_pitches**: 3 ángulos de prensa renovados
 - **pricing_propuesta**: Propuesta de pruebas de precio y plan anual (sin cambiar nada)
 - **producthunt_lanzamiento**: Kit de lanzamiento preparado
+- **programas_afiliados_nuevos**: Marco de afiliación y programa propio de embajadores redactado
+- **prueba_titulares**: 4 pruebas de título preparadas esta semana
+- **racha_aciertos**: Racha máxima de aciertos 14 y de fallos 15 en 2344 señales; con puro azar (50 %) se esperaría una racha de unas 11: compatible con el azar
+- **reciclaje_contenido**: 5 piezas descriptivas preparadas con el cierre del 2026-12-08
 - **reddit_respuestas**: Respuestas tipo preparadas
 - **referidos_propuesta**: Programa de referidos diseñado (propuesta)
 - **resenas_reales**: 0 opiniones reales válidas; no se inventa ninguna
-- **resumen_diario_email**: Resumen diario del 2026-12-07 preparado para aprobar (correo y Telegram)
-- **rsi_extremos**: RSI más alto: BOXX 94, INSM 89, SNXX 89 · más bajo: SNDK 5, INTU 18, KRE 19
+- **resumen_diario_email**: Resumen diario del 2026-12-08 preparado para aprobar (correo y Telegram)
+- **rsi_extremos**: RSI más alto: RITR 99, CBRG 96, BOXX 94 · más bajo: SNDK 5, IBIT 20, KRE 22
+- **rss_mercado_hoy**: Feed RSS con 1 entradas al día
+- **ruta_aprendizaje**: Ruta de aprendizaje ES/EN al día
+- **secuencia_reenganche**: Secuencia de reenganche ES/EN redactada (0 con IA)
+- **segmentos_intereses**: 5 segmentos por interés definidos (data/segmentos_brevo.json)
+- **senales_dia_semana**: 6 días con datos suficientes; alguna diferencia fuera del margen: confirmar con más datos
+- **senales_duracion**: Duración media de una señal cerrada: 7.1 días (mediana 7.0, máx. 10) sobre 2344 señales
 - **seo_brechas**: 7 búsquedas objetivo sin página (4 ES, 3 EN)
 - **telegram_comunidad**: Plan semanal de Telegram renovado
 - **tiktok_guiones**: 3 guiones de TikTok
-- **transparencia_pagina**: Página de transparencia actualizada: 2298 señales cerradas, acierto 50.0 %, exceso -6.55 % (se publica aunque sea negativo)
+- **transparencia_pagina**: Página de transparencia actualizada: 2344 señales cerradas, acierto 49.8 %, exceso -6.64 % (se publica aunque sea negativo)
+- **utm_enlaces**: 6 destinos × 9 canales con UTM (sin cambios)
+- **velocidad_psi**: PSI móvil: sin respuesta de la API hoy (cuota o red)
+- **verificaciones_buscadores**: 1 de 3 verificaciones presentes; faltan: Google (archivo google….html o meta), Bing (msvalidate.01)
 - **x_hilos_diarios**: Hilo diario preparado
-- **youtube_guiones**: Guion de YouTube: Gestión del riesgo: cuánto arriesgar por operación
+- **youtube_guiones**: Guion de YouTube: Qué es la amplitud de mercado
 
 ## Top 5 acciones para la Dirección
+- checkout_friccion: Corregir: analisis-tecnico-para-principiantes.html: no dice que el pago es seguro con Stripe
+- colaboraciones_micro: Buscar 5 cuentas reales con las búsquedas del kit
+- comparativas_borradores: Revisar y publicar la comparativa con stockanalysis.com
 - cro_paginas: Reforzar la conversión de como.html (falta enlace a transparencia, FAQ o Telegram)
-- embudo_gratis_pro: Añadir llamada a crear cuenta gratis en escaner.html
-- lead_magnets: Aprobar un imán y publicarlo con formulario
-- seo_brechas: Crear página para: what is drawdown
-- actions_salud: Revisar workflow fallido: Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)
+- cta_sobre_el_pliegue: Subir el botón en como.html (80 %)
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
 - `MOTORES.md`
-- `sitemap.xml`
+- `divisas/AUDCAD.html`
+- `divisas/AUDCHF.html`
+- `divisas/AUDJPY.html`
+- `divisas/AUDNZD.html`
+- `divisas/AUDUSD.html`
+- `divisas/CADCHF.html`
+- `divisas/CADJPY.html`
+- `divisas/CHFJPY.html`
+- `divisas/EURAUD.html`
+- `divisas/EURCAD.html`
+- `divisas/EURCHF.html`
+- `divisas/EURGBP.html`
+- `divisas/EURJPY.html`
+- `divisas/EURNZD.html`
+- `divisas/EURUSD.html`
+- `divisas/GBPAUD.html`
+- `divisas/GBPCAD.html`
+- `divisas/GBPCHF.html`
+- `divisas/GBPJPY.html`
+- `divisas/GBPNZD.html`
+- `divisas/GBPUSD.html`
+- `divisas/NZDCAD.html`
+- `divisas/NZDCHF.html`
+- `divisas/NZDJPY.html`
+- `divisas/NZDUSD.html`
+- `divisas/USDCAD.html`
+- `divisas/USDCHF.html`
+- `divisas/USDJPY.html`
+- `divisas/index.html`
+- `en/forex/AUDCAD.html`
+- `en/forex/AUDCHF.html`
+- `en/forex/AUDJPY.html`
+- `en/forex/AUDNZD.html`
+- `en/forex/AUDUSD.html`
+- `en/forex/CADCHF.html`
+- `en/forex/CADJPY.html`
+- `en/forex/CHFJPY.html`
+- `en/forex/EURAUD.html`
+- `en/forex/EURCAD.html`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_brokers.md`
 - `propuestas/alianzas_educadores.md`
 - `propuestas/backlinks_prospectos.md`
+- `propuestas/benchmark_semanal.md`
+- `propuestas/bienvenida_pro.md`
 - `propuestas/calendario_estacional.md`
+- `propuestas/colaboraciones_micro.md`
+- `propuestas/comparativas_borradores.md`
 - `propuestas/competencia_posicion.md`
 - `propuestas/cta_variantes.md`
 - `propuestas/directorios_gratis.md`
 - `propuestas/email_bienvenida.md`
 - `propuestas/email_free_a_pro.md`
+- `propuestas/emails_postsuscripcion.md`
+- `propuestas/encuesta_baja.md`
+- `propuestas/exceso_por_mes.md`
+- `propuestas/formulario_salida.md`
+- `propuestas/hitos_cliente.md`
+- `propuestas/hora_optima.md`
 - `propuestas/instagram_carruseles.md`
+- `propuestas/intencion_comercial.md`
 - `propuestas/landing_hispanos.md`
 - `propuestas/lead_magnets.md`
+- `propuestas/limites_gratis_pro.md`
 - `propuestas/linkedin_post.md`
+- `propuestas/moderacion_comunidad.md`
 - `propuestas/newsletter_semanal.md`
+- `propuestas/objeciones_faq.md`
+- `propuestas/ofertas_de_entrada.md`
+- `propuestas/paginas_long_tail.md`
 - `propuestas/peores_senales.md`
+- `propuestas/preguntas_sin_respuesta.md`
 - `propuestas/prensa_pitches.md`
 - `propuestas/pricing_propuesta.md`
 - `propuestas/producthunt_lanzamiento.md`
+- `propuestas/programas_afiliados_nuevos.md`
+- `propuestas/prueba_titulares.md`
+- `propuestas/reciclaje_contenido.md`
 - `propuestas/reddit_respuestas.md`
 - `propuestas/referidos_propuesta.md`
-- `propuestas/resenas_reales.md`
-- `propuestas/resumen_diario_email.md`
-- `propuestas/seo_brechas.md`
-- `propuestas/telegram_comunidad.md`
-- `propuestas/tiktok_guiones.md`
-- `propuestas/x_hilos_diarios.md`
-- `propuestas/youtube_guiones.md`
 
 ## Alertas
-- titulos_meta (aviso): 122 páginas revisadas · 18 avisos de longitud/vacíos · 0 títulos duplicados
-- calidad_senales (aviso): 4626 activos revisados · 55 con datos dudosos (1.19 %)
-- json_publicos_salud (aviso): 27 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json
-- secretos_pii (aviso): 1 archivos con posibles secretos o correos personales (valores NO mostrados)
+- titulos_meta (aviso): 166 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados
+- sitemap_cobertura (aviso): 220 URLs en sitemap · 0 páginas del repo sin entrada · 58 entradas sin archivo · robots ok
+- enlaces_rotos (aviso): 2582 enlaces internos revisados · 2 destinos rotos
+- json_publicos_salud (aviso): 30 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json
+- calidad_senales (aviso): 4626 activos revisados · 56 con datos dudosos (1.21 %)
 - embudo_gratis_pro (aviso): 9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html
+- objeciones_faq (aviso): 6 páginas clave con 11 dudas sin contestar junto al plan Pro
+- checkout_friccion (aviso): 6 puntos de fricción en el camino de pago
+- cta_sobre_el_pliegue (aviso): 4 páginas con botón tarde y 0 sin botón
+- preguntas_sin_respuesta (aviso): 1 de 30 preguntas típicas sin respuesta en la base de conocimiento
+- hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
 - actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)
+- opengraph_twitter (aviso): 2 páginas con etiquetas de compartir incompletas
+- canonicales (aviso): 20 páginas con canonical ausente, repetido o ajeno
+- profundidad_clics (aviso): 99 páginas a más de 3 clics o fuera del alcance de la portada
+- imagenes_lazy_dims (aviso): 8 páginas con imágenes sin tamaño o sin lazy (ver detalle)
+- verificaciones_buscadores (aviso): 1 de 3 verificaciones presentes; faltan: Google (archivo google….html o meta), Bing (msvalidate.01)
+- indexnow_cobertura (aviso): 55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí
+- uptime_urls (aviso): 0/8 direcciones responden 200 · fallan: https://nexusterminalalerts.com/, https://nexusterminalalerts.com/sitemap.xml, https://nexusterminalalerts.com/escaner.html
+- cuadro_mando_datos (aviso): 1 archivos de datos sin actualizar en más de 10 días
+- secretos_pii (aviso): 1 archivos con posibles secretos o correos personales (valores NO mostrados)
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precio, referidos, correos y redes en `propuestas/`; nada de eso se aplica solo.
 - Cuentas gratuitas por abrir para crecer: Product Hunt, AlternativeTo, directorios y comunidades (las fichas ya están en `propuestas/`).
 - Si añades Brevo para el resumen diario por correo, aprobar la secuencia de bienvenida (propuestas/email_bienvenida.md).
-- Hay un correo personal o una clave visible en el repo público: cuenta-config.js
 - Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Decidir si se prueba un precio mayor o un plan anual (propuestas/pricing_propuesta.md)
 - Crear cuentas gratuitas en Product Hunt/AlternativeTo/SaaSHub cuando quiera lanzar (fichas en propuestas/directorios_gratis.md)
+- Elegir la oferta de entrada al plan Pro (propuestas/ofertas_de_entrada.md); activar la prueba en Stripe solo si lo apruebas
+- Pegar la bienvenida en la confirmación de Stripe / Brevo cuando la apruebes
+- Aprobar la secuencia postsuscripción en Brevo
+- Aprobar la secuencia de reenganche y cargarla en Brevo
+- Aprobar el mensaje de salida antes de instalarlo
+- Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
+- Activar la encuesta en la baja de Brevo / cancelación de Stripe
+- Decidir si se abre el programa de embajadores y su recompensa
+- Aprobar los mensajes de hito en Brevo
+- Verificar nexusterminalalerts.com en Google Search Console y Bing Webmaster (gratis)
+- Hay un correo personal o una clave visible en el repo público: cuenta-config.js
 
 — Equipo Vector · Nexus Terminal, Jefatura de Vector

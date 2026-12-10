@@ -9,7 +9,7 @@ SITE = "https://nexusterminalalerts.com"
 EMAIL = "contacto@nexusterminalalerts.com"
 REPO = "ivanjalda/nexus-terminal"
 
-MODULOS = ["m_auditoria", "m_datos", "m_contenido", "m_ventas", "m_social"]
+MODULOS = ["m_auditoria", "m_datos", "m_contenido", "m_ventas", "m_social", "m_conversion", "m_captacion", "m_live", "m_datos2", "m_confianza"]
 
 REGLAS_IA = ("Eres parte del equipo de Nexus Terminal, escáner de acciones, cripto y forex con lectura técnica diaria y resultados medidos en público. "
              "Contenido solo informativo y educativo. PROHIBIDO: prometer o insinuar rentabilidad, ganancias o resultados; garantías; 'sin riesgo'; recomendaciones de comprar o vender; "
