@@ -1,6 +1,6 @@
 # Programa de referidos (propuesta)
 
-> propuesta (requiere aprobación) · Equipo Vector · Nexus Terminal · generado el 2026-12-09
+> propuesta (requiere aprobación) · Equipo Vector · Nexus Terminal · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 **Idea:** cada usuario obtiene un enlace; si un invitado crea cuenta y se mantiene activo 14 días, ambos reciben un mes de Pro gratis.

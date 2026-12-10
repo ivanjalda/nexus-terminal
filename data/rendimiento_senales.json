@@ -1,28 +1,28 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "total": {
-  "n": 2298,
-  "acierto_pct": 50.0,
+  "n": 2344,
+  "acierto_pct": 49.8,
   "retorno_medio_pct": -0.63,
   "mediana_pct": 0.0,
-  "base_media_pct": 5.92,
-  "exceso_pct": -6.55
+  "base_media_pct": 6.01,
+  "exceso_pct": -6.64
  },
  "stocks": {
-  "n": 2193,
-  "acierto_pct": 49.2,
+  "n": 2238,
+  "acierto_pct": 49.1,
   "retorno_medio_pct": -0.76,
-  "mediana_pct": -0.06,
-  "base_media_pct": 6.37,
-  "exceso_pct": -7.13
+  "mediana_pct": -0.08,
+  "base_media_pct": 6.47,
+  "exceso_pct": -7.23
  },
  "crypto": {
-  "n": 62,
-  "acierto_pct": 67.7,
-  "retorno_medio_pct": 3.11,
-  "mediana_pct": 0.28,
-  "base_media_pct": -5.31,
-  "exceso_pct": 8.42
+  "n": 63,
+  "acierto_pct": 68.3,
+  "retorno_medio_pct": 3.06,
+  "mediana_pct": 0.24,
+  "base_media_pct": -5.39,
+  "exceso_pct": 8.45
  },
  "fx": {
   "n": 43,
@@ -33,19 +33,19 @@
   "exceso_pct": 1.48
  },
  "long": {
-  "n": 989,
-  "acierto_pct": 48.8,
-  "retorno_medio_pct": -1.44,
-  "mediana_pct": -0.02,
-  "base_media_pct": 5.8,
-  "exceso_pct": -7.24
+  "n": 1011,
+  "acierto_pct": 48.6,
+  "retorno_medio_pct": -1.43,
+  "mediana_pct": -0.05,
+  "base_media_pct": 5.9,
+  "exceso_pct": -7.33
  },
  "short": {
-  "n": 1309,
+  "n": 1333,
   "acierto_pct": 50.8,
-  "retorno_medio_pct": -0.02,
+  "retorno_medio_pct": -0.03,
   "mediana_pct": 0.15,
-  "base_media_pct": 6.01,
-  "exceso_pct": -6.02
+  "base_media_pct": 6.1,
+  "exceso_pct": -6.13
  }
 }

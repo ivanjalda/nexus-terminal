@@ -24,8 +24,8 @@ Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a cliente
 | 14 | titulos_meta | Jefa de SEO | Audita títulos y descripciones: longitud, vacíos y duplicados en todas las páginas | HTML del repo | diaria |  | aviso |
 | 15 | schema_json | Jefa de SEO | Valida que todo el JSON-LD (schema.org) de cada página sea JSON correcto y tenga los campos básicos | HTML del repo | diaria |  | ok |
 | 16 | hreflang_pares | Jefa de SEO | Comprueba que cada página con hreflang tenga su par recíproco ES/EN y que apunte a una página que existe | HTML del repo | diaria |  | ok |
-| 17 | sitemap_cobertura | Jefa de SEO | Compara las páginas del repo con sitemap.xml (faltan, sobran, fechas) y valida robots.txt | sitemap.xml + HTML | diaria |  | aviso |
-| 18 | enlaces_rotos | Ingeniería Web | Revisa todos los enlaces internos de todas las páginas y lista los que no llevan a ningún archivo | HTML del repo | diaria |  | aviso |
+| 17 | sitemap_cobertura | Jefa de SEO | Compara las páginas del repo con sitemap.xml (faltan, sobran, fechas) y valida robots.txt | sitemap.xml + HTML | diaria |  | ok |
+| 18 | enlaces_rotos | Ingeniería Web | Revisa todos los enlaces internos de todas las páginas y lista los que no llevan a ningún archivo | HTML del repo | diaria |  | ok |
 | 19 | alt_imagenes | Jefa de SEO | Pone texto alternativo (alt) a las imágenes sin él en artículos y guías (accesibilidad + SEO de imágenes) | HTML de artículos/guías | diaria |  | ok |
 | 20 | encabezados | Jefa de SEO | Revisa que cada página tenga un único H1 y que los niveles H2/H3 sigan un orden lógico | HTML del repo | diaria |  | ok |
 | 21 | accesibilidad | Ingeniería Web | Comprueba lo básico de accesibilidad: idioma, viewport, texto de enlaces, contraste declarado y etiquetas de formulario | HTML del repo | diaria |  | ok |
@@ -34,7 +34,7 @@ Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a cliente
 | 24 | disclaimers | Cumplimiento y Transparencia | Comprueba que cada página con contenido de inversión lleve el aviso «no es asesoramiento financiero / riesgo de pérdida» | HTML del repo | diaria |  | ok |
 | 25 | secretos_pii | Cumplimiento y Transparencia | Busca claves, tokens y correos personales en un repositorio público (se avisa sin mostrar el valor) | todo el repo | diaria |  | aviso |
 | 26 | email_marca | Cumplimiento y Transparencia | Verifica que el único contacto visible sea el correo de la marca y que no aparezca ningún gmail personal en las páginas | HTML del repo | diaria |  | ok |
-| 27 | uptime_urls | Ingeniería Web | Comprueba que la portada, el escáner, los datos y las guías respondan 200 desde internet | nexusterminalalerts.com | diaria |  | aviso |
+| 27 | uptime_urls | Ingeniería Web | Comprueba que la portada, el escáner, los datos y las guías respondan 200 desde internet | nexusterminalalerts.com | diaria |  | ok |
 | 28 | actions_salud | Ingeniería Web | Lee las últimas ejecuciones de GitHub Actions de este repo y avisa de las que fallaron en las últimas 24 h | GitHub API | diaria |  | aviso |
 | 29 | cobertura_legal | Cumplimiento y Transparencia | Comprueba que legal.html ES y EN existan y estén enlazadas en el pie de las páginas principales y generadas | HTML del repo | diaria |  | ok |
 | 30 | peso_paginas | Ingeniería Web | Mide el peso de páginas, imágenes y JSON públicos (results.json pesa en cada visita) y propone aligerar | archivos del repo | diaria |  | ok |
@@ -156,11 +156,11 @@ Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a cliente
 | 146 | revision_claims_ia | Cumplimiento y Transparencia | Segunda revisión de TODO texto generado por IA (propuestas y borradores): promesas de rentabilidad, «comprar ahora», precios objetivo, garantías, y menciones a la cartera de prueba sin decir que es ficticia | propuestas/ + data/ | diaria |  | ok |
 | 147 | auditoria_enlaces_afiliados | Cumplimiento y Transparencia | Comprueba que todo enlace a Amazon/afiliados lleve su aviso visible y rel=sponsored (exigido por la FTC) en cada página que lo contenga | HTML del repo | diaria |  | ok |
 | 148 | cuadro_mando_datos | Ingeniería Web | Panel único con la edad de cada archivo de datos y de estado (data/ y estado/): qué está al día, qué se quedó viejo y qué no tiene fecha | data/ + estado/ + JSON de la raíz | diaria |  | aviso |
-| 149 | runtime_workflows | Ingeniería Web | Mide cuánto tarda cada workflow de este repo en las últimas 24 h y avisa si el total diario se acerca al presupuesto de 20 minutos por repositorio | GitHub API | diaria |  | ok |
+| 149 | runtime_workflows | Ingeniería Web | Mide cuánto tarda cada workflow de este repo en las últimas 24 h y avisa si el total diario se acerca al presupuesto de 20 minutos por repositorio | GitHub API | diaria |  | aviso |
 | 150 | ancho_pantalla_completa | Ingeniería Web | Vigila la regla de la casa: todas las páginas deben ocupar todo el ancho de la pantalla (sin columna estrecha centrada con los lados vacíos) | CSS de las páginas | diaria |  | ok |
 | 151 | pruebas_de_humo | Ingeniería Web | Prueba de humo semanal para móvil de las páginas clave: viewport, ancho fijo en píxeles, botones táctiles y texto legible | HTML del repo | semanal |  | ok |
 | 152 | indexnow_cobertura | Jefa de SEO | Compara las páginas del sitemap con las que se avisaron a Bing/Yandex por IndexNow y comprueba que el archivo de clave existe | sitemap.xml + data/indexnow.json | diaria | sí | aviso |
-| 153 | email_entregabilidad_dns | Responsable de Email y Telegram | Comprueba por DNS público que el dominio del correo de la marca tiene SPF, DKIM de Brevo y DMARC (sin ellos los correos de venta caen en spam) | DNS público (DoH) | semanal | sí | ok |
+| 153 | email_entregabilidad_dns | Responsable de Email y Telegram | Comprueba por DNS público que el dominio del correo de la marca tiene SPF, DKIM de Brevo y DMARC (sin ellos los correos de venta caen en spam) | DNS público (DoH) | semanal | sí | aviso |
 | 154 | certificado_tls | Ingeniería Web | Mide los días que le quedan al certificado HTTPS del dominio y avisa con tiempo | conexión TLS | semanal |  | ok |
 | 155 | velocidad_psi | Ingeniería Web | Mide con PageSpeed Insights (gratis) la nota móvil de 2 páginas al día (rotan) y guarda la evolución | API PageSpeed Insights | diaria | sí | ok |
 | 156 | nap_consistencia | Cumplimiento y Transparencia | Comprueba que el correo de contacto sea el mismo en todas las páginas (nunca uno personal) y que el nombre de la marca no varíe | HTML del repo | semanal | sí | ok |

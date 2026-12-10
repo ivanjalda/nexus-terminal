@@ -1,13 +1,13 @@
 {
- "resumen": "Página de transparencia actualizada: 2298 señales cerradas, acierto 50.0 %, exceso -6.55 % (se publica aunque sea negativo)",
+ "resumen": "Página de transparencia actualizada: 2344 señales cerradas, acierto 49.8 %, exceso -6.64 % (se publica aunque sea negativo)",
  "metricas": {
-  "senales": 2298
+  "senales": 2344
  },
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.4,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "transparencia_pagina",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

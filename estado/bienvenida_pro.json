@@ -1,0 +1,13 @@
+{
+ "resumen": "Bienvenida a Pro redactada; se usa cuando el dueño la apruebe",
+ "dueno": [
+  "Pegar la bienvenida en la confirmación de Stripe / Brevo cuando la apruebes"
+ ],
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Jefe de Crecimiento",
+ "motor": "bienvenida_pro",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefe de Crecimiento"
+}

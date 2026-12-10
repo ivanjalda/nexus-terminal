@@ -1,0 +1,19 @@
+{
+ "estado": "aviso",
+ "resumen": "4 páginas con botón tarde y 0 sin botón",
+ "acciones": [
+  "Subir el botón en como.html (80 %)"
+ ],
+ "detalle": [
+  "como.html (80 %)",
+  "aprender.html (91 %)",
+  "en/como.html (79 %)",
+  "en/aprender.html (90 %)"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "cta_sobre_el_pliegue",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
+}

@@ -1,0 +1,13 @@
+{
+ "resumen": "3 correos tras la suscripción redactados (plantilla)",
+ "dueno": [
+  "Aprobar la secuencia postsuscripción en Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Telegram",
+ "motor": "emails_postsuscripcion",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Responsable de Email y Telegram"
+}

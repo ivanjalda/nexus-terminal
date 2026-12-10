@@ -1,13 +1,9 @@
 {
  "estado": "aviso",
- "resumen": "122 páginas revisadas · 18 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "224 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
-   [
-    "index.html",
-    "título largo (82)"
-   ],
    [
     "escaner-de-acciones-gratis.html",
     "título largo (73)"
@@ -15,6 +11,10 @@
    [
     "escaner-de-acciones-gratis.html",
     "descripción fuera de 40-175 (193)"
+   ],
+   [
+    "index.html",
+    "título largo (82)"
    ],
    [
     "analisis-tecnico-para-principiantes.html",
@@ -25,48 +25,52 @@
     "descripción fuera de 40-175 (181)"
    ],
    [
-    "indicadores/rsi.html",
-    "título largo (72)"
+    "acciones/index.html",
+    "título largo (75)"
    ],
    [
-    "indicadores/gestion-del-riesgo-basica.html",
-    "título largo (82)"
+    "links/index.html",
+    "descripción fuera de 40-175 (26)"
    ],
    [
     "indicadores/soportes-y-resistencias.html",
     "título largo (74)"
    ],
    [
-    "indicadores/medias-moviles.html",
-    "título largo (76)"
+    "indicadores/gestion-del-riesgo-basica.html",
+    "título largo (82)"
    ],
    [
     "indicadores/tendencia-alcista-y-bajista.html",
     "título largo (72)"
    ],
    [
-    "acciones/index.html",
-    "título largo (75)"
+    "indicadores/medias-moviles.html",
+    "título largo (76)"
    ],
    [
-    "en/technical-analysis-for-beginners.html",
-    "título largo (81)"
-   ],
-   [
-    "en/free-stock-scanner.html",
-    "descripción fuera de 40-175 (177)"
+    "indicadores/rsi.html",
+    "título largo (72)"
    ],
    [
     "en/index.html",
     "título largo (72)"
    ],
    [
+    "en/technical-analysis-for-beginners.html",
+    "título largo (81)"
+   ],
+   [
     "en/escaner.html",
     "descripción fuera de 40-175 (181)"
    ],
    [
-    "en/indicators/rsi.html",
-    "título largo (83)"
+    "en/free-stock-scanner.html",
+    "descripción fuera de 40-175 (177)"
+   ],
+   [
+    "en/links/index.html",
+    "descripción fuera de 40-175 (21)"
    ],
    [
     "en/indicators/moving-averages.html",
@@ -75,14 +79,18 @@
    [
     "en/indicators/basic-risk-management.html",
     "título largo (73)"
+   ],
+   [
+    "en/indicators/rsi.html",
+    "título largo (83)"
    ]
   ],
   "duplicados": []
  },
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

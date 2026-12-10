@@ -1,0 +1,18 @@
+{
+ "resumen": "6 días con datos suficientes; alguna diferencia fuera del margen: confirmar con más datos",
+ "detalle": [
+  "lunes · 500 · 53.2 % · 1.07 % ± 0.89",
+  "martes · 394 · 44.4 % · -1.54 % ± 1.16",
+  "miércoles · 477 · 49.5 % · -1.73 % ± 1.05",
+  "jueves · 459 · 50.8 % · -0.68 % ± 1.45",
+  "viernes · 503 · 49.9 % · -0.68 % ± 0.94",
+  "sábado · 7 · 71.4 % · 5.93 % ± 5.41"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "senales_dia_semana",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

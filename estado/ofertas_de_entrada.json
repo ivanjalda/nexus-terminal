@@ -1,0 +1,13 @@
+{
+ "resumen": "3 ofertas de entrada diseñadas (plantilla); ningún precio tocado",
+ "dueno": [
+  "Elegir la oferta de entrada al plan Pro (propuestas/ofertas_de_entrada.md); activar la prueba en Stripe solo si lo apruebas"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Crecimiento",
+ "motor": "ofertas_de_entrada",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefe de Crecimiento"
+}

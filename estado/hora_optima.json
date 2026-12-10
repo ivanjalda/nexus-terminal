@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "Horas de publicación de partida (aún sin datos propios medidos)",
+ "acciones": [
+  "Conectar la medición de alcance (token de Meta) para ajustar las horas"
+ ],
+ "metricas": {
+  "datos_propios": false
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Redes",
+ "motor": "hora_optima",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Responsable de Redes"
+}

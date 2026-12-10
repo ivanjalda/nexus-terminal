@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 de 30 preguntas típicas sin respuesta en la base de conocimiento",
+ "acciones": [
+  "Contestar en la web: ¿Hay API?"
+ ],
+ "detalle": [
+  "¿Hay API?"
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "preguntas_sin_respuesta",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
+}

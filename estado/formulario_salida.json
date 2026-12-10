@@ -1,0 +1,13 @@
+{
+ "resumen": "Propuesta de mensaje de salida lista",
+ "dueno": [
+  "Aprobar el mensaje de salida antes de instalarlo"
+ ],
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Jefe de Crecimiento",
+ "motor": "formulario_salida",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefe de Crecimiento"
+}

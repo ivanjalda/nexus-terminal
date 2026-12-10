@@ -1,0 +1,19 @@
+{
+ "resumen": "3 meses con datos; el exceso sobre la base fue negativo en 3",
+ "detalle": [
+  "2026-10 · 694 · 0.69 % · 4.66 % · -3.96",
+  "2026-11 · 1259 · -0.36 % · 3.13 % · -3.49",
+  "2026-12 · 391 · -3.87 % · 17.70 % · -21.56"
+ ],
+ "metricas": {
+  "meses": 3,
+  "meses_negativos": 3
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "exceso_por_mes",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

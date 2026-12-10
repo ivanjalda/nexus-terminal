@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "2298 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)",
+ "resumen": "2344 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)",
  "acciones": [],
  "dueno": [],
- "segundos": 0.1,
+ "segundos": 0.6,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "historial_integridad",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

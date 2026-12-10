@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "4626 activos revisados · 55 con datos dudosos (1.19 %)",
+ "resumen": "4626 activos revisados · 56 con datos dudosos (1.21 %)",
  "detalle": {
   "ACCV|stocks": [
    "medias"
@@ -79,12 +79,12 @@
   ]
  },
  "metricas": {
-  "dudosos": 55
+  "dudosos": 56
  },
  "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calidad_senales",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

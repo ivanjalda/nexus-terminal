@@ -1,0 +1,25 @@
+{
+ "estado": "ok",
+ "resumen": "Segunda fuente: sin respuesta hoy (red o fuente); se repite mañana",
+ "acciones": [],
+ "detalle": [
+  {
+   "s": "AAPL",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "s": "MSFT",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "s": "NVDA",
+   "error": "<urlopen error timed out>"
+  }
+ ],
+ "segundos": 90.7,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "fuente_alternativa",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

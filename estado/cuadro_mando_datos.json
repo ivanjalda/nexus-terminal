@@ -1,0 +1,20 @@
+{
+ "estado": "aviso",
+ "resumen": "1 archivos de datos sin actualizar en más de 10 días",
+ "acciones": [
+  "Revisar el motor que escribe: academia.json (13 días)"
+ ],
+ "detalle": [
+  "academia.json (13 días)"
+ ],
+ "metricas": {
+  "con_fecha": 156,
+  "sin_fecha": 11
+ },
+ "segundos": 0.1,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "cuadro_mando_datos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
+}

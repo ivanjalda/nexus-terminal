@@ -1,0 +1,15 @@
+{
+ "resumen": "Racha máxima de aciertos 14 y de fallos 15 en 2344 señales; con puro azar (50 %) se esperaría una racha de unas 11: compatible con el azar",
+ "metricas": {
+  "racha_aciertos": 14,
+  "racha_fallos": 15,
+  "esperada_azar": 11.2
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "racha_aciertos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

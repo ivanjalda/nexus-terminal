@@ -1,6 +1,6 @@
 # Posicionamiento frente a la competencia
 
-> análisis · Equipo Vector · Nexus Terminal · generado el 2026-12-09
+> análisis · Equipo Vector · Nexus Terminal · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 - https://www.tradingview.com/: JSON-LD True · FAQ False · hreflang 20 · idiomas visibles 18

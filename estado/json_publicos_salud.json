@@ -1,22 +1,22 @@
 {
  "estado": "aviso",
- "resumen": "27 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json",
+ "resumen": "30 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json",
  "detalle": {
   "invalidos": [],
   "viejos": [
    [
     "academia.json",
-    12
+    13
    ]
   ]
  },
  "acciones": [
   "Revisar por qué no se actualiza academia.json"
  ],
- "segundos": 0.5,
+ "segundos": 1.1,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "json_publicos_salud",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
 }

@@ -1,0 +1,16 @@
+{
+ "n": 2344,
+ "p5": -19.65,
+ "p25": -5,
+ "mediana": 0,
+ "p75": 3.98,
+ "p95": 16.54,
+ "peor": -169.46,
+ "mejor": 92.02,
+ "desviacion": 11.95,
+ "asimetria": -1.43,
+ "perdidas_mayores_5pct": 25.0,
+ "motor": "distribucion_retornos_tabla",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, "
+}

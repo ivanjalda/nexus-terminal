@@ -1,13 +1,13 @@
 {
- "resumen": "14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner",
+ "resumen": "14 guías de indicadores ES/EN publicadas (12 nuevas o cambiadas), con FAQ y enlaces al escáner",
  "metricas": {
   "paginas": 14
  },
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 1.2,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "indicadores_hub",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

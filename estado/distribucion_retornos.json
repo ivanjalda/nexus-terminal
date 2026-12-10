@@ -1,0 +1,23 @@
+{
+ "resumen": "Retornos de 2344 señales: mediana 0.00 %, 5 % peores por debajo de -19.65 %, peor -169.46 %, mejor 92.02 %; 25.0 % perdieron más del 5 %",
+ "metricas": {
+  "n": 2344,
+  "p5": -19.65,
+  "p25": -5,
+  "mediana": 0,
+  "p75": 3.98,
+  "p95": 16.54,
+  "peor": -169.46,
+  "mejor": 92.02,
+  "desviacion": 11.95,
+  "asimetria": -1.43,
+  "perdidas_mayores_5pct": 25.0
+ },
+ "estado": "ok",
+ "segundos": 2.4,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "distribucion_retornos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

@@ -1,0 +1,24 @@
+{
+ "estado": "ok",
+ "resumen": "PSI móvil: sin respuesta de la API hoy (cuota o red)",
+ "acciones": [],
+ "detalle": [
+  {
+   "url": "https://nexusterminalalerts.com/preguntas/",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://nexusterminalalerts.com/en/",
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "dueno": [
+  "Crear una clave gratuita de PageSpeed Insights (Google Cloud) y guardarla como secreto PSI_API_KEY: sin ella Google limita las medidas"
+ ],
+ "segundos": 0.2,
+ "ventas": true,
+ "rol": "Ingeniería Web",
+ "motor": "velocidad_psi",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
+}

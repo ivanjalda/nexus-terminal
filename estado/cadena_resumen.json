@@ -1,0 +1,17 @@
+{
+ "resumen": "5 enlaces entre mercados, 0 vigentes hoy; los porcentajes del historial describen el pasado y no incluyen el acierto de «siempre lo mismo»",
+ "detalle": [
+  "EEUU → Tokio: acierto del día 62.6 % (n=514); primeros movimientos «hueco» 70.4 %",
+  "Tokio → Madrid: acierto del día 57.9 % (n=1215); primeros movimientos «hueco» 66 %",
+  "Tokio → Londres: acierto del día 57.4 % (n=1203); primeros movimientos «hueco» 62.8 %",
+  "Tokio → Alemania: acierto del día 59 % (n=1213); primeros movimientos «hueco» 66.2 %",
+  "Tokio → Francia: acierto del día 58.2 % (n=1216); primeros movimientos «hueco» 66.5 %"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "cadena_resumen",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

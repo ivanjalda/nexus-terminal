@@ -1,0 +1,13 @@
+{
+ "resumen": "Encuesta de baja de una pregunta lista",
+ "dueno": [
+  "Activar la encuesta en la baja de Brevo / cancelación de Stripe"
+ ],
+ "estado": "ok",
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Responsable de Email y Telegram",
+ "motor": "encuesta_baja",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Responsable de Email y Telegram"
+}

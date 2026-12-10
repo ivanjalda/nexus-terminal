@@ -1,10 +1,18 @@
 {
  "estado": "ok",
- "resumen": "2 páginas con menos de 150 palabras (la más corta: en/indicators/index.html)",
+ "resumen": "4 páginas con menos de 150 palabras (la más corta: en/links/index.html)",
  "acciones": [
-  "Ampliar con FAQ y contexto: en/indicators/index.html, indicadores/index.html"
+  "Ampliar con FAQ y contexto: en/links/index.html, links/index.html, en/indicators/index.html"
  ],
  "detalle": [
+  [
+   67,
+   "en/links/index.html"
+  ],
+  [
+   67,
+   "links/index.html"
+  ],
   [
    92,
    "en/indicators/index.html"
@@ -14,10 +22,10 @@
    "indicadores/index.html"
   ]
  ],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Editor de Contenido Educativo",
  "motor": "contenido_delgado",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

@@ -4,9 +4,9 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 **Motores reales del equipo: 159** (13 existentes + 146 nuevos) · de ventas y captación: 100.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 146 de 146 (ok 125 · avisos 21 · errores 0) en 4 s.
+- Motores nuevos ejecutados hoy: 146 de 146 (ok 126 · avisos 20 · errores 0) en 97 s.
 - Total del equipo: 159 motores reales (13 existentes + 146 nuevos).
-- Cambios aplicados hoy en la web: 59 · propuestas listas: 52.
+- Cambios aplicados hoy en la web: 104 · propuestas listas: 52.
 
 ## Ventas y captación de clientes
 - **afiliados_brokers**: Lista de socios y plantilla de contacto actualizadas
@@ -14,7 +14,7 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **amplitud_mercado**: Amplitud: 47.6 % suben, 46.5 % sobre media de 50. Texto diario listo.
 - **amplitud_mundo**: es: 56 % sobre su SMA50 (RSI mediano 54); gb: 67 % sobre su SMA50 (RSI mediano 65); de: 68 % sobre su SMA50 (RSI mediano 56); fr: 78 % sobre su SMA50 (RSI mediano 60); jp: 55 % sobre su SMA50 (RSI mediano 52)
 - **backlinks_prospectos**: Prospectos de enlaces actualizados
-- **benchmark_semanal**: Nexus: 156 páginas con datos estructurados, 18 con FAQ, 164 con hreflang; competidores medidos: 3
+- **benchmark_semanal**: Nexus: 212 páginas con datos estructurados, 18 con FAQ, 222 con hreflang; competidores medidos: 3
 - **bienvenida_pro**: Bienvenida a Pro redactada; se usa cuando el dueño la apruebe
 - **cadena_resumen**: 5 enlaces entre mercados, 0 vigentes hoy; los porcentajes del historial describen el pasado y no incluyen el acierto de «siempre lo mismo»
 - **calendario_estacional**: Calendario con 6 hitos económicos próximos
@@ -32,7 +32,7 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **directorios_gratis**: Fichas de directorios listas (8 sitios)
 - **distribucion_retornos**: Retornos de 2344 señales: mediana 0.00 %, 5 % peores por debajo de -19.65 %, peor -169.46 %, mejor 92.02 %; 25.0 % perdieron más del 5 %
 - **email_bienvenida**: Secuencias de bienvenida ES/EN redactadas; solo se envían tras aprobación en Brevo
-- **email_entregabilidad_dns**: Consulta DNS no disponible desde esta ejecución; se repite la semana próxima
+- **email_entregabilidad_dns**: 1 ajustes de DNS de correo pendientes
 - **email_free_a_pro**: Flujo gratis→Pro redactado (3 correos)
 - **emails_postsuscripcion**: 3 correos tras la suscripción redactados (plantilla)
 - **embudo_gratis_pro**: 9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html
@@ -47,7 +47,7 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **hitos_cliente**: Mensajes de hito (mes 1 y 3) redactados
 - **hora_optima**: Horas de publicación de partida (aún sin datos propios medidos)
 - **indexnow_cobertura**: 55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí
-- **indicadores_hub**: 14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner
+- **indicadores_hub**: 14 guías de indicadores ES/EN publicadas (12 nuevas o cambiadas), con FAQ y enlaces al escáner
 - **instagram_carruseles**: Carrusel: Cómo medimos nuestras señales en público (y por qué)
 - **intencion_comercial**: 6 búsquedas de comprador sin página propia de 14
 - **jsonld_cobertura**: Cada clase de página tiene su tipo de dato estructurado
@@ -59,7 +59,7 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **llms_txt**: llms.txt al día (36 líneas)
 - **localizacion_ejemplos**: Sin fechas europeas en páginas EN; 5 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)
 - **mercado_hoy_pagina**: Mercado hoy: 6 mercados, historial de 1 días
-- **moderacion_comunidad**: Telegram enlazado en 82 páginas ES y 82 EN
+- **moderacion_comunidad**: Telegram enlazado en 111 páginas ES y 111 EN
 - **motor2_honestidad**: 33 evaluaciones; 15 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica
 - **nap_consistencia**: El correo de contacto coincide en todas las páginas (contacto@nexusterminalalerts.com)
 - **newsletter_semanal**: Boletín semanal redactado
@@ -69,10 +69,10 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **pagina_404_recupera**: Página 404 de la marca al día
 - **pagina_links_bio**: Página de enlaces para la bio al día (noindex)
 - **paginas_cripto**: 0 páginas escritas/actualizadas (16 activos × 2 idiomas + hubs) con el cierre del 2026-12-08
-- **paginas_forex**: 58 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-08
+- **paginas_forex**: 0 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-08
 - **paginas_huerfanas**: Todas las páginas reciben algún enlace interno
 - **paginas_long_tail**: 1 borradores de cola larga (de 1 búsquedas sin página; 0 con IA)
-- **paginas_simbolos**: 0 páginas de valores publicadas/actualizadas con el cierre del 2026-12-08 (40 valores × 2 idiomas + hubs)
+- **paginas_simbolos**: 82 páginas de valores publicadas/actualizadas con el cierre del 2026-12-08 (40 valores × 2 idiomas + hubs)
 - **pixels_medicion**: Medición activa: Cloudflare Web Analytics · sin instalar: 5
 - **preguntas_sin_respuesta**: 1 de 30 preguntas típicas sin respuesta en la base de conocimiento
 - **prensa_pitches**: 3 ángulos de prensa renovados
@@ -104,7 +104,7 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - **youtube_guiones**: Guion de YouTube: Qué es la amplitud de mercado
 
 ## Top 5 acciones para la Dirección
-- checkout_friccion: Corregir: analisis-tecnico-para-principiantes.html: no dice que el pago es seguro con Stripe
+- checkout_friccion: Corregir: escaner-de-acciones-gratis.html: no dice que el pago es seguro con Stripe
 - colaboraciones_micro: Buscar 5 cuentas reales con las búsquedas del kit
 - comparativas_borradores: Revisar y publicar la comparativa con stockanalysis.com
 - cro_paginas: Reforzar la conversión de como.html (falta enlace a transparencia, FAQ o Telegram)
@@ -112,45 +112,45 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
 - `MOTORES.md`
-- `divisas/AUDCAD.html`
-- `divisas/AUDCHF.html`
-- `divisas/AUDJPY.html`
-- `divisas/AUDNZD.html`
-- `divisas/AUDUSD.html`
-- `divisas/CADCHF.html`
-- `divisas/CADJPY.html`
-- `divisas/CHFJPY.html`
-- `divisas/EURAUD.html`
-- `divisas/EURCAD.html`
-- `divisas/EURCHF.html`
-- `divisas/EURGBP.html`
-- `divisas/EURJPY.html`
-- `divisas/EURNZD.html`
-- `divisas/EURUSD.html`
-- `divisas/GBPAUD.html`
-- `divisas/GBPCAD.html`
-- `divisas/GBPCHF.html`
-- `divisas/GBPJPY.html`
-- `divisas/GBPNZD.html`
-- `divisas/GBPUSD.html`
-- `divisas/NZDCAD.html`
-- `divisas/NZDCHF.html`
-- `divisas/NZDJPY.html`
-- `divisas/NZDUSD.html`
-- `divisas/USDCAD.html`
-- `divisas/USDCHF.html`
-- `divisas/USDJPY.html`
-- `divisas/index.html`
-- `en/forex/AUDCAD.html`
-- `en/forex/AUDCHF.html`
-- `en/forex/AUDJPY.html`
-- `en/forex/AUDNZD.html`
-- `en/forex/AUDUSD.html`
-- `en/forex/CADCHF.html`
-- `en/forex/CADJPY.html`
-- `en/forex/CHFJPY.html`
-- `en/forex/EURAUD.html`
-- `en/forex/EURCAD.html`
+- `acciones/AAPL.html`
+- `acciones/AMD.html`
+- `acciones/AMZN.html`
+- `acciones/AVGO.html`
+- `acciones/BE.html`
+- `acciones/DELL.html`
+- `acciones/GLD.html`
+- `acciones/GOOG.html`
+- `acciones/GOOGL.html`
+- `acciones/HYG.html`
+- `acciones/INTC.html`
+- `acciones/IVV.html`
+- `acciones/IWM.html`
+- `acciones/LITE.html`
+- `acciones/LLY.html`
+- `acciones/LQD.html`
+- `acciones/META.html`
+- `acciones/MRNA.html`
+- `acciones/MRVL.html`
+- `acciones/MSFT.html`
+- `acciones/MU.html`
+- `acciones/NVDA.html`
+- `acciones/ORCL.html`
+- `acciones/PANW.html`
+- `acciones/PLTR.html`
+- `acciones/QQQ.html`
+- `acciones/SMH.html`
+- `acciones/SNDK.html`
+- `acciones/SOXL.html`
+- `acciones/SOXS.html`
+- `acciones/SOXX.html`
+- `acciones/SPCX.html`
+- `acciones/SPY.html`
+- `acciones/TLT.html`
+- `acciones/TQQQ.html`
+- `acciones/TSLA.html`
+- `acciones/TSM.html`
+- `acciones/V.html`
+- `acciones/VOO.html`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_brokers.md`
@@ -195,45 +195,46 @@ Equipo **Vector** → ALTAIR (Producto y Contenido). Firmado: — Equipo Vector 
 - `propuestas/referidos_propuesta.md`
 
 ## Alertas
-- titulos_meta (aviso): 166 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados
-- sitemap_cobertura (aviso): 220 URLs en sitemap · 0 páginas del repo sin entrada · 58 entradas sin archivo · robots ok
-- enlaces_rotos (aviso): 2582 enlaces internos revisados · 2 destinos rotos
-- json_publicos_salud (aviso): 30 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json
+- titulos_meta (aviso): 224 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados
 - calidad_senales (aviso): 4626 activos revisados · 56 con datos dudosos (1.21 %)
-- embudo_gratis_pro (aviso): 9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html
-- objeciones_faq (aviso): 6 páginas clave con 11 dudas sin contestar junto al plan Pro
+- json_publicos_salud (aviso): 30 JSON revisados · 0 inválidos · 1 con «generado» de hace más de 3 días: academia.json
+- actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)
+- secretos_pii (aviso): 1 archivos con posibles secretos o correos personales (valores NO mostrados)
 - checkout_friccion (aviso): 6 puntos de fricción en el camino de pago
 - cta_sobre_el_pliegue (aviso): 4 páginas con botón tarde y 0 sin botón
+- objeciones_faq (aviso): 6 páginas clave con 11 dudas sin contestar junto al plan Pro
+- embudo_gratis_pro (aviso): 9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html
 - preguntas_sin_respuesta (aviso): 1 de 30 preguntas típicas sin respuesta en la base de conocimiento
 - hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
-- actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)
 - opengraph_twitter (aviso): 2 páginas con etiquetas de compartir incompletas
-- canonicales (aviso): 20 páginas con canonical ausente, repetido o ajeno
 - profundidad_clics (aviso): 99 páginas a más de 3 clics o fuera del alcance de la portada
 - imagenes_lazy_dims (aviso): 8 páginas con imágenes sin tamaño o sin lazy (ver detalle)
+- canonicales (aviso): 20 páginas con canonical ausente, repetido o ajeno
 - verificaciones_buscadores (aviso): 1 de 3 verificaciones presentes; faltan: Google (archivo google….html o meta), Bing (msvalidate.01)
-- indexnow_cobertura (aviso): 55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí
-- uptime_urls (aviso): 0/8 direcciones responden 200 · fallan: https://nexusterminalalerts.com/, https://nexusterminalalerts.com/sitemap.xml, https://nexusterminalalerts.com/escaner.html
 - cuadro_mando_datos (aviso): 1 archivos de datos sin actualizar en más de 10 días
-- secretos_pii (aviso): 1 archivos con posibles secretos o correos personales (valores NO mostrados)
+- indexnow_cobertura (aviso): 55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí
+- email_entregabilidad_dns (aviso): 1 ajustes de DNS de correo pendientes
+- runtime_workflows (aviso): 24.7 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 20.9, Kit de motores 0.8, Motores del equipo Vector (una pasada di 0.7
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precio, referidos, correos y redes en `propuestas/`; nada de eso se aplica solo.
 - Cuentas gratuitas por abrir para crecer: Product Hunt, AlternativeTo, directorios y comunidades (las fichas ya están en `propuestas/`).
 - Si añades Brevo para el resumen diario por correo, aprobar la secuencia de bienvenida (propuestas/email_bienvenida.md).
-- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
+- Hay un correo personal o una clave visible en el repo público: cuenta-config.js
 - Decidir si se prueba un precio mayor o un plan anual (propuestas/pricing_propuesta.md)
+- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Crear cuentas gratuitas en Product Hunt/AlternativeTo/SaaSHub cuando quiera lanzar (fichas en propuestas/directorios_gratis.md)
+- Aprobar la secuencia postsuscripción en Brevo
 - Elegir la oferta de entrada al plan Pro (propuestas/ofertas_de_entrada.md); activar la prueba en Stripe solo si lo apruebas
 - Pegar la bienvenida en la confirmación de Stripe / Brevo cuando la apruebes
-- Aprobar la secuencia postsuscripción en Brevo
-- Aprobar la secuencia de reenganche y cargarla en Brevo
-- Aprobar el mensaje de salida antes de instalarlo
 - Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
+- Aprobar el mensaje de salida antes de instalarlo
 - Activar la encuesta en la baja de Brevo / cancelación de Stripe
-- Decidir si se abre el programa de embajadores y su recompensa
+- Aprobar la secuencia de reenganche y cargarla en Brevo
 - Aprobar los mensajes de hito en Brevo
+- Decidir si se abre el programa de embajadores y su recompensa
 - Verificar nexusterminalalerts.com en Google Search Console y Bing Webmaster (gratis)
-- Hay un correo personal o una clave visible en el repo público: cuenta-config.js
+- Crear una clave gratuita de PageSpeed Insights (Google Cloud) y guardarla como secreto PSI_API_KEY: sin ella Google limita las medidas
+- Añadir en Cloudflare los registros SPF/DKIM/DMARC de Brevo para nexusterminalalerts.com: el SPF no incluye Brevo
 
 — Equipo Vector · Nexus Terminal, Jefatura de Vector

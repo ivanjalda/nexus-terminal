@@ -1,0 +1,24 @@
+{
+ "estado": "aviso",
+ "resumen": "24.7 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 20.9, Kit de motores 0.8, Motores del equipo Vector (una pasada di 0.7",
+ "acciones": [
+  "Espaciar o agrupar: pages build and deployment"
+ ],
+ "metricas": {
+  "minutos_24h": 24.7
+ },
+ "detalle": [
+  "pages build and deployment: 20.9 min",
+  "Kit de motores: 0.8 min",
+  "Motores del equipo Vector (una pasada di: 0.7 min",
+  "Noticias: 0.6 min",
+  "Director (informa a YARVIS): 0.4 min",
+  "Capa de aprendizaje (puntúa motores y pr: 0.4 min"
+ ],
+ "segundos": 1.6,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "runtime_workflows",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
+}

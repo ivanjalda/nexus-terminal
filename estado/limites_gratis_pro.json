@@ -1,0 +1,15 @@
+{
+ "estado": "ok",
+ "resumen": "Planes coherentes en ES/EN (5 ventajas Gratis, 4 Pro; 1 pendientes de activar, avisadas)",
+ "acciones": [],
+ "detalle": [],
+ "metricas": {
+  "pendientes_de_activar": 1
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "limites_gratis_pro",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
+}

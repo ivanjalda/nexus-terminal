@@ -1,0 +1,20 @@
+{
+ "estado": "ok",
+ "resumen": "Medición activa: Cloudflare Web Analytics · sin instalar: 5",
+ "acciones": [
+  "Medir el embudo escáner → Pro con eventos propios (sin cookies de terceros)"
+ ],
+ "detalle": [
+  "falta: Analítica propia (web/analitica.js)",
+  "falta: Google tag / GA4",
+  "falta: Meta Pixel",
+  "falta: TikTok Pixel",
+  "falta: Microsoft Clarity"
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "pixels_medicion",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
+}

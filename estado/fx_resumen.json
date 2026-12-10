@@ -1,0 +1,30 @@
+{
+ "resumen": "Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.4), más débil AUD (-1.8). Descriptivo; no predice.",
+ "detalle": [
+  "USD +1.35",
+  "CAD +0.60",
+  "JPY +0.57",
+  "GBP +0.18",
+  "CHF +0.06",
+  "EUR -0.31",
+  "NZD -0.69",
+  "AUD -1.76"
+ ],
+ "metricas": {
+  "USD": 1.35,
+  "CAD": 0.6,
+  "JPY": 0.57,
+  "GBP": 0.18,
+  "CHF": 0.06,
+  "EUR": -0.31,
+  "NZD": -0.69,
+  "AUD": -1.76
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Datos y Señales",
+ "motor": "fx_resumen",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
+}

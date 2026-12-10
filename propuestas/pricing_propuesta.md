@@ -1,6 +1,6 @@
 # Pruebas de precio (propuesta)
 
-> propuesta de precios (requiere aprobación) · Equipo Vector · Nexus Terminal · generado el 2026-12-09
+> propuesta de precios (requiere aprobación) · Equipo Vector · Nexus Terminal · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Hoy: Pro 5 €/mes sin permanencia. Un precio muy bajo puede transmitir poca confianza en un producto financiero; hay que probarlo, no suponerlo.

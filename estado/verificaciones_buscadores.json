@@ -1,0 +1,20 @@
+{
+ "estado": "aviso",
+ "resumen": "1 de 3 verificaciones presentes; faltan: Google (archivo google….html o meta), Bing (msvalidate.01)",
+ "acciones": [
+  "Verificar el dominio en Google"
+ ],
+ "detalle": [
+  "Google (archivo google….html o meta)",
+  "Bing (msvalidate.01)"
+ ],
+ "dueno": [
+  "Verificar nexusterminalalerts.com en Google Search Console y Bing Webmaster (gratis)"
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Jefa de SEO",
+ "motor": "verificaciones_buscadores",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
+}

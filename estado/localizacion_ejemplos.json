@@ -1,0 +1,15 @@
+{
+ "estado": "ok",
+ "resumen": "Sin fechas europeas en páginas EN; 5 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)",
+ "acciones": [],
+ "detalle": [],
+ "metricas": {
+  "paginas_en_con_euros": 5
+ },
+ "segundos": 0.3,
+ "ventas": true,
+ "rol": "Editor de Contenido Educativo",
+ "motor": "localizacion_ejemplos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
+}

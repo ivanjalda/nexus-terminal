@@ -1,0 +1,35 @@
+{
+ "estado": "aviso",
+ "resumen": "20 páginas con canonical ausente, repetido o ajeno",
+ "acciones": [
+  "Corregir canonical: acciones/index.html: apunta a https://nexusterminalalerts.com/acciones/index.html"
+ ],
+ "detalle": [
+  "acciones/index.html: apunta a https://nexusterminalalerts.com/acciones/index.html",
+  "divisas/index.html: apunta a https://nexusterminalalerts.com/divisas/index.html",
+  "transparencia/index.html: apunta a https://nexusterminalalerts.com/transparencia/index.html",
+  "preguntas/index.html: apunta a https://nexusterminalalerts.com/preguntas/index.html",
+  "cripto/index.html: apunta a https://nexusterminalalerts.com/cripto/index.html",
+  "mercado-hoy/index.html: apunta a https://nexusterminalalerts.com/mercado-hoy/index.html",
+  "glosario/index.html: apunta a https://nexusterminalalerts.com/glosario/index.html",
+  "prensa/index.html: apunta a https://nexusterminalalerts.com/prensa/index.html",
+  "empezar/index.html: apunta a https://nexusterminalalerts.com/empezar/index.html",
+  "indicadores/index.html: apunta a https://nexusterminalalerts.com/indicadores/index.html",
+  "en/start/index.html: apunta a https://nexusterminalalerts.com/en/start/index.html",
+  "en/forex/index.html: apunta a https://nexusterminalalerts.com/en/forex/index.html",
+  "en/transparency/index.html: apunta a https://nexusterminalalerts.com/en/transparency/index.html",
+  "en/stocks/index.html: apunta a https://nexusterminalalerts.com/en/stocks/index.html",
+  "en/glossary/index.html: apunta a https://nexusterminalalerts.com/en/glossary/index.html",
+  "en/press/index.html: apunta a https://nexusterminalalerts.com/en/press/index.html",
+  "en/indicators/index.html: apunta a https://nexusterminalalerts.com/en/indicators/index.html",
+  "en/faq/index.html: apunta a https://nexusterminalalerts.com/en/faq/index.html",
+  "en/crypto/index.html: apunta a https://nexusterminalalerts.com/en/crypto/index.html",
+  "en/market-today/index.html: apunta a https://nexusterminalalerts.com/en/market-today/index.html"
+ ],
+ "segundos": 0.3,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "canonicales",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
+}
