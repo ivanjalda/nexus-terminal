@@ -191,8 +191,12 @@
   var iv = setInterval(function () { if (go() || ++n > 40) clearInterval(iv); }, 500);
 })();
 
-/* Nexus Terminal · chat de atención al cliente (ES/EN). Respuestas fijas con datos reales de la web; lo que no sabe lo pasa por correo a contacto@. */
+/* Nexus Terminal · chat de atención al cliente (ES/EN). Respuestas fijas con datos reales de la web; lo que no sabe lo pasa por correo a contacto@.
+   Solo de reserva: si la página carga a Nexa (asistente/asistente.js), no se pinta, para no tener dos botones de ayuda uno encima del otro. */
 (function () {
+function nexa() { return !!(window.__c16a || document.querySelector('script[src*="asistente/asistente.js"]')); }
+if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { if (!nexa()) chat(); }); } else if (!nexa()) chat();
+function chat() {
 var EN = (document.documentElement.lang || '').slice(0, 2) === 'en', M = 'contacto@nexusterminalalerts.com';
 var T = EN ? { open: 'Help', title: 'Customer support', hi: 'Hi! Ask me about plans, prices, alerts or how Nexus works.', ph: 'Write your question', send: 'Send', un: 'I am not sure about that one. Write to us and a person will answer you:', ch: ['Plans and price', 'Cancel or refund', 'Is it live?', 'Telegram alerts', 'Is it financial advice?'] } : { open: 'Ayuda', title: 'Atención al cliente', hi: '¡Hola! Pregúntame por los planes, el precio, los avisos o cómo funciona Nexus.', ph: 'Escribe tu pregunta', send: 'Enviar', un: 'No estoy seguro de esa respuesta. Escríbenos y una persona te contestará:', ch: ['Planes y precio', 'Darme de baja o devolución', '¿Es en directo?', 'Avisos de Telegram', '¿Es asesoramiento financiero?'] };
 var K = EN ? [
@@ -235,4 +239,5 @@ say(T.hi, 'b');
 T.ch.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.onclick = function () { ask(c); }; q.appendChild(b); });
 box.querySelector('.ntC>button').onclick = function () { p.hidden = !p.hidden; if (!p.hidden) i.focus(); };
 f.onsubmit = function (e) { e.preventDefault(); ask(i.value); i.value = ''; };
+}
 })();
