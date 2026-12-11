@@ -26,5 +26,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx03-2026-12-11",
+  "origen": "nx03",
+  "fecha": "2026-12-11",
+  "es": "Lección 1: la tendencia. Precio por encima de una media móvil que sube = tendencia alcista. Guía para principiantes: https://nexusterminalalerts.com/analisis-tecnico-para-principiantes.html?utm_source=redes&utm_campaign=nx03-2026-12-11\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "numero",
+  "hora_utc": 3,
+  "salir_a": "2026-12-11T03:13+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
