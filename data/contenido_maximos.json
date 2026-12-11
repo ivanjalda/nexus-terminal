@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "maximos": [
   "BOXX",
+  "CMG",
   "CRNX",
-  "CVNA",
-  "WBD",
-  "PTC",
-  "REGN",
-  "CBOE",
-  "V"
+  "VST",
+  "ABNB",
+  "RBLX",
+  "CBRG",
+  "WBD"
  ],
  "minimos": [
-  "AZO",
-  "OTIS",
-  "JNK",
   "SGOV",
   "BIL",
   "SHV",
+  "JPST",
+  "VBIL",
   "JAAA",
-  "USHY"
+  "USFR",
+  "SHY"
  ]
 }

@@ -1,11 +1,6 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "proximos": [
-  {
-   "fecha": "2026-12-10",
-   "clave": "ipc",
-   "nombre": "Consumer Price Index"
-  },
   {
    "fecha": "2026-12-15",
    "clave": "ipp",

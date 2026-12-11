@@ -10,13 +10,23 @@
     "paginas_en": 112,
     "paginas": 224
    }
+  },
+  {
+   "fecha": "2026-12-11",
+   "propios": {
+    "json_ld": 212,
+    "faq": 18,
+    "hreflang": 222,
+    "paginas_en": 112,
+    "paginas": 224
+   }
   }
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "benchmark_semanal",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
 }

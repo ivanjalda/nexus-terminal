@@ -1,6 +1,6 @@
 # Kit de colaboraciones con cuentas pequeñas
 
-> propuesta · Equipo Vector · Nexus Terminal · generado el 2026-12-10
+> propuesta · Equipo Vector · Nexus Terminal · generado el 2026-12-11
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Kit

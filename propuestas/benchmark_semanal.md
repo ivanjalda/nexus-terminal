@@ -1,6 +1,6 @@
 # Benchmark semanal
 
-> analítica · Equipo Vector · Nexus Terminal · generado el 2026-12-10
+> analítica · Equipo Vector · Nexus Terminal · generado el 2026-12-11
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Competidores medidos: 3.

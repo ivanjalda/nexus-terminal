@@ -1,10 +1,10 @@
 {
- "resumen": "RSI más alto: RITR 99, CBRG 96, BOXX 94 · más bajo: SNDK 5, IBIT 20, KRE 22",
+ "resumen": "RSI más alto: CBRG 97, BOXX 93, INSM 93 · más bajo: SNDK 6, KRE 22, EBAY 22",
  "estado": "ok",
  "segundos": 0.1,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "rsi_extremos",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

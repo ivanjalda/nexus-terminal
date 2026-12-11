@@ -1,12 +1,16 @@
 {
- "estado": "ok",
- "resumen": "Todas las páginas reciben algún enlace interno",
- "acciones": [],
- "detalle": [],
+ "estado": "aviso",
+ "resumen": "1 páginas huérfanas (nadie enlaza a ellas)",
+ "acciones": [
+  "Enlazar desde un hub o la portada: cripto/USDCUSD.html"
+ ],
+ "detalle": [
+  "cripto/USDCUSD.html"
+ ],
  "segundos": 0.1,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "paginas_huerfanas",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

@@ -2,20 +2,20 @@
  "estado": "aviso",
  "resumen": "6 puntos de fricción en el camino de pago",
  "acciones": [
-  "Corregir: escaner-de-acciones-gratis.html: no dice que el pago es seguro con Stripe"
+  "Corregir: analisis-tecnico-para-principiantes.html: no dice que el pago es seguro con Stripe"
  ],
  "detalle": [
+  "analisis-tecnico-para-principiantes.html: no dice que el pago es seguro con Stripe",
   "escaner-de-acciones-gratis.html: no dice que el pago es seguro con Stripe",
   "index.html: no dice que el pago es seguro con Stripe",
-  "analisis-tecnico-para-principiantes.html: no dice que el pago es seguro con Stripe",
-  "en/index.html: no dice que el pago es seguro con Stripe",
   "en/technical-analysis-for-beginners.html: no dice que el pago es seguro con Stripe",
-  "en/free-stock-scanner.html: no dice que el pago es seguro con Stripe"
+  "en/free-stock-scanner.html: no dice que el pago es seguro con Stripe",
+  "en/index.html: no dice que el pago es seguro con Stripe"
  ],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "checkout_friccion",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
 }

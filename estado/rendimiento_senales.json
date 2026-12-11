@@ -1,11 +1,11 @@
 {
- "resumen": "2344 señales cerradas · acierto 49.8 % · retorno medio -0.63 % · exceso sobre la base -6.64 % (publicado tal cual, sea bueno o malo)",
+ "resumen": "2347 señales cerradas · acierto 49.9 % · retorno medio -0.63 % · exceso sobre la base -6.64 % (publicado tal cual, sea bueno o malo)",
  "detalle": {
   "total": {
-   "n": 2344,
-   "acierto_pct": 49.8,
+   "n": 2347,
+   "acierto_pct": 49.9,
    "retorno_medio_pct": -0.63,
-   "mediana_pct": 0.0,
+   "mediana_pct": 0,
    "base_media_pct": 6.01,
    "exceso_pct": -6.64
   },
@@ -26,43 +26,43 @@
    "exceso_pct": 8.45
   },
   "fx": {
-   "n": 43,
-   "acierto_pct": 62.8,
-   "retorno_medio_pct": 0.53,
-   "mediana_pct": 0.41,
-   "base_media_pct": -0.96,
-   "exceso_pct": 1.48
+   "n": 46,
+   "acierto_pct": 63.0,
+   "retorno_medio_pct": 0.51,
+   "mediana_pct": 0.42,
+   "base_media_pct": -0.8,
+   "exceso_pct": 1.31
   },
   "long": {
-   "n": 1011,
-   "acierto_pct": 48.6,
-   "retorno_medio_pct": -1.43,
+   "n": 1013,
+   "acierto_pct": 48.7,
+   "retorno_medio_pct": -1.42,
    "mediana_pct": -0.05,
-   "base_media_pct": 5.9,
-   "exceso_pct": -7.33
+   "base_media_pct": 5.89,
+   "exceso_pct": -7.31
   },
   "short": {
-   "n": 1333,
-   "acierto_pct": 50.8,
+   "n": 1334,
+   "acierto_pct": 50.7,
    "retorno_medio_pct": -0.03,
-   "mediana_pct": 0.15,
+   "mediana_pct": 0.14,
    "base_media_pct": 6.1,
-   "exceso_pct": -6.13
+   "exceso_pct": -6.12
   }
  },
  "metricas": {
-  "n": 2344,
-  "acierto_pct": 49.8,
+  "n": 2347,
+  "acierto_pct": 49.9,
   "retorno_medio_pct": -0.63,
-  "mediana_pct": 0.0,
+  "mediana_pct": 0,
   "base_media_pct": 6.01,
   "exceso_pct": -6.64
  },
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "rendimiento_senales",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

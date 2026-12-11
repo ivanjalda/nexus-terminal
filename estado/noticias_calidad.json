@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 5, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3, 'con_promesas': 0}} · generado hace 0 días",
+ "resumen": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 4, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3, 'con_promesas': 0}} · generado hace 1 días",
  "detalle": {
   "es": {
    "titulares": 24,
    "duplicados": 0,
-   "fuentes": 5,
+   "fuentes": 4,
    "con_promesas": 0
   },
   "en": {
@@ -19,6 +19,6 @@
  "ventas": false,
  "rol": "Editor de Contenido Educativo",
  "motor": "noticias_calidad",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

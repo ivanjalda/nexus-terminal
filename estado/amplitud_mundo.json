@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "es: 56 % sobre su SMA50 (RSI mediano 54); gb: 67 % sobre su SMA50 (RSI mediano 65); de: 68 % sobre su SMA50 (RSI mediano 56); fr: 78 % sobre su SMA50 (RSI mediano 60); jp: 55 % sobre su SMA50 (RSI mediano 52)",
+ "resumen": "es: 56 % sobre su SMA50 (RSI mediano 54); gb: 67 % sobre su SMA50 (RSI mediano 65); de: 68 % sobre su SMA50 (RSI mediano 56); fr: 76 % sobre su SMA50 (RSI mediano 60); jp: 55 % sobre su SMA50 (RSI mediano 53)",
  "detalle": [
   "es · {'valores': 34, 'alcistas_pct': 58.8, 'sobre_sma50_pct': 55.9, 'rsi_mediano': 54.0, 'fecha': '2026-12-09'}",
   "gb · {'valores': 36, 'alcistas_pct': 63.9, 'sobre_sma50_pct': 66.7, 'rsi_mediano': 65.4, 'fecha': '2026-12-09'}",
   "de · {'valores': 37, 'alcistas_pct': 62.2, 'sobre_sma50_pct': 67.6, 'rsi_mediano': 56.4, 'fecha': '2026-12-09'}",
-  "fr · {'valores': 37, 'alcistas_pct': 70.3, 'sobre_sma50_pct': 78.4, 'rsi_mediano': 60.3, 'fecha': '2026-12-09'}",
-  "jp · {'valores': 40, 'alcistas_pct': 45.0, 'sobre_sma50_pct': 55.0, 'rsi_mediano': 52.2, 'fecha': '2026-12-09'}"
+  "fr · {'valores': 38, 'alcistas_pct': 68.4, 'sobre_sma50_pct': 76.3, 'rsi_mediano': 60.0, 'fecha': '2026-12-09'}",
+  "jp · {'valores': 40, 'alcistas_pct': 47.5, 'sobre_sma50_pct': 55.0, 'rsi_mediano': 52.8, 'fecha': '2026-12-10'}"
  ],
  "metricas": {
   "es": {
@@ -31,18 +31,18 @@
    "fecha": "2026-12-09"
   },
   "fr": {
-   "valores": 37,
-   "alcistas_pct": 70.3,
-   "sobre_sma50_pct": 78.4,
-   "rsi_mediano": 60.3,
+   "valores": 38,
+   "alcistas_pct": 68.4,
+   "sobre_sma50_pct": 76.3,
+   "rsi_mediano": 60.0,
    "fecha": "2026-12-09"
   },
   "jp": {
    "valores": 40,
-   "alcistas_pct": 45.0,
+   "alcistas_pct": 47.5,
    "sobre_sma50_pct": 55.0,
-   "rsi_mediano": 52.2,
-   "fecha": "2026-12-09"
+   "rsi_mediano": 52.8,
+   "fecha": "2026-12-10"
   }
  },
  "acciones": [],
@@ -50,6 +50,6 @@
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "amplitud_mundo",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

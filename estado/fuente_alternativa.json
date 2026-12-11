@@ -4,22 +4,22 @@
  "acciones": [],
  "detalle": [
   {
-   "s": "AAPL",
-   "error": "<urlopen error timed out>"
+   "s": "AMZN",
+   "error": "HTTP Error 404: Not Found"
   },
   {
-   "s": "MSFT",
-   "error": "<urlopen error timed out>"
+   "s": "GOOGL",
+   "error": "HTTP Error 404: Not Found"
   },
   {
-   "s": "NVDA",
-   "error": "<urlopen error timed out>"
+   "s": "META",
+   "error": "HTTP Error 404: Not Found"
   }
  ],
- "segundos": 90.7,
+ "segundos": 1.5,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "fuente_alternativa",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }
