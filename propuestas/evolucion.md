@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-09
+# Evolución del equipo de motores · 2026-12-11
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Vector · Nexus Terminal
 
@@ -11,6 +11,7 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - Todas las áreas tienen al menos 3 motores.
 
 ## Propuestas anteriores que siguen pendientes de aprobar
-- Ninguna.
+- `presupuesto_minutos` (2026-12-09): Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar
+- `pruebas_de_humo` (2026-12-09): Prueba de humo semanal de las páginas clave en móvil
 
 — Equipo Vector · Nexus Terminal

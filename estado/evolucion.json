@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -18,18 +18,18 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 40,
-  "Ventas y conversión": 24,
-  "Captación por email": 22,
-  "Redes sociales": 24,
-  "Marketplaces y afiliados": 12,
-  "Comunidad y soporte": 22,
-  "Datos y producto": 44,
-  "Calidad y cumplimiento": 40,
-  "Fiabilidad y coste": 125,
-  "Analítica y competencia": 11,
-  "Retención y recuperación": 4,
-  "Mercados e idiomas": 12
+  "SEO y páginas nuevas": 74,
+  "Ventas y conversión": 59,
+  "Captación por email": 39,
+  "Redes sociales": 32,
+  "Marketplaces y afiliados": 19,
+  "Comunidad y soporte": 35,
+  "Datos y producto": 83,
+  "Calidad y cumplimiento": 57,
+  "Fiabilidad y coste": 231,
+  "Analítica y competencia": 18,
+  "Retención y recuperación": 9,
+  "Mercados e idiomas": 24
  },
  "solo_propone": true
 }
