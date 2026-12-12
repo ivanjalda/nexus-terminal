@@ -40,5 +40,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx04-2026-12-12",
+  "origen": "nx04",
+  "fecha": "2026-12-12",
+  "es": "Lección 2: el RSI va de 0 a 100. Por encima de 70 puede estar estirado, pero en tendencias fuertes aguanta semanas. No es una orden de compra o venta.\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "numero",
+  "hora_utc": 3,
+  "salir_a": "2026-12-12T03:14+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
