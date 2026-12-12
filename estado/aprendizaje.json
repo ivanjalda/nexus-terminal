@@ -1,14 +1,14 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "157 unidades vigiladas (149 motores + 8 workflows) · 3 puntuadas · 154 nuevas sin datos suficientes · puntuación media 95 · 10 % peor: director-yarvis.yml",
+ "resumen": "157 unidades vigiladas (149 motores + 8 workflows) · 5 puntuadas · 152 nuevas sin datos suficientes · puntuación media 95 · 10 % peor: director-yarvis.yml",
  "estado": "ok",
  "unidades": 157,
- "evaluadas": 3,
+ "evaluadas": 5,
  "nuevas": [
   "accesibilidad",
   "actions_salud",
@@ -161,16 +161,14 @@
   "youtube_guiones",
   "aprendizaje.yml",
   "asistente.yml",
-  "indexnow.yml",
-  "motores.yml",
-  "tesoreria.yml"
+  "motores.yml"
  ],
  "media": 95,
  "bottom10": [
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -185,7 +183,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -196,9 +194,22 @@
    "minutos_medios": 0.2
   },
   {
+   "id": "indexnow.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 95,
+   "fiab": 1.0,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto",
+   "nombre": "Aviso a Bing (IndexNow)",
+   "minutos_medios": 0.3
+  },
+  {
    "id": "kit-motores.yml",
    "tipo": "workflow",
-   "n": 12,
+   "n": 15,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -220,6 +231,19 @@
    "nivel": "alto",
    "nombre": "Noticias",
    "minutos_medios": 0.3
+  },
+  {
+   "id": "tesoreria.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 95,
+   "fiab": 1.0,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto",
+   "nombre": "Tesorería de prueba (dinero ficticio)",
+   "minutos_medios": 0.2
   }
  ]
 }
