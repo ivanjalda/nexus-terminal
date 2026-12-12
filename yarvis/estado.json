@@ -3,7 +3,7 @@
  "repo": "nexus-terminal",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T23:21:18+00:00",
+ "actualizado": "2026-12-12T14:44:13+00:00",
  "dominio": "nexusterminalalerts.com",
  "web": {
   "responde": true,
@@ -62,45 +62,45 @@
   ]
  },
  "ejecuciones": {
-  "asistente.yml": {
+  "tesoreria.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T22:20:04Z",
+   "fecha": "2026-12-12T11:51:38Z",
    "fallos_recientes": 0
   },
   "kit-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T22:07:25Z",
-   "fallos_recientes": 0
-  },
-  "tesoreria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T11:35:39Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T10:55:27Z",
+   "fecha": "2026-12-12T10:17:07Z",
    "fallos_recientes": 0
   },
   "aprendizaje.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T07:49:56Z",
+   "fecha": "2026-12-12T07:53:13Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
+  "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T05:49:55Z",
+   "fecha": "2026-12-12T05:54:25Z",
    "fallos_recientes": 0
   },
   "indexnow.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T02:47:24Z",
+   "fecha": "2026-12-12T02:41:01Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T00:25:09Z",
+   "fecha": "2026-12-12T00:40:23Z",
    "fallos_recientes": 1
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T23:21:25Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T22:20:04Z",
+   "fallos_recientes": 0
   }
  },
  "problemas": [],
