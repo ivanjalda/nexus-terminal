@@ -1,8 +1,8 @@
 {
  "estado": "ok",
- "resumen": "381 señales abiertas (largos 170, cortos 211) · por mercado {'stocks': 371, 'crypto': 2, 'fx': 8} · 2 con más de 20 días",
+ "resumen": "387 señales abiertas (largos 171, cortos 216) · por mercado {'stocks': 374, 'crypto': 3, 'fx': 10} · 2 con más de 20 días",
  "metricas": {
-  "abiertas": 381
+  "abiertas": 387
  },
  "segundos": 0.0,
  "ventas": false,

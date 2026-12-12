@@ -6,7 +6,7 @@
 ## Hilo
 _(redacción: plantilla con datos reales)_
 
-1/ Cierre del 2026-12-09 en EE. UU. (muestra de 949 valores líquidos): 56.5 % subieron, 48.4 % están sobre su media de 50 sesiones, 23 alcanzaron máximos de 20 días y 14 mínimos. Datos del último cierre; no es una recomendación.
+1/ Cierre del 2026-12-10 en EE. UU. (muestra de 949 valores líquidos): 10.6 % subieron, 34.9 % están sobre su media de 50 sesiones, 4 alcanzaron máximos de 20 días y 139 mínimos. Datos del último cierre; no es una recomendación.
 2/ Qué significa: lectura de impulso, no predicción.
 3/ Guía: https://nexusterminalalerts.com/indicadores/
 4/ Contenido informativo, no asesoramiento financiero. Toda inversión conlleva riesgo de pérdida.

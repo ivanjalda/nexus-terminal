@@ -6,7 +6,11 @@
    "dif_pct": 0.0
   },
   {
-   "s": "USFR",
+   "s": "SHY",
+   "dif_pct": 0.0
+  },
+  {
+   "s": "VGSH",
    "dif_pct": 0.0
   },
   {
@@ -14,7 +18,7 @@
    "dif_pct": -0.01
   },
   {
-   "s": "LQD",
+   "s": "RSP",
    "dif_pct": -0.01
   },
   {
@@ -22,19 +26,15 @@
    "dif_pct": 0.01
   },
   {
-   "s": "SHY",
-   "dif_pct": -0.01
-  },
-  {
    "s": "VBIL",
    "dif_pct": 0.01
   },
   {
-   "s": "VGSH",
-   "dif_pct": -0.02
+   "s": "XLC",
+   "dif_pct": 0.02
   },
   {
-   "s": "XLB",
+   "s": "LQD",
    "dif_pct": -0.02
   },
   {

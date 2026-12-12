@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "4613 activos revisados · 52 con datos dudosos (1.13 %)",
+ "resumen": "4619 activos revisados · 53 con datos dudosos (1.15 %)",
  "detalle": {
   "AGLT|stocks": [
    "medias"
@@ -79,9 +79,9 @@
   ]
  },
  "metricas": {
-  "dudosos": 52
+  "dudosos": 53
  },
- "segundos": 0.2,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calidad_senales",

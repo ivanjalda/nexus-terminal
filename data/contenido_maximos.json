@@ -3,21 +3,21 @@
  "maximos": [
   "BOXX",
   "CRNX",
-  "UNG",
-  "MOD",
+  "META",
   "WBD",
   "USFR",
+  "SGOV",
   "VBIL",
-  "SGOV"
+  "SHV"
  ],
  "minimos": [
-  "HYG",
+  "KEY",
+  "PNC",
+  "XLP",
+  "SHEL",
+  "WEC",
+  "VYLR",
   "VTEB",
-  "JNK",
-  "JHX",
-  "MUB",
-  "USHY",
-  "UNP",
-  "DKS"
+  "XLF"
  ]
 }

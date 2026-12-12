@@ -1,7 +1,7 @@
 {
- "resumen": "ATR mediano de los 300 más líquidos: 3.34 %; más volátiles: SNDQ 30.5%, SOXL 25.9%, SOXS 21.4%, NVD 19.1%",
+ "resumen": "ATR mediano de los 300 más líquidos: 3.26 %; más volátiles: SNDQ 28.3%, SOXS 22.1%, SOXL 21.0%, NVD 17.5%",
  "metricas": {
-  "atr_mediano": 3.34
+  "atr_mediano": 3.26
  },
  "estado": "ok",
  "segundos": 0.0,

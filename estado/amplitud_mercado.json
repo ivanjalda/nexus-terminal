@@ -1,8 +1,8 @@
 {
- "resumen": "Amplitud: 56.5 % suben, 48.4 % sobre media de 50. Texto diario listo.",
+ "resumen": "Amplitud: 10.6 % suben, 34.9 % sobre media de 50. Texto diario listo.",
  "metricas": {
-  "suben_pct": 56.5,
-  "sobre50_pct": 48.4
+  "suben_pct": 10.6,
+  "sobre50_pct": 34.9
  },
  "estado": "ok",
  "segundos": 0.0,

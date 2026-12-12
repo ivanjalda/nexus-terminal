@@ -1,10 +1,10 @@
 {
  "estado": "ok",
- "resumen": "Cobertura: {'stocks': 4567, 'crypto': 18, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}",
+ "resumen": "Cobertura: {'stocks': 4573, 'crypto': 18, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}",
  "detalle": {
   "stocks": {
-   "rastreados": 14049,
-   "elegibles": 4567,
+   "rastreados": 14053,
+   "elegibles": 4573,
    "largos": 50,
    "cortos": 50
   },
@@ -12,13 +12,13 @@
    "rastreados": 445,
    "elegibles": 18,
    "largos": 1,
-   "cortos": 0
+   "cortos": 1
   },
   "fx": {
    "rastreados": 1208,
    "elegibles": 28,
    "largos": 5,
-   "cortos": 14
+   "cortos": 16
   },
   "es": {
    "elegibles": 34

@@ -1,21 +1,21 @@
 {
- "resumen": "2405 señales cerradas · acierto 49.9 % · retorno medio -0.6 % · exceso sobre la base -6.6 % (publicado tal cual, sea bueno o malo)",
+ "resumen": "2461 señales cerradas · acierto 49.9 % · retorno medio -0.6 % · exceso sobre la base -6.66 % (publicado tal cual, sea bueno o malo)",
  "detalle": {
   "total": {
-   "n": 2405,
+   "n": 2461,
    "acierto_pct": 49.9,
    "retorno_medio_pct": -0.6,
    "mediana_pct": 0,
-   "base_media_pct": 6.0,
-   "exceso_pct": -6.6
+   "base_media_pct": 6.06,
+   "exceso_pct": -6.66
   },
   "stocks": {
-   "n": 2292,
-   "acierto_pct": 49.1,
+   "n": 2348,
+   "acierto_pct": 49.0,
    "retorno_medio_pct": -0.73,
    "mediana_pct": -0.08,
-   "base_media_pct": 6.46,
-   "exceso_pct": -7.18
+   "base_media_pct": 6.51,
+   "exceso_pct": -7.24
   },
   "crypto": {
    "n": 64,
@@ -34,32 +34,32 @@
    "exceso_pct": 1.31
   },
   "long": {
-   "n": 1039,
-   "acierto_pct": 48.0,
-   "retorno_medio_pct": -1.44,
-   "mediana_pct": -0.12,
-   "base_media_pct": 5.89,
-   "exceso_pct": -7.33
+   "n": 1066,
+   "acierto_pct": 47.1,
+   "retorno_medio_pct": -1.5,
+   "mediana_pct": -0.19,
+   "base_media_pct": 5.96,
+   "exceso_pct": -7.46
   },
   "short": {
-   "n": 1366,
-   "acierto_pct": 51.4,
-   "retorno_medio_pct": 0.03,
-   "mediana_pct": 0.24,
-   "base_media_pct": 6.08,
-   "exceso_pct": -6.05
+   "n": 1395,
+   "acierto_pct": 52.0,
+   "retorno_medio_pct": 0.08,
+   "mediana_pct": 0.37,
+   "base_media_pct": 6.14,
+   "exceso_pct": -6.06
   }
  },
  "metricas": {
-  "n": 2405,
+  "n": 2461,
   "acierto_pct": 49.9,
   "retorno_medio_pct": -0.6,
   "mediana_pct": 0,
-  "base_media_pct": 6.0,
-  "exceso_pct": -6.6
+  "base_media_pct": 6.06,
+  "exceso_pct": -6.66
  },
  "estado": "ok",
- "segundos": 0.2,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "rendimiento_senales",

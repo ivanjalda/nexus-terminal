@@ -25,15 +25,15 @@
    "max": 7
   },
   "stocks/long": {
-   "n": 997,
+   "n": 1024,
    "media_dias": 7.2,
-   "mediana": 7,
+   "mediana": 7.0,
    "max": 10
   },
   "stocks/short": {
-   "n": 1295,
+   "n": 1324,
    "media_dias": 7.2,
-   "mediana": 7,
+   "mediana": 7.0,
    "max": 10
   }
  },

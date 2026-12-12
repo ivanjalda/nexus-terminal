@@ -6,7 +6,7 @@
  "metricas": {
   "pendientes_de_activar": 1
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "limites_gratis_pro",

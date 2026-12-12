@@ -1,23 +1,23 @@
 {
  "estado": "ok",
- "resumen": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1820 KB) · página HTML más pesada: aprender.html (74 KB)",
+ "resumen": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1827 KB) · página HTML más pesada: aprender.html (74 KB)",
  "acciones": [],
  "detalle": {
   "json": [
    [
-    1820,
+    1827,
     "results.json"
    ],
    [
-    88,
+    90,
     "results_mundo.json"
    ],
    [
-    58,
+    61,
     "prediccion.json"
    ],
    [
-    41,
+    42,
     "mercado_hoy.json"
    ],
    [
@@ -25,13 +25,13 @@
     "motor2_registro.json"
    ],
    [
-    14,
+    13,
     "noticias.json"
    ]
   ],
   "imagenes": []
  },
- "segundos": 2.2,
+ "segundos": 1.2,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",

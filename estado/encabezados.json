@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "resumen": "2 páginas con problemas de encabezados de 230",
+ "resumen": "2 páginas con problemas de encabezados de 232",
  "detalle": [
   [
    "espacio.html",
@@ -14,7 +14,7 @@
  "acciones": [
   "Corregir encabezados de espacio.html"
  ],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "encabezados",
