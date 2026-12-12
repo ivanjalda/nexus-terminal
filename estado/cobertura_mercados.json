@@ -1,24 +1,24 @@
 {
  "estado": "ok",
- "resumen": "Cobertura: {'stocks': 4595, 'crypto': 20, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}",
+ "resumen": "Cobertura: {'stocks': 4567, 'crypto': 18, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}",
  "detalle": {
   "stocks": {
-   "rastreados": 14027,
-   "elegibles": 4595,
+   "rastreados": 14049,
+   "elegibles": 4567,
    "largos": 50,
    "cortos": 50
   },
   "crypto": {
    "rastreados": 445,
-   "elegibles": 20,
+   "elegibles": 18,
    "largos": 1,
-   "cortos": 1
+   "cortos": 0
   },
   "fx": {
    "rastreados": 1208,
    "elegibles": 28,
-   "largos": 10,
-   "cortos": 16
+   "largos": 5,
+   "cortos": 14
   },
   "es": {
    "elegibles": 34
@@ -37,10 +37,10 @@
   }
  },
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "cobertura_mercados",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

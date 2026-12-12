@@ -1,13 +1,13 @@
 {
  "resumen": "4 pruebas de título preparadas esta semana",
  "acciones": [
-  "Probar la variante A en en/indicators/atr-volatility.html"
+  "Probar la variante A en herramientas.html"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "prueba_titulares",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
 }

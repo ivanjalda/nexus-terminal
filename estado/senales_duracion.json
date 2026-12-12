@@ -1,22 +1,22 @@
 {
- "resumen": "Duración media de una señal cerrada: 7.1 días (mediana 7, máx. 10) sobre 2347 señales",
+ "resumen": "Duración media de una señal cerrada: 7.1 días (mediana 7, máx. 10) sobre 2405 señales",
  "detalle": [
-  "crypto/long: {'n': 20, 'media_dias': 5, 'mediana': 5.0, 'max': 5}",
+  "crypto/long: {'n': 21, 'media_dias': 5, 'mediana': 5, 'max': 5}",
   "crypto/short: {'n': 43, 'media_dias': 5, 'mediana': 5, 'max': 5}",
   "fx/long: {'n': 21, 'media_dias': 7.0, 'mediana': 7, 'max': 7}",
-  "fx/short: {'n': 25, 'media_dias': 6.8, 'mediana': 7, 'max': 7}",
-  "stocks/long: {'n': 972, 'media_dias': 7.2, 'mediana': 7.0, 'max': 10}",
-  "stocks/short: {'n': 1266, 'media_dias': 7.2, 'mediana': 7.0, 'max': 10}"
+  "fx/short: {'n': 28, 'media_dias': 6.8, 'mediana': 7.0, 'max': 7}",
+  "stocks/long: {'n': 997, 'media_dias': 7.2, 'mediana': 7, 'max': 10}",
+  "stocks/short: {'n': 1295, 'media_dias': 7.2, 'mediana': 7, 'max': 10}"
  ],
  "metricas": {
   "media_dias": 7.1,
-  "n": 2347
+  "n": 2405
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "senales_duracion",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

@@ -1,13 +1,13 @@
 {
- "resumen": "ATR mediano de los 300 más líquidos: 3.29 %; más volátiles: SNDK 63.4%, SOXS 25.3%, SOXL 22.8%, IREN 13.5%",
+ "resumen": "ATR mediano de los 300 más líquidos: 3.34 %; más volátiles: SNDQ 30.5%, SOXL 25.9%, SOXS 21.4%, NVD 19.1%",
  "metricas": {
-  "atr_mediano": 3.29
+  "atr_mediano": 3.34
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "volatilidad_ranking",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

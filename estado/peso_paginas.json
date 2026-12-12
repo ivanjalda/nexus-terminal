@@ -1,19 +1,19 @@
 {
  "estado": "ok",
- "resumen": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1829 KB) · página HTML más pesada: aprender.html (74 KB)",
+ "resumen": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1820 KB) · página HTML más pesada: aprender.html (74 KB)",
  "acciones": [],
  "detalle": {
   "json": [
    [
-    1829,
+    1820,
     "results.json"
    ],
    [
-    87,
+    88,
     "results_mundo.json"
    ],
    [
-    56,
+    58,
     "prediccion.json"
    ],
    [
@@ -21,7 +21,7 @@
     "mercado_hoy.json"
    ],
    [
-    24,
+    26,
     "motor2_registro.json"
    ],
    [
@@ -31,10 +31,10 @@
   ],
   "imagenes": []
  },
- "segundos": 1.4,
+ "segundos": 2.2,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
 }

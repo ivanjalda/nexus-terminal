@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 239} · personales en páginas: 0 · de otras marcas: 0",
+ "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 245} · personales en páginas: 0 · de otras marcas: 0",
  "acciones": [],
- "segundos": 0.5,
+ "segundos": 1.0,
  "ventas": false,
  "rol": "Cumplimiento y Transparencia",
  "motor": "email_marca",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Cumplimiento y Transparencia"
 }

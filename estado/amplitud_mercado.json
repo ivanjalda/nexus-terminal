@@ -1,14 +1,14 @@
 {
- "resumen": "Amplitud: 47.6 % suben, 46.5 % sobre media de 50. Texto diario listo.",
+ "resumen": "Amplitud: 56.5 % suben, 48.4 % sobre media de 50. Texto diario listo.",
  "metricas": {
-  "suben_pct": 47.6,
-  "sobre50_pct": 46.5
+  "suben_pct": 56.5,
+  "sobre50_pct": 48.4
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "amplitud_mercado",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

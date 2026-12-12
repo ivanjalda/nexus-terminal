@@ -1,15 +1,15 @@
 {
  "estado": "aviso",
- "resumen": "100 páginas a más de 3 clics o fuera del alcance de la portada",
+ "resumen": "101 páginas a más de 3 clics o fuera del alcance de la portada",
  "acciones": [
   "Acercar a la portada: en/indicators/uptrend-downtrend-sideways.html"
  ],
  "detalle": [
   "profunda en/indicators/uptrend-downtrend-sideways.html",
-  "profunda en/indicators/moving-averages.html",
-  "profunda en/indicators/atr-volatility.html",
   "profunda en/indicators/support-and-resistance.html",
   "profunda en/indicators/basic-risk-management.html",
+  "profunda en/indicators/moving-averages.html",
+  "profunda en/indicators/atr-volatility.html",
   "inalcanzable analisis-tecnico-para-principiantes.html",
   "inalcanzable espacio.html",
   "inalcanzable escaner-de-acciones-gratis.html",
@@ -28,6 +28,7 @@
   "inalcanzable acciones/SPY.html",
   "inalcanzable acciones/LQD.html",
   "inalcanzable acciones/TLT.html",
+  "inalcanzable acciones/SKHY.html",
   "inalcanzable acciones/GLD.html",
   "inalcanzable acciones/index.html",
   "inalcanzable acciones/SPCX.html",
@@ -43,23 +44,22 @@
   "inalcanzable acciones/MRNA.html",
   "inalcanzable acciones/IVV.html",
   "inalcanzable acciones/IWM.html",
-  "inalcanzable acciones/ORCL.html",
-  "inalcanzable acciones/GOOGL.html"
+  "inalcanzable acciones/ORCL.html"
  ],
  "metricas": {
   "distribucion": {
    "0": 1,
    "1": 15,
-   "2": 59,
-   "3": 50,
+   "2": 61,
+   "3": 52,
    "4": 5
   },
-  "inalcanzables": 95
+  "inalcanzables": 96
  },
  "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "profundidad_clics",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

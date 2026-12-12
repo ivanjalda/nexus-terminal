@@ -1,35 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "55 % del sitemap avisado a IndexNow (120 de 220) · archivo de clave: sí",
- "acciones": [
-  "Enviar a IndexNow las 100 páginas sin avisar"
- ],
- "detalle": [
-  "https://nexusterminalalerts.com/cripto/",
-  "https://nexusterminalalerts.com/cripto/AAVEUSD.html",
-  "https://nexusterminalalerts.com/cripto/AVAXUSD.html",
-  "https://nexusterminalalerts.com/cripto/BTCUSD.html",
-  "https://nexusterminalalerts.com/cripto/ETHUSD.html",
-  "https://nexusterminalalerts.com/cripto/HYPEUSD.html",
-  "https://nexusterminalalerts.com/cripto/LINKUSD.html",
-  "https://nexusterminalalerts.com/cripto/LTCUSD.html",
-  "https://nexusterminalalerts.com/cripto/NEARUSD.html",
-  "https://nexusterminalalerts.com/cripto/QNTUSD.html",
-  "https://nexusterminalalerts.com/cripto/SOLUSD.html",
-  "https://nexusterminalalerts.com/cripto/TAOUSD.html",
-  "https://nexusterminalalerts.com/cripto/UNIUSD.html",
-  "https://nexusterminalalerts.com/cripto/USDGUSD.html",
-  "https://nexusterminalalerts.com/cripto/USTUSD.html",
-  "https://nexusterminalalerts.com/cripto/XMRUSD.html",
-  "https://nexusterminalalerts.com/cripto/ZECUSD.html",
-  "https://nexusterminalalerts.com/divisas/",
-  "https://nexusterminalalerts.com/divisas/AUDCAD.html",
-  "https://nexusterminalalerts.com/divisas/AUDCHF.html"
- ],
+ "estado": "ok",
+ "resumen": "100 % del sitemap avisado a IndexNow (226 de 226) · archivo de clave: sí",
+ "acciones": [],
+ "detalle": [],
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "indexnow_cobertura",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

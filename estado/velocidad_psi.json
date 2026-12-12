@@ -4,11 +4,11 @@
  "acciones": [],
  "detalle": [
   {
-   "url": "https://nexusterminalalerts.com/",
+   "url": "https://nexusterminalalerts.com/aprender.html",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "url": "https://nexusterminalalerts.com/escaner.html",
+   "url": "https://nexusterminalalerts.com/transparencia/",
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
@@ -19,6 +19,6 @@
  "ventas": true,
  "rol": "Ingeniería Web",
  "motor": "velocidad_psi",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
 }

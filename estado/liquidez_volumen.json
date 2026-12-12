@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "0 de 953 señales de EE. UU. (0.0 %) están en activos con menos de 2 M$ de volumen diario",
+ "resumen": "0 de 1216 señales de EE. UU. (0.0 %) están en activos con menos de 2 M$ de volumen diario",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "liquidez_volumen",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

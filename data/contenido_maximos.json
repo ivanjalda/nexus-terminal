@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "maximos": [
   "BOXX",
-  "CMG",
   "CRNX",
-  "VST",
-  "ABNB",
-  "RBLX",
-  "CBRG",
-  "WBD"
+  "UNG",
+  "MOD",
+  "WBD",
+  "USFR",
+  "VBIL",
+  "SGOV"
  ],
  "minimos": [
-  "SGOV",
-  "BIL",
-  "SHV",
-  "JPST",
-  "VBIL",
-  "JAAA",
-  "USFR",
-  "SHY"
+  "HYG",
+  "VTEB",
+  "JNK",
+  "JHX",
+  "MUB",
+  "USHY",
+  "UNP",
+  "DKS"
  ]
 }
