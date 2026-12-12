@@ -10,79 +10,79 @@
    "data/signals_mundo.json"
   ]
  },
- "fecha": "2026-12-11",
- "valor_cartera_usd": 7947.99,
- "beneficio_total_usd": -2052.01,
- "beneficio_total_pct": -20.52,
- "perdida_maxima_pct": -27.58,
+ "fecha": "2026-12-12",
+ "valor_cartera_usd": 7318.57,
+ "beneficio_total_usd": -2681.43,
+ "beneficio_total_pct": -26.81,
+ "perdida_maxima_pct": -33.32,
  "total": {
-  "operaciones_cerradas": 2530,
-  "operaciones_abiertas": 349,
-  "aciertos_pct": 48.8,
-  "beneficio_cerradas_usd": -1821.84,
-  "beneficio_abiertas_usd": -230.17,
-  "beneficio_medio_por_operacion_pct": -0.72,
+  "operaciones_cerradas": 2597,
+  "operaciones_abiertas": 361,
+  "aciertos_pct": 48.7,
+  "beneficio_cerradas_usd": -1809.61,
+  "beneficio_abiertas_usd": -871.82,
+  "beneficio_medio_por_operacion_pct": -0.7,
   "mejor_operacion_pct": 91.92,
   "peor_operacion_pct": -169.56
  },
  "por_mercado": {
   "crypto": {
-   "operaciones_cerradas": 63,
+   "operaciones_cerradas": 64,
    "operaciones_abiertas": 2,
-   "aciertos_pct": 55.6,
-   "beneficio_cerradas_usd": 186.51,
-   "beneficio_abiertas_usd": -0.15,
-   "beneficio_medio_por_operacion_pct": 2.96,
+   "aciertos_pct": 54.7,
+   "beneficio_cerradas_usd": 186.42,
+   "beneficio_abiertas_usd": -0.2,
+   "beneficio_medio_por_operacion_pct": 2.91,
    "mejor_operacion_pct": 16.54,
    "peor_operacion_pct": -8.94
   },
   "de": {
-   "operaciones_cerradas": 30,
-   "operaciones_abiertas": 15,
-   "aciertos_pct": 60.0,
-   "beneficio_cerradas_usd": -18.61,
-   "beneficio_abiertas_usd": -11.25,
-   "beneficio_medio_por_operacion_pct": -0.62,
+   "operaciones_cerradas": 34,
+   "operaciones_abiertas": 16,
+   "aciertos_pct": 55.9,
+   "beneficio_cerradas_usd": -22.76,
+   "beneficio_abiertas_usd": -13.78,
+   "beneficio_medio_por_operacion_pct": -0.67,
    "mejor_operacion_pct": 8.16,
    "peor_operacion_pct": -12.75
   },
   "es": {
-   "operaciones_cerradas": 36,
+   "operaciones_cerradas": 38,
    "operaciones_abiertas": 14,
-   "aciertos_pct": 44.4,
-   "beneficio_cerradas_usd": -32.13,
-   "beneficio_abiertas_usd": -2.78,
-   "beneficio_medio_por_operacion_pct": -0.89,
+   "aciertos_pct": 44.7,
+   "beneficio_cerradas_usd": -34.1,
+   "beneficio_abiertas_usd": 16.37,
+   "beneficio_medio_por_operacion_pct": -0.9,
    "mejor_operacion_pct": 11.02,
    "peor_operacion_pct": -16.97
   },
   "fr": {
-   "operaciones_cerradas": 34,
-   "operaciones_abiertas": 15,
-   "aciertos_pct": 52.9,
-   "beneficio_cerradas_usd": 3.1,
-   "beneficio_abiertas_usd": 1.5,
-   "beneficio_medio_por_operacion_pct": 0.09,
+   "operaciones_cerradas": 35,
+   "operaciones_abiertas": 19,
+   "aciertos_pct": 54.3,
+   "beneficio_cerradas_usd": 3.84,
+   "beneficio_abiertas_usd": 1.05,
+   "beneficio_medio_por_operacion_pct": 0.11,
    "mejor_operacion_pct": 8.64,
    "peor_operacion_pct": -9.35
   },
   "fx": {
-   "operaciones_cerradas": 46,
-   "operaciones_abiertas": 6,
-   "aciertos_pct": 60.9,
-   "beneficio_cerradas_usd": 18.83,
-   "beneficio_abiertas_usd": -2.39,
-   "beneficio_medio_por_operacion_pct": 0.41,
+   "operaciones_cerradas": 49,
+   "operaciones_abiertas": 8,
+   "aciertos_pct": 61.2,
+   "beneficio_cerradas_usd": 20.48,
+   "beneficio_abiertas_usd": 2.86,
+   "beneficio_medio_por_operacion_pct": 0.42,
    "mejor_operacion_pct": 2.57,
    "peor_operacion_pct": -1.07
   },
   "gb": {
-   "operaciones_cerradas": 42,
-   "operaciones_abiertas": 10,
-   "aciertos_pct": 54.8,
-   "beneficio_cerradas_usd": 9.5,
-   "beneficio_abiertas_usd": -15.49,
-   "beneficio_medio_por_operacion_pct": 0.23,
+   "operaciones_cerradas": 44,
+   "operaciones_abiertas": 12,
+   "aciertos_pct": 54.5,
+   "beneficio_cerradas_usd": 7.58,
+   "beneficio_abiertas_usd": -13.87,
+   "beneficio_medio_por_operacion_pct": 0.17,
    "mejor_operacion_pct": 15.57,
    "peor_operacion_pct": -9.06
   },
@@ -91,40 +91,40 @@
    "operaciones_abiertas": 7,
    "aciertos_pct": 29.3,
    "beneficio_cerradas_usd": -73.14,
-   "beneficio_abiertas_usd": -11.84,
+   "beneficio_abiertas_usd": -10.36,
    "beneficio_medio_por_operacion_pct": -1.78,
    "mejor_operacion_pct": 17.73,
    "peor_operacion_pct": -13.57
   },
   "stocks": {
-   "operaciones_cerradas": 2238,
-   "operaciones_abiertas": 280,
+   "operaciones_cerradas": 2292,
+   "operaciones_abiertas": 283,
    "aciertos_pct": 48.4,
-   "beneficio_cerradas_usd": -1915.9,
-   "beneficio_abiertas_usd": -187.77,
-   "beneficio_medio_por_operacion_pct": -0.86,
+   "beneficio_cerradas_usd": -1897.93,
+   "beneficio_abiertas_usd": -853.89,
+   "beneficio_medio_por_operacion_pct": -0.83,
    "mejor_operacion_pct": 91.92,
    "peor_operacion_pct": -169.56
   }
  },
  "por_lado": {
   "long": {
-   "operaciones_cerradas": 1121,
-   "operaciones_abiertas": 177,
-   "aciertos_pct": 47.9,
-   "beneficio_cerradas_usd": -1530.0,
-   "beneficio_abiertas_usd": -161.63,
-   "beneficio_medio_por_operacion_pct": -1.36,
+   "operaciones_cerradas": 1155,
+   "operaciones_abiertas": 172,
+   "aciertos_pct": 47.2,
+   "beneficio_cerradas_usd": -1591.17,
+   "beneficio_abiertas_usd": -376.47,
+   "beneficio_medio_por_operacion_pct": -1.38,
    "mejor_operacion_pct": 51.61,
    "peor_operacion_pct": -57.94
   },
   "short": {
-   "operaciones_cerradas": 1409,
-   "operaciones_abiertas": 172,
-   "aciertos_pct": 49.5,
-   "beneficio_cerradas_usd": -291.84,
-   "beneficio_abiertas_usd": -68.54,
-   "beneficio_medio_por_operacion_pct": -0.21,
+   "operaciones_cerradas": 1442,
+   "operaciones_abiertas": 189,
+   "aciertos_pct": 50.0,
+   "beneficio_cerradas_usd": -218.44,
+   "beneficio_abiertas_usd": -495.35,
+   "beneficio_medio_por_operacion_pct": -0.15,
    "mejor_operacion_pct": 91.92,
    "peor_operacion_pct": -169.56
   }
@@ -159,6 +159,12 @@
    "valor_usd": 7947.99,
    "aciertos_pct": 48.8,
    "cerradas": 2530
+  },
+  {
+   "fecha": "2026-12-12",
+   "valor_usd": 7318.57,
+   "aciertos_pct": 48.7,
+   "cerradas": 2597
   }
  ],
  "curva_realizada": [
@@ -360,11 +366,15 @@
   },
   {
    "fecha": "2026-12-10",
-   "valor_usd": 8187.44
+   "valor_usd": 8206.97
   },
   {
    "fecha": "2026-12-11",
-   "valor_usd": 7947.99
+   "valor_usd": 8190.39
+  },
+  {
+   "fecha": "2026-12-12",
+   "valor_usd": 7318.57
   }
  ]
 }
