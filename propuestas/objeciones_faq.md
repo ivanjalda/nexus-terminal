@@ -1,6 +1,6 @@
 # Dudas de compra y su respuesta honesta
 
-> conversión · Equipo Vector · Nexus Terminal · generado el 2026-12-10
+> conversión · Equipo Vector · Nexus Terminal · generado el 2026-12-13
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Respuestas verdaderas para poner junto al botón de suscripción (no se cambia nada solo):

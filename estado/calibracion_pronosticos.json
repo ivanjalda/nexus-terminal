@@ -3,11 +3,11 @@
  "detalle": {
   "stocks": {
    "estado": "sin_ventaja",
-   "acierto": 51.93,
-   "azar": 48.95,
-   "exceso": 1.73,
-   "t": 1.06,
-   "n": 12611
+   "acierto": 51.89,
+   "azar": 48.87,
+   "exceso": 1.78,
+   "t": 1.09,
+   "n": 12645
   },
   "es": {
    "estado": "sin_ventaja",
@@ -55,6 +55,6 @@
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calibracion_pronosticos",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }
