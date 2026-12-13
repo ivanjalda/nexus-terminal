@@ -1,31 +1,40 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "director-yarvis.yml",
+   "unidad": "asistente.yml",
    "tipo": "workflow",
    "score": 95,
-   "area": "Fiabilidad y coste",
+   "area": "Comunidad y soporte",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [],
+   "sustitutos": [
+    {
+     "id": "preguntas_sin_respuesta",
+     "idea": "Detectar las preguntas que el asistente no supo contestar y escribir la respuesta para su base de conocimiento"
+    },
+    {
+     "id": "moderacion_comunidad",
+     "idea": "Reglas y resumen semanal de moderación para el canal de Telegram"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
   "SEO y páginas nuevas": 75,
-  "Ventas y conversión": 59,
+  "Ventas y conversión": 60,
   "Captación por email": 39,
   "Redes sociales": 32,
   "Marketplaces y afiliados": 19,
-  "Comunidad y soporte": 35,
-  "Datos y producto": 83,
-  "Calidad y cumplimiento": 57,
+  "Comunidad y soporte": 36,
+  "Datos y producto": 84,
+  "Calidad y cumplimiento": 58,
   "Fiabilidad y coste": 231,
   "Analítica y competencia": 18,
   "Retención y recuperación": 9,

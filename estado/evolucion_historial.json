@@ -7,6 +7,14 @@
   "pruebas_de_humo": {
    "fecha": "2026-12-09",
    "idea": "Prueba de humo semanal de las páginas clave en móvil"
+  },
+  "preguntas_sin_respuesta": {
+   "fecha": "2026-12-13",
+   "idea": "Detectar las preguntas que el asistente no supo contestar y escribir la respuesta para su base de conocimiento"
+  },
+  "moderacion_comunidad": {
+   "fecha": "2026-12-13",
+   "idea": "Reglas y resumen semanal de moderación para el canal de Telegram"
   }
  }
 }
