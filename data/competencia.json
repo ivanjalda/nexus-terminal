@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "fuentes": "solo paginas publicas",
  "https://www.tradingview.com/": {
   "titulo": "TradingView — Track All Markets",
@@ -20,7 +20,7 @@
   "idiomas_visibles": 1
  },
  "https://stockanalysis.com/": {
-  "titulo": "StockAnalysis.com - Free Online Stock Information for Investors",
+  "titulo": "StockAnalysis - Free Online Stock Information for Investors",
   "descripcion": "Analyze over 150,000 global stocks and funds, including stock prices, detailed financial data, statistics, charts and more.",
   "h1": 1,
   "json_ld": true,
