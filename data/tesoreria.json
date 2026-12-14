@@ -10,17 +10,17 @@
    "data/signals_mundo.json"
   ]
  },
- "fecha": "2026-12-13",
- "valor_cartera_usd": 7667.19,
- "beneficio_total_usd": -2332.81,
- "beneficio_total_pct": -23.33,
- "perdida_maxima_pct": -30.14,
+ "fecha": "2026-12-14",
+ "valor_cartera_usd": 7673.28,
+ "beneficio_total_usd": -2326.72,
+ "beneficio_total_pct": -23.27,
+ "perdida_maxima_pct": -30.09,
  "total": {
-  "operaciones_cerradas": 2653,
-  "operaciones_abiertas": 387,
+  "operaciones_cerradas": 2656,
+  "operaciones_abiertas": 392,
   "aciertos_pct": 48.6,
-  "beneficio_cerradas_usd": -1851.21,
-  "beneficio_abiertas_usd": -481.6,
+  "beneficio_cerradas_usd": -1855.89,
+  "beneficio_abiertas_usd": -470.83,
   "beneficio_medio_por_operacion_pct": -0.7,
   "mejor_operacion_pct": 91.92,
   "peor_operacion_pct": -169.56
@@ -28,10 +28,10 @@
  "por_mercado": {
   "crypto": {
    "operaciones_cerradas": 64,
-   "operaciones_abiertas": 2,
+   "operaciones_abiertas": 3,
    "aciertos_pct": 54.7,
    "beneficio_cerradas_usd": 186.42,
-   "beneficio_abiertas_usd": -0.2,
+   "beneficio_abiertas_usd": -0.3,
    "beneficio_medio_por_operacion_pct": 2.91,
    "mejor_operacion_pct": 16.54,
    "peor_operacion_pct": -8.94
@@ -87,12 +87,12 @@
    "peor_operacion_pct": -9.06
   },
   "jp": {
-   "operaciones_cerradas": 41,
-   "operaciones_abiertas": 7,
-   "aciertos_pct": 29.3,
-   "beneficio_cerradas_usd": -73.14,
-   "beneficio_abiertas_usd": -10.36,
-   "beneficio_medio_por_operacion_pct": -1.78,
+   "operaciones_cerradas": 44,
+   "operaciones_abiertas": 11,
+   "aciertos_pct": 27.3,
+   "beneficio_cerradas_usd": -77.82,
+   "beneficio_abiertas_usd": 0.51,
+   "beneficio_medio_por_operacion_pct": -1.77,
    "mejor_operacion_pct": 17.73,
    "peor_operacion_pct": -13.57
   },
@@ -109,21 +109,21 @@
  },
  "por_lado": {
   "long": {
-   "operaciones_cerradas": 1182,
-   "operaciones_abiertas": 181,
-   "aciertos_pct": 46.4,
-   "beneficio_cerradas_usd": -1698.2,
-   "beneficio_abiertas_usd": -178.89,
+   "operaciones_cerradas": 1185,
+   "operaciones_abiertas": 179,
+   "aciertos_pct": 46.2,
+   "beneficio_cerradas_usd": -1702.88,
+   "beneficio_abiertas_usd": -164.69,
    "beneficio_medio_por_operacion_pct": -1.44,
    "mejor_operacion_pct": 51.61,
    "peor_operacion_pct": -57.94
   },
   "short": {
    "operaciones_cerradas": 1471,
-   "operaciones_abiertas": 206,
+   "operaciones_abiertas": 213,
    "aciertos_pct": 50.4,
    "beneficio_cerradas_usd": -153.01,
-   "beneficio_abiertas_usd": -302.71,
+   "beneficio_abiertas_usd": -306.14,
    "beneficio_medio_por_operacion_pct": -0.1,
    "mejor_operacion_pct": 91.92,
    "peor_operacion_pct": -169.56
@@ -171,6 +171,12 @@
    "valor_usd": 7667.19,
    "aciertos_pct": 48.6,
    "cerradas": 2653
+  },
+  {
+   "fecha": "2026-12-14",
+   "valor_usd": 7673.28,
+   "aciertos_pct": 48.6,
+   "cerradas": 2656
   }
  ],
  "curva_realizada": [
@@ -379,8 +385,8 @@
    "valor_usd": 8148.79
   },
   {
-   "fecha": "2026-12-13",
-   "valor_usd": 7667.19
+   "fecha": "2026-12-14",
+   "valor_usd": 7673.28
   }
  ]
 }
