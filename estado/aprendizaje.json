@@ -1,6 +1,6 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Vector · Nexus Terminal",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
@@ -166,7 +166,7 @@
   {
    "id": "asistente.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -181,7 +181,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -194,7 +194,7 @@
   {
    "id": "asistente.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -207,7 +207,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 12,
+   "n": 13,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -220,7 +220,7 @@
   {
    "id": "indexnow.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -233,7 +233,7 @@
   {
    "id": "kit-motores.yml",
    "tipo": "workflow",
-   "n": 19,
+   "n": 22,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -259,7 +259,7 @@
   {
    "id": "tesoreria.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,

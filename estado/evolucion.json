@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -12,16 +12,7 @@
    "area": "Comunidad y soporte",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [
-    {
-     "id": "preguntas_sin_respuesta",
-     "idea": "Detectar las preguntas que el asistente no supo contestar y escribir la respuesta para su base de conocimiento"
-    },
-    {
-     "id": "moderacion_comunidad",
-     "idea": "Reglas y resumen semanal de moderación para el canal de Telegram"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
