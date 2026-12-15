@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nexusterminalalerts.com/sitemap.xml
+Sitemap: https://nexusterminalalerts.com/sitemap-c16.xml
