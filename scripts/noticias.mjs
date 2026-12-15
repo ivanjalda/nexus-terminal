@@ -95,29 +95,34 @@ async function get(url) {
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g, "").slice(0, 60);
 
 
-// ---- Academia (Valmont & Co.): portadas, títulos y precios reales de TU tienda, para la publicidad ----
-const ACADEMIA = process.env.ACADEMIA_URLS ? JSON.parse(process.env.ACADEMIA_URLS) : {
-  guias: "https://www.valmontco.com/collections/complete-guides/products.json?limit=24",
-  cursos: "https://www.valmontco.com/collections/courses/products.json?limit=24",
-};
+// ---- Academia (Valmont & Co.): portadas, títulos y precios reales de su web, para la publicidad ----
+// Valmont dejó Shopify: su catálogo real está en valmontco.com/data/catalog.json y cada ficha en /#/p/<id>.
+// (Antes se leía /products.json de Shopify; al fallar se quedaba academia.json del 27/11 con enlaces a páginas que ya no existen.)
+const ACADEMIA_CAT = process.env.ACADEMIA_CATALOGO || "https://valmontco.com/data/catalog.json";
 async function academia() {
-  const out = { generado: new Date().toISOString() };
-  for (const [k, url] of Object.entries(ACADEMIA)) {
-    try {
-      const j = JSON.parse(await get(url));
-      const base = new URL(url).origin;
-      out[k] = (j.products || []).map((p) => ({
-        t: String(p.title || "").replace(/["“”]/g, "").trim(),
-        u: `${base}/products/${p.handle}`,
-        i: p.images && p.images[0] && /^https:\/\//.test(p.images[0].src) ? p.images[0].src : undefined,
-        p: p.variants && p.variants[0] && p.variants[0].price ? Number(p.variants[0].price) : undefined,
-      })).filter((x) => x.t && x.i);
-      console.log(`Academia ${k}: ${out[k].length} productos`);
-    } catch (e) { console.log(`Academia ${k}: no disponible (${e.message || e})`); }
-  }
-  if ((out.guias || []).length || (out.cursos || []).length) {
-    fs.writeFileSync(process.env.ACADEMIA_OUT || "academia.json", JSON.stringify(out));
-  }
+  try {
+    const c = JSON.parse(await get(ACADEMIA_CAT));
+    const base = new URL(ACADEMIA_CAT).origin;
+    const ps = (c.products || []).filter((p) => p.id && p.price_usd > 0 && p.pay_url && (p.images_web || p.images || []).length);
+    const ficha = (p, en) => ({
+      t: String((en ? p.title_en : p.title) || p.title || "").replace(/["“”]/g, "").trim(),
+      u: `${base}/${en ? "?lang=en" : ""}#/p/${p.id}`,
+      i: `${base}/${(p.images_web || p.images)[0]}`,
+      p: Number(p.price_usd),
+      l: p.lang || "es",
+    });
+    const esGuia = (p) => p.kind === "book" && /(^|-)guide(-|$)/.test(p.id);
+    const guias = ps.filter(esGuia), cursos = ps.filter((p) => p.kind === "course");
+    const out = {
+      generado: new Date().toISOString(),
+      guias: guias.filter((p) => p.lang !== "en").map((p) => ficha(p, false)),
+      cursos: cursos.map((p) => ficha(p, false)),
+      guias_en: guias.filter((p) => p.lang === "en").map((p) => ficha(p, true)),
+      cursos_en: cursos.map((p) => ficha(p, true)),
+    };
+    console.log(`Academia: ${out.guias.length} guías ES, ${out.guias_en.length} EN, ${out.cursos.length} cursos`);
+    if (out.guias.length || out.cursos.length) fs.writeFileSync(process.env.ACADEMIA_OUT || "academia.json", JSON.stringify(out));
+  } catch (e) { console.log(`Academia: no disponible (${e.message || e})`); }
 }
 
 async function main() {
