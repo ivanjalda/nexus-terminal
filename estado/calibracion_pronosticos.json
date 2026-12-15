@@ -43,11 +43,11 @@
   },
   "jp": {
    "estado": "sin_ventaja",
-   "acierto": 49.38,
-   "azar": 49.05,
-   "exceso": 0.45,
-   "t": 0.23,
-   "n": 1043
+   "acierto": 49.19,
+   "azar": 48.95,
+   "exceso": 0.41,
+   "t": 0.21,
+   "n": 1047
   }
  },
  "estado": "ok",
@@ -55,6 +55,6 @@
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calibracion_pronosticos",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

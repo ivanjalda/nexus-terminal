@@ -13,6 +13,10 @@
     "descripción fuera de 40-175 (181)"
    ],
    [
+    "index.html",
+    "título largo (82)"
+   ],
+   [
     "escaner-de-acciones-gratis.html",
     "título largo (73)"
    ],
@@ -21,44 +25,8 @@
     "descripción fuera de 40-175 (193)"
    ],
    [
-    "index.html",
-    "título largo (82)"
-   ],
-   [
     "acciones/index.html",
     "título largo (75)"
-   ],
-   [
-    "en/escaner.html",
-    "descripción fuera de 40-175 (181)"
-   ],
-   [
-    "en/technical-analysis-for-beginners.html",
-    "título largo (81)"
-   ],
-   [
-    "en/free-stock-scanner.html",
-    "descripción fuera de 40-175 (177)"
-   ],
-   [
-    "en/index.html",
-    "título largo (72)"
-   ],
-   [
-    "en/indicators/rsi.html",
-    "título largo (83)"
-   ],
-   [
-    "en/indicators/basic-risk-management.html",
-    "título largo (73)"
-   ],
-   [
-    "en/indicators/moving-averages.html",
-    "título largo (89)"
-   ],
-   [
-    "en/links/index.html",
-    "descripción fuera de 40-175 (21)"
    ],
    [
     "links/index.html",
@@ -73,24 +41,56 @@
     "título largo (82)"
    ],
    [
-    "indicadores/soportes-y-resistencias.html",
-    "título largo (74)"
-   ],
-   [
     "indicadores/tendencia-alcista-y-bajista.html",
     "título largo (72)"
    ],
    [
+    "indicadores/soportes-y-resistencias.html",
+    "título largo (74)"
+   ],
+   [
     "indicadores/medias-moviles.html",
     "título largo (76)"
+   ],
+   [
+    "en/free-stock-scanner.html",
+    "descripción fuera de 40-175 (177)"
+   ],
+   [
+    "en/escaner.html",
+    "descripción fuera de 40-175 (181)"
+   ],
+   [
+    "en/index.html",
+    "título largo (72)"
+   ],
+   [
+    "en/technical-analysis-for-beginners.html",
+    "título largo (81)"
+   ],
+   [
+    "en/links/index.html",
+    "descripción fuera de 40-175 (21)"
+   ],
+   [
+    "en/indicators/rsi.html",
+    "título largo (83)"
+   ],
+   [
+    "en/indicators/basic-risk-management.html",
+    "título largo (73)"
+   ],
+   [
+    "en/indicators/moving-averages.html",
+    "título largo (89)"
    ]
   ],
   "duplicados": []
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

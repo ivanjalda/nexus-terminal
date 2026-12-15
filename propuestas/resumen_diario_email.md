@@ -1,6 +1,6 @@
 # Resumen diario (borrador del día)
 
-> borrador de email/Telegram · Equipo Vector · Nexus Terminal · generado el 2026-12-13
+> borrador de email/Telegram · Equipo Vector · Nexus Terminal · generado el 2026-12-15
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Asunto: Resumen del cierre — 2026-12-11

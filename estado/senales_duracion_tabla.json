@@ -1,9 +1,9 @@
 {
  "grupos": {
   "crypto/long": {
-   "n": 21,
+   "n": 22,
    "media_dias": 5,
-   "mediana": 5,
+   "mediana": 5.0,
    "max": 5
   },
   "crypto/short": {
@@ -38,6 +38,6 @@
   }
  },
  "motor": "senales_duracion_tabla",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, "
 }

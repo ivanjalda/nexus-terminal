@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "4619 activos revisados · 53 con datos dudosos (1.15 %)",
+ "resumen": "4620 activos revisados · 53 con datos dudosos (1.15 %)",
  "detalle": {
   "AGLT|stocks": [
    "medias"
@@ -81,10 +81,10 @@
  "metricas": {
   "dudosos": 53
  },
- "segundos": 0.1,
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calidad_senales",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

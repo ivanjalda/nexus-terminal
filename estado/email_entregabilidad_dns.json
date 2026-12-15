@@ -10,10 +10,10 @@
  "dueno": [
   "Añadir en Cloudflare los registros SPF/DKIM/DMARC de Brevo para nexusterminalalerts.com: el SPF no incluye Brevo"
  ],
- "segundos": 0.5,
+ "segundos": 0.3,
  "ventas": true,
  "rol": "Responsable de Email y Telegram",
  "motor": "email_entregabilidad_dns",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Responsable de Email y Telegram"
 }

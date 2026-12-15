@@ -1,14 +1,14 @@
 {
- "resumen": "18 criptos: 1 en tendencia alcista, RSI mediano 36; RSI>70: ninguna; RSI<30: LINKUSD, SOLUSD, TAOUSD, UNIUSD; más volátiles: ZECUSD 14.8 %, XMRUSD 13.0 %, NEARUSD 12.9 % (descriptivo, no recomendación)",
+ "resumen": "19 criptos: 1 en tendencia alcista, RSI mediano 38; RSI>70: ninguna; RSI<30: BTCEUR, BTCGBP, BTCUSD, LINKUSD, SOLUSD, TAOUSD; más volátiles: ZECUSD 14.4 %, NEARUSD 12.4 %, XMRUSD 12.2 % (descriptivo, no recomendación)",
  "metricas": {
-  "criptos": 18,
+  "criptos": 19,
   "alcistas": 1
  },
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "cripto_resumen",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

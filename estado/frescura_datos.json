@@ -1,18 +1,18 @@
 {
  "estado": "ok",
- "resumen": "Edad en días: {'stocks': 2, 'crypto': 1, 'fx': 2, 'noticias': 0, 'pronosticos': 1}",
+ "resumen": "Edad en días: {'stocks': 4, 'crypto': 2, 'fx': 4, 'noticias': 0, 'pronosticos': 1}",
  "metricas": {
-  "stocks": 2,
-  "crypto": 1,
-  "fx": 2,
+  "stocks": 4,
+  "crypto": 2,
+  "fx": 4,
   "noticias": 0,
   "pronosticos": 1
  },
  "acciones": [],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "frescura_datos",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

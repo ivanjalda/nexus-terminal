@@ -29,12 +29,12 @@
   "fr_eeuu/cc: acierto 54.5 % frente a 51.2 % de «siempre lo mismo» (exceso +3.3, 246 días)",
   "fr_eeuu/gap: acierto 65.9 % frente a 51.2 % de «siempre lo mismo» (exceso +14.7, 246 días)",
   "fr_eeuu/oc: acierto 47.6 % frente a 53.3 % de «siempre lo mismo» (exceso -5.7, 246 días)",
-  "jp/cc: acierto 56.2 % frente a 56.8 % de «siempre lo mismo» (exceso -0.6, 713 días)",
-  "jp/gap: acierto 62.3 % frente a 57.1 % de «siempre lo mismo» (exceso +5.2, 713 días)",
-  "jp/oc: acierto 52.3 % frente a 53 % de «siempre lo mismo» (exceso -0.7, 713 días)",
-  "jp_eeuu/cc: acierto 66.9 % frente a 56.2 % de «siempre lo mismo» (exceso +10.7, 251 días)",
-  "jp_eeuu/gap: acierto 71.3 % frente a 58.6 % de «siempre lo mismo» (exceso +12.7, 251 días)",
-  "jp_eeuu/oc: acierto 55.4 % frente a 53 % de «siempre lo mismo» (exceso +2.4, 251 días)"
+  "jp/cc: acierto 56.3 % frente a 56.9 % de «siempre lo mismo» (exceso -0.6, 714 días)",
+  "jp/gap: acierto 62.3 % frente a 57.1 % de «siempre lo mismo» (exceso +5.2, 714 días)",
+  "jp/oc: acierto 52.4 % frente a 52.9 % de «siempre lo mismo» (exceso -0.5, 714 días)",
+  "jp_eeuu/cc: acierto 67.3 % frente a 56.6 % de «siempre lo mismo» (exceso +10.7, 251 días)",
+  "jp_eeuu/gap: acierto 71.7 % frente a 59 % de «siempre lo mismo» (exceso +12.7, 251 días)",
+  "jp_eeuu/oc: acierto 55 % frente a 52.6 % de «siempre lo mismo» (exceso +2.4, 251 días)"
  ],
  "metricas": {
   "sin_ventaja": 14,
@@ -44,6 +44,6 @@
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "motor2_honestidad",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }
