@@ -68,5 +68,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx06-2026-12-15",
+  "origen": "nx06",
+  "fecha": "2026-12-15",
+  "es": "Antes de entrar decide cuánto aceptas perder (muchos usan el 1 % de la cuenta o menos). Calculadoras gratis: https://nexusterminalalerts.com/herramientas.html?utm_source=redes&utm_campaign=nx06-2026-12-15\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "numero",
+  "hora_utc": 6,
+  "salir_a": "2026-12-15T06:36+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
