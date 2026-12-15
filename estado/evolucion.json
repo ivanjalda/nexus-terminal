@@ -1,18 +1,113 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "asistente.yml",
+   "unidad": "alt_imagenes",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "calibracion_pronosticos",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cobertura_legal",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "disclaimers",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "uptime_urls",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "aprendizaje.yml",
    "tipo": "workflow",
    "score": 95,
-   "area": "Comunidad y soporte",
+   "area": "Datos y producto",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [],
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
