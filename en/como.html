@@ -452,8 +452,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
   ]).then(([j, ac]) => {
     const d = (j && j['en']) || {};
     const alt = [NT_AD.g, NT_AD.f, NT_AD.l].filter(Boolean), pick = alt[day % alt.length];
-    draw(L, NT_L, d.a, pick, 2, pick === NT_AD.g ? rot(ac && ac.guias, 0) : null);
-    draw(R, NT_R, d.b, NT_AD.c, 0, rot(ac && ac.cursos, 0));
+    draw(L, NT_L, d.a, pick, 2, pick === NT_AD.g ? rot(ac && (ac.guias_en || ac.guias), 0) : null);
+    draw(R, NT_R, d.b, NT_AD.c, 0, rot(ac && (ac.cursos_en || ac.cursos), 0));
   });
 })();
 // ---- barra de mercado (último cierre; datos reales de la última descarga) ----
