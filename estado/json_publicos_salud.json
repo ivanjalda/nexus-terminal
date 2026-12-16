@@ -1,12 +1,14 @@
 {
- "estado": "ok",
- "resumen": "32 JSON revisados · 0 inválidos · 0 con «generado» de hace más de 3 días",
+ "estado": "aviso",
+ "resumen": "32 JSON revisados · 1 inválidos · 0 con «generado» de hace más de 3 días",
  "detalle": {
-  "invalidos": [],
+  "invalidos": [
+   "data/contenido_amplitud.json"
+  ],
   "viejos": []
  },
  "acciones": [],
- "segundos": 0.3,
+ "segundos": 0.5,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "json_publicos_salud",

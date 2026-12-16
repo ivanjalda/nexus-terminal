@@ -1,10 +1,10 @@
 {
- "resumen": "6 páginas puntuadas · media 8.5/10 · la más floja: como.html (6/10)",
+ "resumen": "6 páginas puntuadas · media 9.0/10 · la más floja: en/index.html (8/10)",
  "acciones": [
-  "Reforzar la conversión de como.html (falta enlace a transparencia, FAQ o Telegram)"
+  "Reforzar la conversión de en/index.html (falta enlace a transparencia, FAQ o Telegram)"
  ],
  "estado": "ok",
- "segundos": 0.4,
+ "segundos": 0.5,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "cro_paginas",

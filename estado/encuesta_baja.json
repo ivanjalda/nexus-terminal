@@ -4,7 +4,7 @@
   "Activar la encuesta en la baja de Brevo / cancelación de Stripe"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Responsable de Email y Telegram",
  "motor": "encuesta_baja",

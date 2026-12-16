@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 1, 'pronosticos': 1}",
+ "resumen": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 0, 'pronosticos': 0}",
  "metricas": {
   "stocks": 1,
   "crypto": 1,
   "fx": 1,
-  "noticias": 1,
-  "pronosticos": 1
+  "noticias": 0,
+  "pronosticos": 0
  },
  "acciones": [],
  "segundos": 0.0,

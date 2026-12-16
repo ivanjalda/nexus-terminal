@@ -1,10 +1,10 @@
 {
  "estado": "ok",
- "resumen": "Sin fechas europeas en páginas EN; 5 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)",
+ "resumen": "Sin fechas europeas en páginas EN; 6 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)",
  "acciones": [],
  "detalle": [],
  "metricas": {
-  "paginas_en_con_euros": 5
+  "paginas_en_con_euros": 6
  },
  "segundos": 0.2,
  "ventas": true,

@@ -1,17 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "2 páginas con etiquetas de compartir incompletas",
- "acciones": [
-  "Completar etiquetas: legal.html: faltan og:title, og:description, og:image, og:url"
- ],
- "detalle": [
-  "legal.html: faltan og:title, og:description, og:image, og:url",
-  "en/legal.html: faltan og:title, og:description, og:image, og:url"
- ],
+ "estado": "ok",
+ "resumen": "Todas las páginas se comparten bien en redes (sin twitter:card: 11)",
+ "acciones": [],
+ "detalle": [],
  "metricas": {
-  "sin_twitter_card": 13
+  "sin_twitter_card": 11
  },
- "segundos": 0.1,
+ "segundos": 1.5,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "opengraph_twitter",

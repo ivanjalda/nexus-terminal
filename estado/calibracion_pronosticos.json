@@ -3,42 +3,42 @@
  "detalle": {
   "stocks": {
    "estado": "sin_ventaja",
-   "acierto": 51.89,
-   "azar": 48.87,
-   "exceso": 1.78,
-   "t": 1.09,
-   "n": 12645
+   "acierto": 51.84,
+   "azar": 48.75,
+   "exceso": 1.91,
+   "t": 1.17,
+   "n": 12693
   },
   "es": {
    "estado": "sin_ventaja",
-   "acierto": 55.39,
-   "azar": 52.97,
-   "exceso": 3.04,
-   "t": 2.19,
-   "n": 2623
+   "acierto": 55.41,
+   "azar": 52.96,
+   "exceso": 3.11,
+   "t": 2.23,
+   "n": 2624
   },
   "gb": {
    "estado": "sin_ventaja",
-   "acierto": 50.23,
-   "azar": 53.08,
-   "exceso": -2.77,
-   "t": -1.2,
-   "n": 645
+   "acierto": 50.15,
+   "azar": 53.02,
+   "exceso": -2.79,
+   "t": -1.22,
+   "n": 646
   },
   "de": {
    "estado": "sin_ventaja",
-   "acierto": 46.23,
-   "azar": 48.7,
-   "exceso": -4,
-   "t": -1.57,
-   "n": 623
+   "acierto": 46.18,
+   "azar": 48.57,
+   "exceso": -3.97,
+   "t": -1.56,
+   "n": 628
   },
   "fr": {
    "estado": "sin_ventaja",
    "acierto": 51.21,
    "azar": 48.13,
-   "exceso": 3.42,
-   "t": 1.28,
+   "exceso": 3.43,
+   "t": 1.29,
    "n": 580
   },
   "jp": {

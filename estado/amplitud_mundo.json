@@ -1,48 +1,48 @@
 {
  "estado": "ok",
- "resumen": "es: 53 % sobre su SMA50 (RSI mediano 56); gb: 56 % sobre su SMA50 (RSI mediano 54); de: 57 % sobre su SMA50 (RSI mediano 54); fr: 63 % sobre su SMA50 (RSI mediano 60); jp: 48 % sobre su SMA50 (RSI mediano 50)",
+ "resumen": "es: 47 % sobre su SMA50 (RSI mediano 58); gb: 47 % sobre su SMA50 (RSI mediano 50); de: 51 % sobre su SMA50 (RSI mediano 53); fr: 58 % sobre su SMA50 (RSI mediano 59); jp: 38 % sobre su SMA50 (RSI mediano 46)",
  "detalle": [
-  "es · {'valores': 34, 'alcistas_pct': 47.1, 'sobre_sma50_pct': 52.9, 'rsi_mediano': 56.4, 'fecha': '2026-12-14'}",
-  "gb · {'valores': 36, 'alcistas_pct': 63.9, 'sobre_sma50_pct': 55.6, 'rsi_mediano': 54.5, 'fecha': '2026-12-14'}",
-  "de · {'valores': 37, 'alcistas_pct': 56.8, 'sobre_sma50_pct': 56.8, 'rsi_mediano': 54.0, 'fecha': '2026-12-14'}",
-  "fr · {'valores': 38, 'alcistas_pct': 60.5, 'sobre_sma50_pct': 63.2, 'rsi_mediano': 59.9, 'fecha': '2026-12-14'}",
-  "jp · {'valores': 40, 'alcistas_pct': 50.0, 'sobre_sma50_pct': 47.5, 'rsi_mediano': 50.0, 'fecha': '2026-12-15'}"
+  "es · {'valores': 34, 'alcistas_pct': 47.1, 'sobre_sma50_pct': 47.1, 'rsi_mediano': 57.9, 'fecha': '2026-12-15'}",
+  "gb · {'valores': 36, 'alcistas_pct': 63.9, 'sobre_sma50_pct': 47.2, 'rsi_mediano': 49.8, 'fecha': '2026-12-15'}",
+  "de · {'valores': 37, 'alcistas_pct': 56.8, 'sobre_sma50_pct': 51.4, 'rsi_mediano': 53.2, 'fecha': '2026-12-15'}",
+  "fr · {'valores': 38, 'alcistas_pct': 60.5, 'sobre_sma50_pct': 57.9, 'rsi_mediano': 58.8, 'fecha': '2026-12-15'}",
+  "jp · {'valores': 40, 'alcistas_pct': 47.5, 'sobre_sma50_pct': 37.5, 'rsi_mediano': 45.9, 'fecha': '2026-12-16'}"
  ],
  "metricas": {
   "es": {
    "valores": 34,
    "alcistas_pct": 47.1,
-   "sobre_sma50_pct": 52.9,
-   "rsi_mediano": 56.4,
-   "fecha": "2026-12-14"
+   "sobre_sma50_pct": 47.1,
+   "rsi_mediano": 57.9,
+   "fecha": "2026-12-15"
   },
   "gb": {
    "valores": 36,
    "alcistas_pct": 63.9,
-   "sobre_sma50_pct": 55.6,
-   "rsi_mediano": 54.5,
-   "fecha": "2026-12-14"
+   "sobre_sma50_pct": 47.2,
+   "rsi_mediano": 49.8,
+   "fecha": "2026-12-15"
   },
   "de": {
    "valores": 37,
    "alcistas_pct": 56.8,
-   "sobre_sma50_pct": 56.8,
-   "rsi_mediano": 54.0,
-   "fecha": "2026-12-14"
+   "sobre_sma50_pct": 51.4,
+   "rsi_mediano": 53.2,
+   "fecha": "2026-12-15"
   },
   "fr": {
    "valores": 38,
    "alcistas_pct": 60.5,
-   "sobre_sma50_pct": 63.2,
-   "rsi_mediano": 59.9,
-   "fecha": "2026-12-14"
+   "sobre_sma50_pct": 57.9,
+   "rsi_mediano": 58.8,
+   "fecha": "2026-12-15"
   },
   "jp": {
    "valores": 40,
-   "alcistas_pct": 50.0,
-   "sobre_sma50_pct": 47.5,
-   "rsi_mediano": 50.0,
-   "fecha": "2026-12-15"
+   "alcistas_pct": 47.5,
+   "sobre_sma50_pct": 37.5,
+   "rsi_mediano": 45.9,
+   "fecha": "2026-12-16"
   }
  },
  "acciones": [],

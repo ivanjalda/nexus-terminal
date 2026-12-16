@@ -191,40 +191,40 @@
  },
  "2026-12-16": {
   "de": {
-   "fecha": "2026-12-14",
-   "sobre50_pct": 131.2,
-   "suben_pct": 56.8,
+   "fecha": "2026-12-15",
+   "sobre50_pct": 105.6,
+   "suben_pct": 27.0,
    "valores": 37
   },
   "es": {
-   "fecha": "2026-12-14",
-   "sobre50_pct": 112.5,
-   "suben_pct": 41.2,
+   "fecha": "2026-12-15",
+   "sobre50_pct": 88.9,
+   "suben_pct": 35.3,
    "valores": 34
   },
   "fr": {
-   "fecha": "2026-12-14",
-   "sobre50_pct": 171.4,
-   "suben_pct": 55.3,
+   "fecha": "2026-12-15",
+   "sobre50_pct": 137.5,
+   "suben_pct": 23.7,
    "valores": 38
   },
   "gb": {
-   "fecha": "2026-12-14",
-   "sobre50_pct": 125.0,
-   "suben_pct": 50.0,
+   "fecha": "2026-12-15",
+   "sobre50_pct": 89.5,
+   "suben_pct": 5.6,
    "valores": 36
   },
   "jp": {
-   "fecha": "2026-12-15",
-   "sobre50_pct": 90.5,
-   "suben_pct": 30.0,
+   "fecha": "2026-12-16",
+   "sobre50_pct": 60.0,
+   "suben_pct": 22.5,
    "valores": 40
   },
   "stocks": {
-   "fecha": "2026-12-11",
-   "sobre50_pct": 55.1,
-   "suben_pct": 51.7,
-   "valores": 949
+   "fecha": "2026-12-15",
+   "sobre50_pct": 35.8,
+   "suben_pct": 21.8,
+   "valores": 948
   }
  }
 }

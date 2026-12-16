@@ -1,9 +1,7 @@
 {
- "estado": "aviso",
- "resumen": "9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html",
- "acciones": [
-  "Añadir llamada a crear cuenta gratis en escaner.html"
- ],
+ "estado": "ok",
+ "resumen": "9 páginas clave revisadas · sin botón de cuenta gratis: ninguna",
+ "acciones": [],
  "detalle": {
   "index.html": {
    "cuenta_gratis": true,
@@ -11,22 +9,22 @@
    "transparencia": true
   },
   "escaner.html": {
-   "cuenta_gratis": false,
+   "cuenta_gratis": true,
    "planes": true,
    "transparencia": true
   },
   "aprender.html": {
-   "cuenta_gratis": false,
+   "cuenta_gratis": true,
    "planes": true,
    "transparencia": true
   },
   "herramientas.html": {
-   "cuenta_gratis": false,
+   "cuenta_gratis": true,
    "planes": true,
    "transparencia": true
   },
   "como.html": {
-   "cuenta_gratis": false,
+   "cuenta_gratis": true,
    "planes": true,
    "transparencia": true
   },
@@ -46,12 +44,12 @@
    "transparencia": true
   },
   "en/escaner.html": {
-   "cuenta_gratis": false,
+   "cuenta_gratis": true,
    "planes": true,
    "transparencia": true
   }
  },
- "segundos": 3.0,
+ "segundos": 0.5,
  "ventas": true,
  "rol": "Jefe de Crecimiento",
  "motor": "embudo_gratis_pro",

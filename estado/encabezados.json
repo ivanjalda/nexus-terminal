@@ -1,20 +1,44 @@
 {
- "estado": "ok",
- "resumen": "2 páginas con problemas de encabezados de 233",
+ "estado": "aviso",
+ "resumen": "8 páginas con problemas de encabezados de 233",
  "detalle": [
+  [
+   "escaner.html",
+   "salto de nivel"
+  ],
+  [
+   "aprender.html",
+   "salto de nivel"
+  ],
   [
    "espacio.html",
    "salto de nivel"
   ],
   [
+   "como.html",
+   "salto de nivel"
+  ],
+  [
+   "en/escaner.html",
+   "salto de nivel"
+  ],
+  [
+   "en/aprender.html",
+   "salto de nivel"
+  ],
+  [
    "en/espacio.html",
+   "salto de nivel"
+  ],
+  [
+   "en/como.html",
    "salto de nivel"
   ]
  ],
  "acciones": [
-  "Corregir encabezados de espacio.html"
+  "Corregir encabezados de escaner.html"
  ],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "encabezados",

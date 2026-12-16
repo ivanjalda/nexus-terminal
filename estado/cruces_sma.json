@@ -1,7 +1,7 @@
 {
  "resumen": "107 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: BIL, SGOV, SUNB, VBIL, VCLT",
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "cruces_sma",
