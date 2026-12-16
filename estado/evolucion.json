@@ -1,91 +1,104 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
- "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "10 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
    "unidad": "alt_imagenes",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "fuente_alternativa",
-     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-    },
-    {
-     "id": "cuadro_de_mando_datos",
-     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
    "unidad": "calibracion_pronosticos",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "fuente_alternativa",
-     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-    },
-    {
-     "id": "cuadro_de_mando_datos",
-     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
    "unidad": "cobertura_legal",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "revision_claims_ia",
-     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
-    },
-    {
-     "id": "auditoria_enlaces_afiliados",
-     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
-    }
-   ],
-   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
-  },
-  {
-   "unidad": "disclaimers",
-   "tipo": "motor",
-   "score": 71,
-   "area": "Calidad y cumplimiento",
-   "punto_flojo": "prod",
-   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "revision_claims_ia",
-     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
-    },
-    {
-     "id": "auditoria_enlaces_afiliados",
-     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
    "unidad": "uptime_urls",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "ancho_pantalla_completa",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "auditoria_enlaces_afiliados",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Marketplaces y afiliados",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "programas_afiliados_nuevos",
+     "idea": "Buscar cada mes 5 programas de afiliación gratuitos del sector y valorarlos por comisión y reputación"
+    },
+    {
+     "id": "listados_comparadores",
+     "idea": "Fichas para listados y comparadores gratuitos donde ya buscan los clientes"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "consistencia_barra",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_mixto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cuadro_mando_datos_tabla",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [],
@@ -98,33 +111,24 @@
    "area": "Datos y producto",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [
-    {
-     "id": "fuente_alternativa",
-     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-    },
-    {
-     "id": "cuadro_de_mando_datos",
-     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 75,
+  "SEO y páginas nuevas": 73,
   "Ventas y conversión": 60,
   "Captación por email": 39,
   "Redes sociales": 32,
   "Marketplaces y afiliados": 19,
   "Comunidad y soporte": 36,
-  "Datos y producto": 84,
-  "Calidad y cumplimiento": 58,
-  "Fiabilidad y coste": 231,
+  "Datos y producto": 83,
+  "Calidad y cumplimiento": 56,
+  "Fiabilidad y coste": 229,
   "Analítica y competencia": 18,
   "Retención y recuperación": 9,
-  "Mercados e idiomas": 24
+  "Mercados e idiomas": 22
  },
  "solo_propone": true
 }
