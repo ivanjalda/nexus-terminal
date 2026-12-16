@@ -60,12 +60,14 @@ def prueba_titulares(ctx):
 def checkout_friccion(ctx):
     problemas, n = [], 0
     for r, h in ctx.paginas().items():
-        m = re.search(r"https://buy\.stripe\.com/[A-Za-z0-9_]+", h)
+        # Solo cuenta el botón que ve el cliente: el mismo enlace dentro de <script> (datos para Google) no vale
+        visible = re.sub(r"(?is)<script\b.*?</script>", lambda x: " " * len(x.group(0)), h)
+        m = re.search(r"https://buy\.stripe\.com/[A-Za-z0-9_]+", visible)
         if not m:
             continue
         n += 1
-        i = h.find(m.group(0))
-        cerca = texto_plano(h[max(0, i - 2500):i + 2500])
+        i = m.start()
+        cerca = texto_plano(visible[max(0, i - 2500):i + 2500])
         if not re.search(r"sin permanencia|no (?:long-term|commitment|lock-in)|cancel|darte de baja", cerca, re.I):
             problemas.append("%s: sin aviso de cancelación junto al botón de pago" % r)
         if not re.search(r"stripe", cerca, re.I):
@@ -80,9 +82,11 @@ def checkout_friccion(ctx):
 @motor("cta_sobre_el_pliegue", R_CONV, "Mide si el botón principal (cuenta gratis / planes) aparece pronto en cada página clave y propone mover o repetir el botón", "páginas clave", "diaria", ventas=True)
 def cta_sobre_el_pliegue(ctx):
     tarde, sin = [], []
-    pat = re.compile(r'class="[^"]*\bbtn\b[^"]*"|href="#planes"|href="[^"]*(?:sesion|escaner)[^"]*"[^>]*class="[^"]*btn')
+    # también cuenta el botón «Crear cuenta gratis» de la caja nxcta (data-acc="signup"), que no lleva la clase btn
+    pat = re.compile(r'class="[^"]*\bbtn\b[^"]*"|href="#planes"|href="[^"]*(?:sesion|escaner)[^"]*"[^>]*class="[^"]*btn|data-acc="signup"')
     for r, h in _clave(ctx).items():
         cuerpo = h[h.find("<body"):] if "<body" in h else h
+        cuerpo = re.sub(r"(?is)<(script|style)\b.*?</\1>", "", cuerpo)  # medir sobre lo que se ve, no sobre el código
         m = pat.search(cuerpo)
         if not m:
             sin.append(r)
