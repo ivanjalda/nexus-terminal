@@ -51,7 +51,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "8fd65bbfee",
     "v": 0,
@@ -107,7 +107,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 1.7,
+    "s": 2.8,
     "a": 0,
     "h": "d55c2f3845",
     "v": 0,
@@ -212,7 +212,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "263a7f8d91",
     "v": 0,
@@ -270,9 +270,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "10d76dd5f8",
+    "h": "9a200764dd",
     "v": 1,
-    "r": "Amplitud: 51.7 % suben, 35.5 % sobre media de 50. Texto diario listo."
+    "r": "Amplitud: 21.8 % suben, 26.4 % sobre media de 50. Texto diario listo."
    }
   ],
   "backlinks_prospectos": [
@@ -532,7 +532,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "bbc12989e6",
     "v": 1,
@@ -700,7 +700,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.1,
     "a": 0,
     "h": "192f9a2b55",
     "v": 0,
@@ -775,12 +775,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "aviso",
-    "s": 0.1,
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
-    "h": "4f6ddf8127",
+    "h": "616e496bf4",
     "v": 0,
-    "r": "Fechas de cierre EE. UU.: {'results': '2026-12-15', 'mercado_hoy': '2026-12-11', 'prediccion': '2026-12-11'} · DISTINTAS: la web puede mostr"
+    "r": "Fechas de cierre EE. UU.: {'results': '2026-12-15', 'mercado_hoy': '2026-12-15', 'prediccion': '2026-12-15'} · coherentes"
    }
   ],
   "contenido_delgado": [
@@ -832,7 +832,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.1,
     "a": 1,
     "h": "13a00d3a1d",
     "v": 0,
@@ -888,11 +888,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.4,
+    "s": 0.5,
     "a": 1,
-    "h": "1c81a5e864",
+    "h": "c6d1bfd3cf",
     "v": 1,
-    "r": "6 páginas puntuadas · media 8.5/10 · la más floja: como.html (6/10)"
+    "r": "6 páginas puntuadas · media 9.0/10 · la más floja: en/index.html (8/10)"
    }
   ],
   "cruces_sma": [
@@ -944,7 +944,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "2e58bf53cc",
     "v": 1,
@@ -1200,12 +1200,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "aviso",
-    "s": 3.0,
-    "a": 1,
-    "h": "79bfeb29ed",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "c910efe75e",
     "v": 1,
-    "r": "9 páginas clave revisadas · sin botón de cuenta gratis: escaner.html, aprender.html, herramientas.html, como.html, en/escaner.html"
+    "r": "9 páginas clave revisadas · sin botón de cuenta gratis: ninguna"
    }
   ],
   "encabezados": [
@@ -1256,12 +1256,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "ok",
-    "s": 0.1,
+    "e": "aviso",
+    "s": 0.0,
     "a": 1,
-    "h": "da36ce28ca",
+    "h": "8f7adbe76a",
     "v": 0,
-    "r": "2 páginas con problemas de encabezados de 233"
+    "r": "8 páginas con problemas de encabezados de 233"
    }
   ],
   "enlaces_externos": [
@@ -1344,9 +1344,9 @@
     "e": "ok",
     "s": 1.5,
     "a": 0,
-    "h": "cdd06db0f0",
+    "h": "4644161dd3",
     "v": 0,
-    "r": "3796 enlaces internos revisados · 0 destinos rotos"
+    "r": "3820 enlaces internos revisados · 0 destinos rotos"
    }
   ],
   "faq_nexus": [
@@ -1456,9 +1456,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "c7d576497e",
+    "h": "058a637c66",
     "v": 0,
-    "r": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 1, 'pronosticos': 1}"
+    "r": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 0, 'pronosticos': 0}"
    }
   ],
   "historial_integridad": [
@@ -1510,7 +1510,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "0756f93c3f",
     "v": 0,
@@ -1566,7 +1566,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 1.0,
+    "s": 0.9,
     "a": 0,
     "h": "996e79af7d",
     "v": 0,
@@ -1622,7 +1622,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.3,
+    "s": 0.2,
     "a": 1,
     "h": "d998a7993a",
     "v": 0,
@@ -1678,11 +1678,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 3.0,
+    "s": 0.1,
     "a": 0,
-    "h": "75f11b4c74",
+    "h": "91ed0b27a4",
     "v": 1,
-    "r": "14 guías de indicadores ES/EN publicadas (12 nuevas o cambiadas), con FAQ y enlaces al escáner"
+    "r": "14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner"
    }
   ],
   "instagram_carruseles": [
@@ -1753,12 +1753,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "ok",
-    "s": 0.3,
+    "e": "aviso",
+    "s": 0.5,
     "a": 0,
-    "h": "b75491d520",
+    "h": "198d023c4d",
     "v": 0,
-    "r": "32 JSON revisados · 0 inválidos · 0 con «generado» de hace más de 3 días"
+    "r": "32 JSON revisados · 1 inválidos · 0 con «generado» de hace más de 3 días"
    }
   ],
   "landing_hispanos": [
@@ -1966,9 +1966,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "5f02b19aba",
+    "h": "b3ff83f07a",
     "v": 0,
-    "r": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 4, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3,"
+    "r": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 5, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3,"
    }
   ],
   "paginas_simbolos": [
@@ -2020,11 +2020,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 3.7,
+    "s": 0.5,
     "a": 0,
-    "h": "d20fc9a85f",
+    "h": "6579b2f390",
     "v": 1,
-    "r": "82 páginas de valores publicadas/actualizadas con el cierre del 2026-12-15 (40 valores × 2 idiomas + hubs)"
+    "r": "0 páginas de valores publicadas/actualizadas con el cierre del 2026-12-15 (40 valores × 2 idiomas + hubs)"
    }
   ],
   "peores_senales": [
@@ -2134,9 +2134,9 @@
     "e": "ok",
     "s": 1.3,
     "a": 0,
-    "h": "86dd5d93c9",
+    "h": "fe943ab6d5",
     "v": 0,
-    "r": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1821 KB) · página HTML más pesada: aprender.html (74 KB)"
+    "r": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1821 KB) · página HTML más pesada: aprender.html (76 KB)"
    }
   ],
   "prensa_pitches": [
@@ -2375,9 +2375,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 1,
-    "h": "f5070c09fd",
+    "h": "8112b5bb69",
     "v": 1,
-    "r": "Resumen diario del 2026-12-11 preparado para aprobar (correo y Telegram)"
+    "r": "Resumen diario del 2026-12-15 preparado para aprobar (correo y Telegram)"
    }
   ],
   "rsi_extremos": [
@@ -2487,9 +2487,9 @@
     "e": "ok",
     "s": 0.1,
     "a": 0,
-    "h": "78323227ac",
+    "h": "e73bc39194",
     "v": 0,
-    "r": "223 bloques JSON-LD · 0 inválidos · tipos: {'Article': 188, 'FAQPage': 19, 'WebPage': 18, 'BreadcrumbList': 4, 'WebSite': 2, 'WebApplication"
+    "r": "225 bloques JSON-LD · 0 inválidos · tipos: {'Article': 188, 'FAQPage': 21, 'WebPage': 18, 'BreadcrumbList': 4, 'WebSite': 2, 'WebApplication"
    }
   ],
   "secretos_pii": [
@@ -2541,7 +2541,7 @@
    {
     "f": "2026-12-16",
     "e": "aviso",
-    "s": 2.0,
+    "s": 4.5,
     "a": 1,
     "h": "741b51aea2",
     "v": 0,
@@ -2682,7 +2682,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.9,
+    "s": 0.6,
     "a": 1,
     "h": "7aa3252c09",
     "v": 0,
@@ -2760,9 +2760,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "cc01bd9c31",
+    "h": "773041de6b",
     "v": 0,
-    "r": "Cartera de prueba: 2026-12-15 · valor 7702.52 USD (-22.97 %) · operaciones 2674 · aviso de dinero ficticio presente · sumas coherentes"
+    "r": "Cartera de prueba: 2026-12-16 · valor 8111.19 USD (-18.89 %) · operaciones 2803 · aviso de dinero ficticio presente · sumas coherentes"
    }
   ],
   "tiktok_guiones": [
@@ -2890,7 +2890,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.7,
+    "s": 0.1,
     "a": 0,
     "h": "43f223c4a5",
     "v": 1,
@@ -2946,7 +2946,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 2.4,
+    "s": 2.9,
     "a": 0,
     "h": "5815e38079",
     "v": 0,
@@ -3114,7 +3114,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.3,
     "a": 1,
     "h": "657209d084",
     "v": 1,
@@ -3192,9 +3192,9 @@
     "e": "ok",
     "s": 0.1,
     "a": 0,
-    "h": "1a0f8ce838",
+    "h": "4e1f62c607",
     "v": 1,
-    "r": "es: 53 % sobre su SMA50 (RSI mediano 56); gb: 56 % sobre su SMA50 (RSI mediano 54); de: 57 % sobre su SMA50 (RSI mediano 54); fr: 63 % sobre"
+    "r": "es: 47 % sobre su SMA50 (RSI mediano 58); gb: 47 % sobre su SMA50 (RSI mediano 50); de: 51 % sobre su SMA50 (RSI mediano 53); fr: 58 % sobre"
    }
   ],
   "ancho_pantalla_completa": [
@@ -3284,7 +3284,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.2,
+    "s": 0.1,
     "a": 0,
     "h": "8067b04e96",
     "v": 0,
@@ -3364,7 +3364,7 @@
    {
     "f": "2026-12-16",
     "e": "aviso",
-    "s": 1.7,
+    "s": 2.3,
     "a": 1,
     "h": "026e73e6cf",
     "v": 0,
@@ -3430,12 +3430,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "aviso",
-    "s": 0.0,
-    "a": 1,
-    "h": "f17bbf8ac4",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "eb137a392f",
     "v": 1,
-    "r": "6 puntos de fricción en el camino de pago"
+    "r": "6 páginas con enlace de pago, todas con condiciones visibles"
    }
   ],
   "colaboraciones_micro": [
@@ -3567,7 +3567,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.2,
+    "s": 0.5,
     "a": 0,
     "h": "51bd27f8bf",
     "v": 0,
@@ -3587,7 +3587,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.2,
+    "s": 0.1,
     "a": 0,
     "h": "a01eaa0db3",
     "v": 0,
@@ -3683,9 +3683,9 @@
     "e": "aviso",
     "s": 0.0,
     "a": 1,
-    "h": "22fc3469ea",
+    "h": "de6ee6f0f8",
     "v": 1,
-    "r": "4 páginas con botón tarde y 0 sin botón"
+    "r": "2 páginas con botón tarde y 0 sin botón"
    }
   ],
   "cuadro_mando_datos": [
@@ -3728,7 +3728,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.2,
     "a": 0,
     "h": "c351c0622e",
     "v": 0,
@@ -3822,7 +3822,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 2.1,
+    "s": 2.6,
     "a": 0,
     "h": "8a941007c7",
     "v": 1,
@@ -3920,7 +3920,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 1,
     "h": "12b3a55601",
     "v": 1,
@@ -4014,7 +4014,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.2,
     "a": 0,
     "h": "cdf33f66aa",
     "v": 0,
@@ -4228,7 +4228,7 @@
    {
     "f": "2026-12-16",
     "e": "aviso",
-    "s": 0.2,
+    "s": 0.1,
     "a": 1,
     "h": "7288975da2",
     "v": 0,
@@ -4275,7 +4275,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.1,
     "a": 0,
     "h": "7f9a9a9015",
     "v": 1,
@@ -4333,7 +4333,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 1.4,
     "a": 0,
     "h": "38ea3edd3e",
     "v": 1,
@@ -4433,9 +4433,9 @@
     "e": "ok",
     "s": 0.2,
     "a": 0,
-    "h": "d8f5950760",
+    "h": "04ca357cc9",
     "v": 1,
-    "r": "Sin fechas europeas en páginas EN; 5 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)"
+    "r": "Sin fechas europeas en páginas EN; 6 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)"
    }
   ],
   "mercado_hoy_pagina": [
@@ -4478,7 +4478,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.2,
     "a": 0,
     "h": "cb5746b96d",
     "v": 1,
@@ -4545,11 +4545,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.1,
     "a": 0,
-    "h": "29299a3f0a",
+    "h": "1c9041415f",
     "v": 1,
-    "r": "33 evaluaciones; 15 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica"
+    "r": "33 evaluaciones; 14 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica"
    }
   ],
   "nap_consistencia": [
@@ -4612,7 +4612,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "f3c64a420c",
     "v": 0,
@@ -4689,12 +4689,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "aviso",
-    "s": 0.1,
-    "a": 1,
-    "h": "d9a810ac71",
+    "e": "ok",
+    "s": 1.5,
+    "a": 0,
+    "h": "974f9c6076",
     "v": 1,
-    "r": "2 páginas con etiquetas de compartir incompletas"
+    "r": "Todas las páginas se comparten bien en redes (sin twitter:card: 11)"
    }
   ],
   "pagina_404_recupera": [
@@ -4804,11 +4804,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 2.9,
+    "s": 1.6,
     "a": 0,
-    "h": "7cfa74c582",
+    "h": "21dd1c3f85",
     "v": 1,
-    "r": "34 páginas escritas/actualizadas (16 activos × 2 idiomas + hubs) con el cierre del 2026-12-15"
+    "r": "0 páginas escritas/actualizadas (16 activos × 2 idiomas + hubs) con el cierre del 2026-12-15"
    }
   ],
   "paginas_forex": [
@@ -4851,11 +4851,11 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 2.9,
+    "s": 2.6,
     "a": 0,
-    "h": "381f908d11",
+    "h": "5047266bd2",
     "v": 1,
-    "r": "58 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-15"
+    "r": "0 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-15"
    }
   ],
   "paginas_huerfanas": [
@@ -4898,7 +4898,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 1.2,
     "a": 0,
     "h": "e1084fe92a",
     "v": 1,
@@ -5052,7 +5052,7 @@
    {
     "f": "2026-12-16",
     "e": "aviso",
-    "s": 0.1,
+    "s": 0.2,
     "a": 1,
     "h": "9827b8bf74",
     "v": 0,
@@ -5210,7 +5210,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.0,
+    "s": 0.2,
     "a": 0,
     "h": "9260ab0953",
     "v": 0,
@@ -5259,9 +5259,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "f3981896e5",
+    "h": "e744b81a46",
     "v": 1,
-    "r": "Feed RSS con 6 entradas actualizado"
+    "r": "Feed RSS con 6 entradas al día"
    }
   ],
   "runtime_workflows": [
@@ -5303,12 +5303,12 @@
    },
    {
     "f": "2026-12-16",
-    "e": "ok",
-    "s": 1.9,
-    "a": 0,
-    "h": "bcfedf5310",
+    "e": "aviso",
+    "s": 2.0,
+    "a": 1,
+    "h": "19234f3947",
     "v": 0,
-    "r": "17.2 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 13.5, Kit de motores 0.9, Noticias 0"
+    "r": "32.8 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 26.3, Kit de motores 1.6, Capa de ap"
    }
   ],
   "ruta_aprendizaje": [
@@ -5404,7 +5404,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "f128ad5cd1",
     "v": 1,
@@ -5529,7 +5529,7 @@
    {
     "f": "2026-12-16",
     "e": "ok",
-    "s": 0.3,
+    "s": 0.2,
     "a": 0,
     "h": "d95e1db49b",
     "v": 1,

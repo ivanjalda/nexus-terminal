@@ -11,8 +11,6 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - **uptime_urls** (motor, 70/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **ancho_pantalla_completa** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **auditoria_enlaces_afiliados** (motor, 71/100, área: Marketplaces y afiliados). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-  - Sustituto posible `programas_afiliados_nuevos`: Buscar cada mes 5 programas de afiliación gratuitos del sector y valorarlos por comisión y reputación
-  - Sustituto posible `listados_comparadores`: Fichas para listados y comparadores gratuitos donde ya buscan los clientes
 - **consistencia_barra** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **contenido_mixto** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **cuadro_mando_datos_tabla** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.

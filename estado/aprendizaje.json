@@ -182,7 +182,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -307,7 +307,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 9,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -315,7 +315,18 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Motores del equipo Vector (una pasada diaria, datos, ventas y calidad)",
-   "minutos_medios": 0.6
+   "minutos_medios": 0.5
+  },
+  {
+   "id": "amplitud_mercado",
+   "tipo": "motor",
+   "n": 6,
+   "score": 95,
+   "fiab": 1.0,
+   "prod": 0.83,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
   },
   {
    "id": "calidad_senales",
@@ -403,6 +414,17 @@
    "prod": 1.0,
    "efic": 1.0,
    "valor": 0.5,
+   "nivel": "alto"
+  },
+  {
+   "id": "indicadores_hub",
+   "tipo": "motor",
+   "n": 6,
+   "score": 95,
+   "fiab": 1.0,
+   "prod": 0.83,
+   "efic": 1.0,
+   "valor": 1.0,
    "nivel": "alto"
   },
   {
@@ -518,7 +540,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -531,7 +553,7 @@
   {
    "id": "asistente.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 9,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -544,7 +566,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 16,
+   "n": 17,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -557,7 +579,7 @@
   {
    "id": "indexnow.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -596,7 +618,7 @@
   {
    "id": "tesoreria.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -646,17 +668,6 @@
    "score": 94,
    "fiab": 1.0,
    "prod": 0.8,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "amplitud_mercado",
-   "tipo": "motor",
-   "n": 6,
-   "score": 90,
-   "fiab": 1.0,
-   "prod": 0.67,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
@@ -714,17 +725,6 @@
    "prod": 0.83,
    "efic": 1.0,
    "valor": 0.5,
-   "nivel": "alto"
-  },
-  {
-   "id": "indicadores_hub",
-   "tipo": "motor",
-   "n": 6,
-   "score": 90,
-   "fiab": 1.0,
-   "prod": 0.67,
-   "efic": 1.0,
-   "valor": 1.0,
    "nivel": "alto"
   },
   {
@@ -816,17 +816,6 @@
    "nivel": "alto"
   },
   {
-   "id": "motor2_honestidad",
-   "tipo": "motor",
-   "n": 5,
-   "score": 88,
-   "fiab": 1.0,
-   "prod": 0.6,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
    "id": "accesibilidad",
    "tipo": "motor",
    "n": 6,
@@ -861,6 +850,17 @@
   },
   {
    "id": "claims_cumplimiento",
+   "tipo": "motor",
+   "n": 6,
+   "score": 85,
+   "fiab": 1.0,
+   "prod": 0.67,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto"
+  },
+  {
+   "id": "enlaces_rotos",
    "tipo": "motor",
    "n": 6,
    "score": 85,
