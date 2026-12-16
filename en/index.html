@@ -484,14 +484,14 @@ async function renderPred(run){
   const c = S.candidatos || {}, f = (S.calibracion && S.calibracion.favorables) || {}, est = S.calibracion && S.calibracion.estado;
   let h = '';
   if(ready){
-    h += T.PR_READY.replace('{d}', '<b>' + fmtDate(S.dataDate).toLowerCase() + '</b>') + '<br>';
+    h += T.PR_READY.replace('{d}', '<b>' + fmtDate(S.dataDate) + '</b>') + '<br>';
     h += T.PAN_SIG.replace('{l}','<b>'+(c.long||[]).length+'</b>').replace('{s}','<b>'+(c.short||[]).length+'</b>') + ' · ' + T.M_stocks + '<br>';
     if(f.n) h += T.PR_REL.replace('{h}','<b>'+Math.round(f.acierto)+'%</b>').replace('{b}', Math.round(f.azar)+'%') + '<br>';
     h += '<i>' + (est==='demostrada' ? T.PR_ST_dem : est==='sin_ventaja' ? T.PR_ST_sin : T.PR_ST_ins) + '</i><br>';
   } else {
     const t = run.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});
     const r2 = new Date(run.getTime() + 2*3600000).toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'});
-    h += '<span style="color:var(--amber)">' + T.PR_STALE.replace('{d}', fmtDate(ps).toLowerCase()).replace('{t}', r2) + '</span><br>';
+    h += '<span style="color:var(--amber)">' + T.PR_STALE.replace('{d}', fmtDate(ps)).replace('{t}', r2) + '</span><br>';
   }
   h += '<a href="sesion.html" style="color:var(--gold2);font-weight:600;text-decoration:none">' + T.PR_LINK + '</a>';
   document.getElementById('tl2s').innerHTML = h;
@@ -503,7 +503,7 @@ async function load(){
   const run = nextRunDate();
   const runIso = run.toISOString().slice(0,10);
   document.getElementById('tl3v').textContent = cap(run.toLocaleString(LOC,{weekday:'long',day:'numeric',month:'long'}));
-  document.getElementById('tl3s').innerHTML = T.TL3_DATA.replace('{t}', '<b>' + run.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'}) + '</b>') + '<br>' + T.TL3_PRED.replace('{t}', '<b>' + new Date(run.getTime()+2*3600000).toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'}) + '</b>') + '<br>' + T.TL3_S.replace('{d}', fmtDate(prevTradingDay('NY', runIso)).toLowerCase());
+  document.getElementById('tl3s').innerHTML = T.TL3_DATA.replace('{t}', '<b>' + run.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'}) + '</b>') + '<br>' + T.TL3_PRED.replace('{t}', '<b>' + new Date(run.getTime()+2*3600000).toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'}) + '</b>') + '<br>' + T.TL3_S.replace('{d}', fmtDate(prevTradingDay('NY', runIso)));
   await renderPred(run);
   if(!data){ document.getElementById('tl1v').textContent = T.NOFILE; return; }
 
