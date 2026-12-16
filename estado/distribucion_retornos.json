@@ -1,23 +1,23 @@
 {
- "resumen": "Retornos de 2462 señales: mediana 0.00 %, 5 % peores por debajo de -19.15 %, peor -169.46 %, mejor 92.02 %; 24.5 % perdieron más del 5 %",
+ "resumen": "Retornos de 2578 señales: mediana 0.01 %, 5 % peores por debajo de -18.82 %, peor -169.46 %, mejor 92.02 %; 24.2 % perdieron más del 5 %",
  "metricas": {
-  "n": 2462,
-  "p5": -19.15,
-  "p25": -4.92,
-  "mediana": 0,
-  "p75": 3.91,
-  "p95": 16.12,
+  "n": 2578,
+  "p5": -18.82,
+  "p25": -4.83,
+  "mediana": 0.01,
+  "p75": 3.99,
+  "p95": 16.09,
   "peor": -169.46,
   "mejor": 92.02,
-  "desviacion": 11.71,
+  "desviacion": 11.57,
   "asimetria": -1.45,
-  "perdidas_mayores_5pct": 24.5
+  "perdidas_mayores_5pct": 24.2
  },
  "estado": "ok",
- "segundos": 1.7,
+ "segundos": 2.1,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "distribucion_retornos",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

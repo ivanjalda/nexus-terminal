@@ -1,55 +1,55 @@
 {
  "estado": "ok",
- "resumen": "es: 50 % sobre su SMA50 (RSI mediano 50); gb: 58 % sobre su SMA50 (RSI mediano 57); de: 57 % sobre su SMA50 (RSI mediano 51); fr: 60 % sobre su SMA50 (RSI mediano 57); jp: 50 % sobre su SMA50 (RSI mediano 56)",
+ "resumen": "es: 53 % sobre su SMA50 (RSI mediano 56); gb: 56 % sobre su SMA50 (RSI mediano 54); de: 57 % sobre su SMA50 (RSI mediano 54); fr: 63 % sobre su SMA50 (RSI mediano 60); jp: 48 % sobre su SMA50 (RSI mediano 50)",
  "detalle": [
-  "es · {'valores': 34, 'alcistas_pct': 52.9, 'sobre_sma50_pct': 50.0, 'rsi_mediano': 50.4, 'fecha': '2026-12-11'}",
-  "gb · {'valores': 36, 'alcistas_pct': 63.9, 'sobre_sma50_pct': 58.3, 'rsi_mediano': 57.3, 'fecha': '2026-12-11'}",
-  "de · {'valores': 37, 'alcistas_pct': 56.8, 'sobre_sma50_pct': 56.8, 'rsi_mediano': 51.4, 'fecha': '2026-12-11'}",
-  "fr · {'valores': 38, 'alcistas_pct': 68.4, 'sobre_sma50_pct': 60.5, 'rsi_mediano': 56.7, 'fecha': '2026-12-11'}",
-  "jp · {'valores': 40, 'alcistas_pct': 47.5, 'sobre_sma50_pct': 50.0, 'rsi_mediano': 55.8, 'fecha': '2026-12-14'}"
+  "es · {'valores': 34, 'alcistas_pct': 47.1, 'sobre_sma50_pct': 52.9, 'rsi_mediano': 56.4, 'fecha': '2026-12-14'}",
+  "gb · {'valores': 36, 'alcistas_pct': 63.9, 'sobre_sma50_pct': 55.6, 'rsi_mediano': 54.5, 'fecha': '2026-12-14'}",
+  "de · {'valores': 37, 'alcistas_pct': 56.8, 'sobre_sma50_pct': 56.8, 'rsi_mediano': 54.0, 'fecha': '2026-12-14'}",
+  "fr · {'valores': 38, 'alcistas_pct': 60.5, 'sobre_sma50_pct': 63.2, 'rsi_mediano': 59.9, 'fecha': '2026-12-14'}",
+  "jp · {'valores': 40, 'alcistas_pct': 50.0, 'sobre_sma50_pct': 47.5, 'rsi_mediano': 50.0, 'fecha': '2026-12-15'}"
  ],
  "metricas": {
   "es": {
    "valores": 34,
-   "alcistas_pct": 52.9,
-   "sobre_sma50_pct": 50.0,
-   "rsi_mediano": 50.4,
-   "fecha": "2026-12-11"
+   "alcistas_pct": 47.1,
+   "sobre_sma50_pct": 52.9,
+   "rsi_mediano": 56.4,
+   "fecha": "2026-12-14"
   },
   "gb": {
    "valores": 36,
    "alcistas_pct": 63.9,
-   "sobre_sma50_pct": 58.3,
-   "rsi_mediano": 57.3,
-   "fecha": "2026-12-11"
+   "sobre_sma50_pct": 55.6,
+   "rsi_mediano": 54.5,
+   "fecha": "2026-12-14"
   },
   "de": {
    "valores": 37,
    "alcistas_pct": 56.8,
    "sobre_sma50_pct": 56.8,
-   "rsi_mediano": 51.4,
-   "fecha": "2026-12-11"
+   "rsi_mediano": 54.0,
+   "fecha": "2026-12-14"
   },
   "fr": {
    "valores": 38,
-   "alcistas_pct": 68.4,
-   "sobre_sma50_pct": 60.5,
-   "rsi_mediano": 56.7,
-   "fecha": "2026-12-11"
+   "alcistas_pct": 60.5,
+   "sobre_sma50_pct": 63.2,
+   "rsi_mediano": 59.9,
+   "fecha": "2026-12-14"
   },
   "jp": {
    "valores": 40,
-   "alcistas_pct": 47.5,
-   "sobre_sma50_pct": 50.0,
-   "rsi_mediano": 55.8,
-   "fecha": "2026-12-14"
+   "alcistas_pct": 50.0,
+   "sobre_sma50_pct": 47.5,
+   "rsi_mediano": 50.0,
+   "fecha": "2026-12-15"
   }
  },
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "amplitud_mundo",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

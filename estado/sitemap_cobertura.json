@@ -1,15 +1,19 @@
 {
  "estado": "ok",
- "resumen": "228 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok",
- "acciones": [],
+ "resumen": "228 URLs en sitemap · 1 páginas del repo sin entrada · 0 entradas sin archivo · robots ok",
+ "acciones": [
+  "Añadir al sitemap: https://nexusterminalalerts.com/mapa-web.html"
+ ],
  "detalle": {
-  "faltan": [],
+  "faltan": [
+   "https://nexusterminalalerts.com/mapa-web.html"
+  ],
   "sobran": []
  },
- "segundos": 0.8,
+ "segundos": 0.9,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "sitemap_cobertura",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

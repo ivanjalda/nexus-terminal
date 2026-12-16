@@ -1,13 +1,13 @@
 {
- "resumen": "5 eventos económicos en los próximos 14 días: 12-15 Producer Price Index; 12-16 Advance Monthly Sales for Retail and Food Services; 12-16 G.17 Industrial Production and Capacity Utilization",
+ "resumen": "4 eventos económicos en los próximos 14 días: 12-16 Advance Monthly Sales for Retail and Food Services; 12-16 G.17 Industrial Production and Capacity Utilization; 12-23 Gross Domestic Product",
  "metricas": {
-  "eventos": 5
+  "eventos": 4
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "calendario_eventos",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

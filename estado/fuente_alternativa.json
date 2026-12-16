@@ -4,22 +4,22 @@
  "acciones": [],
  "detalle": [
   {
-   "s": "META",
+   "s": "SPY",
    "error": "HTTP Error 404: Not Found"
   },
   {
-   "s": "TSLA",
+   "s": "QQQ",
    "error": "HTTP Error 404: Not Found"
   },
   {
-   "s": "IWM",
+   "s": "AAPL",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "segundos": 1.8,
+ "segundos": 2.1,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "fuente_alternativa",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

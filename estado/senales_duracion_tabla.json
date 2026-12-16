@@ -7,9 +7,9 @@
    "max": 5
   },
   "crypto/short": {
-   "n": 43,
+   "n": 44,
    "media_dias": 5,
-   "mediana": 5,
+   "mediana": 5.0,
    "max": 5
   },
   "fx/long": {
@@ -19,25 +19,25 @@
    "max": 7
   },
   "fx/short": {
-   "n": 28,
+   "n": 29,
    "media_dias": 6.8,
-   "mediana": 7.0,
+   "mediana": 7,
    "max": 7
   },
   "stocks/long": {
-   "n": 1024,
+   "n": 1070,
    "media_dias": 7.2,
    "mediana": 7.0,
    "max": 10
   },
   "stocks/short": {
-   "n": 1324,
+   "n": 1392,
    "media_dias": 7.2,
    "mediana": 7.0,
    "max": 10
   }
  },
  "motor": "senales_duracion_tabla",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, "
 }

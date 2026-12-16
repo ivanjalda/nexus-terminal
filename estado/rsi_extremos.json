@@ -1,10 +1,10 @@
 {
- "resumen": "RSI más alto: INSM 96, RBLX 93, BOXX 91 · más bajo: KRE 21, GIS 21, FICO 24",
+ "resumen": "RSI más alto: MOD 94, USFR 92, BOXX 90 · más bajo: KRE 6, ROST 10, BAC 11",
  "estado": "ok",
  "segundos": 0.1,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "rsi_extremos",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

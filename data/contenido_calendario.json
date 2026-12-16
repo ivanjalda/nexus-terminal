@@ -1,11 +1,6 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "proximos": [
-  {
-   "fecha": "2026-12-15",
-   "clave": "ipp",
-   "nombre": "Producer Price Index"
-  },
   {
    "fecha": "2026-12-16",
    "clave": "ventas",

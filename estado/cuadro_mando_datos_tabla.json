@@ -1,10 +1,8 @@
 {
- "con_fecha": 174,
- "sin_fecha": 11,
- "viejos": [
-  "academia.json (18 días)"
- ],
+ "con_fecha": 175,
+ "sin_fecha": 12,
+ "viejos": [],
  "motor": "cuadro_mando_datos_tabla",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, "
 }

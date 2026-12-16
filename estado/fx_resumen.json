@@ -1,30 +1,30 @@
 {
- "resumen": "Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.5), más débil AUD (-1.9). Descriptivo; no predice.",
+ "resumen": "Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.6), más débil AUD (-2.0). Descriptivo; no predice.",
  "detalle": [
-  "USD +1.50",
-  "JPY +0.70",
-  "CAD +0.68",
-  "GBP +0.10",
-  "CHF -0.07",
-  "EUR -0.26",
+  "USD +1.59",
+  "JPY +0.73",
+  "CAD +0.73",
+  "GBP +0.03",
+  "CHF -0.15",
+  "EUR -0.22",
   "NZD -0.75",
-  "AUD -1.90"
+  "AUD -1.96"
  ],
  "metricas": {
-  "USD": 1.5,
-  "JPY": 0.7,
-  "CAD": 0.68,
-  "GBP": 0.1,
-  "CHF": -0.07,
-  "EUR": -0.26,
+  "USD": 1.59,
+  "JPY": 0.73,
+  "CAD": 0.73,
+  "GBP": 0.03,
+  "CHF": -0.15,
+  "EUR": -0.22,
   "NZD": -0.75,
-  "AUD": -1.9
+  "AUD": -1.96
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Analista de Datos y Señales",
  "motor": "fx_resumen",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

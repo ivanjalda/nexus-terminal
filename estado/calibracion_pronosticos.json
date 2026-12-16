@@ -11,11 +11,11 @@
   },
   "es": {
    "estado": "sin_ventaja",
-   "acierto": 55.44,
-   "azar": 52.99,
-   "exceso": 3.07,
-   "t": 2.2,
-   "n": 2621
+   "acierto": 55.39,
+   "azar": 52.97,
+   "exceso": 3.04,
+   "t": 2.19,
+   "n": 2623
   },
   "gb": {
    "estado": "sin_ventaja",
@@ -27,25 +27,25 @@
   },
   "de": {
    "estado": "sin_ventaja",
-   "acierto": 46.45,
-   "azar": 48.8,
-   "exceso": -3.94,
-   "t": -1.54,
-   "n": 620
+   "acierto": 46.23,
+   "azar": 48.7,
+   "exceso": -4,
+   "t": -1.57,
+   "n": 623
   },
   "fr": {
    "estado": "sin_ventaja",
-   "acierto": 51.3,
-   "azar": 48.15,
-   "exceso": 3.53,
-   "t": 1.32,
-   "n": 579
+   "acierto": 51.21,
+   "azar": 48.13,
+   "exceso": 3.42,
+   "t": 1.28,
+   "n": 580
   },
   "jp": {
    "estado": "sin_ventaja",
    "acierto": 49.19,
-   "azar": 48.95,
-   "exceso": 0.41,
+   "azar": 48.96,
+   "exceso": 0.4,
    "t": 0.21,
    "n": 1047
   }
@@ -55,6 +55,6 @@
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calibracion_pronosticos",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }
