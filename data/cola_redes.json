@@ -82,5 +82,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx07-2026-12-16",
+  "origen": "nx07",
+  "fecha": "2026-12-16",
+  "es": "Canal gratis con el resumen del día cada mañana: https://t.me/nexus_terminal_Alerts\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "gratis",
+  "hora_utc": 5,
+  "salir_a": "2026-12-16T05:31+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
