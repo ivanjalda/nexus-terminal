@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 
 from base import HOY, claims_ok, esc, motor, texto_plano, titulo_de
 from ayudas import corto
-from m_contenido import AVISO, TREND, _txt_simbolo, pagina, sitemap
+from m_contenido import AVISO, TREND, _txt_simbolo, cta_bloque, pagina, sitemap
 from perfil import EMAIL, R_CONV, R_ED, R_ING, R_RED, R_SEO, SITE
 
 import m_datos
@@ -253,9 +253,21 @@ def pagina_links_bio(ctx):
         L = [(p + "/escaner.html", "Escáner gratis" if lang == "es" else "Free scanner"), (p + ("/empezar/" if lang == "es" else "/start/"), "Por dónde empezar" if lang == "es" else "Where to start"),
              (p + ("/transparencia/" if lang == "es" else "/transparency/"), "Resultados medidos (transparencia)" if lang == "es" else "Measured results (transparency)"), (p + ("/glosario/" if lang == "es" else "/glossary/"), "Glosario" if lang == "es" else "Glossary"),
              ("https://t.me/nexus_terminal_Alerts", "Canal de Telegram" if lang == "es" else "Telegram channel")]
-        lis = "".join('<li><a class="btn" href="%s">%s</a></li>' % (esc(u + ("?utm_source=bio&utm_medium=social&utm_campaign=links" if u.startswith("/") else "")), esc(t)) for u, t in L)
+        DESC = (["Consulta acciones, criptomonedas y divisas con tendencia, RSI y niveles explicados en palabras sencillas.", "Una guía corta para empezar sin experiencia previa, paso a paso.",
+                 "Cuántas señales hemos medido y cuántas acertaron, también cuando el resultado es negativo.", "Los términos de análisis técnico en palabras sencillas.", "Avisos y novedades del mercado en el canal público de Telegram."] if lang == "es" else
+                ["Check stocks, cryptocurrencies and currencies with trend, RSI and levels explained in plain words.", "A short guide to get started with no prior experience, step by step.",
+                 "How many signals we have measured and how many hit, including when the result is negative.", "Technical analysis terms in plain words.", "Alerts and market news on the public Telegram channel."])
+        lis = "".join('<li style="margin:14px 0"><a class="btn" href="%s">%s</a><br><span style="color:var(--muted);font-size:.9rem">%s</span></li>' % (
+            esc(u + ("?utm_source=bio&utm_medium=social&utm_campaign=links" if u.startswith("/") else "")), esc(t), esc(d)) for (u, t), d in zip(L, DESC))
         h1 = "Nexus Terminal: enlaces" if lang == "es" else "Nexus Terminal: links"
-        cuerpo = '<section class="hero"><h1>%s</h1></section><ul style="list-style:none;padding:0">%s</ul><div class="fine">%s</div>' % (esc(h1), lis, esc(AVISO[lang]))
+        intro = ("Nexus Terminal es un escáner de análisis técnico que explica cada lectura en palabras sencillas. Aquí tienes los enlaces más útiles para empezar. Es contenido informativo: no recomendamos comprar ni vender."
+                 if lang == "es" else "Nexus Terminal is a technical analysis scanner that explains each reading in plain words. Here are the most useful links to get started. It is informational content: we do not recommend buying or selling.")
+        pl = "/#planes" if lang == "es" else "/en/#planes"
+        pasos_h = "Cómo empezar en tres pasos" if lang == "es" else "Getting started in three steps"
+        pasos = (["Abre el escáner gratis y busca un símbolo que conozcas (por ejemplo AAPL o BTC).", "Lee la explicación de cada lectura y consulta el glosario si algún término no te suena.", "Crea tu cuenta gratis para unirte al canal de Telegram; si más adelante quieres el escáner completo y los avisos, mira el plan Pro."]
+                 if lang == "es" else ["Open the free scanner and look up a symbol you know (for example AAPL or BTC).", "Read the explanation of each reading and use the glossary if a term is unfamiliar.", "Create your free account to join the Telegram channel; if you later want the full scanner and alerts, look at the Pro plan."])
+        cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><ul style="list-style:none;padding:0">%s</ul><h2>%s</h2><ol>%s</ol>%s<div class="fine">%s</div>') % (
+            esc(h1), esc(intro), lis, esc(pasos_h), "".join("<li>%s</li>" % esc(x) for x in pasos), cta_bloque(lang), esc(AVISO[lang]))
         h = pagina(ctx, lang, "links/index.html", "en/links/index.html", h1, "Enlaces de Nexus Terminal." if lang == "es" else "Nexus Terminal links.", cuerpo)
         if h:
             h = re.sub(r'<link rel="canonical"[^>]*>', '<meta name="robots" content="noindex,follow">', h, 1)
