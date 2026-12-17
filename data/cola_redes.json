@@ -96,5 +96,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx08-2026-12-17",
+  "origen": "nx08",
+  "fecha": "2026-12-17",
+  "es": "Con una cuenta gratis: mapa de calor, analizador, comparador y favoritos. https://nexusterminalalerts.com/?utm_source=redes&utm_campaign=nx08-2026-12-17\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "gratis",
+  "hora_utc": 16,
+  "salir_a": "2026-12-17T16:54+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
