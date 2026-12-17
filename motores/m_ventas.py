@@ -104,7 +104,7 @@ def cro_paginas(ctx):
         if not h:
             continue
         pts = sum([bool(re.search(r"<h1", h)), bool(re.search(r"5 ?€|5 EUR|€ ?/ ?mes|/month", h)), bool(re.search(r"FAQPage|<details", h)), "historico" in h, bool(re.search(r"asesoramiento|financial advice", h)),
-                   bool(re.search(r"Crear cuenta|Create (a )?free|cuenta gratis", h, re.I)), bool(re.search(r"Sin promesas|no promises|límites|limits", h, re.I)), "transparencia" in h, "t.me" in h, "application/ld+json" in h])
+                   bool(re.search(r"Crear cuenta|Create (a )?free|cuenta gratis", h, re.I)), bool(re.search(r"Sin promesas|no promises|límites|limits", h, re.I)), ("transparencia" in h or "transparency" in h), "t.me" in h, "application/ld+json" in h])
         res.append((pts, r))
     res.sort()
     return {"resumen": "%d páginas puntuadas · media %.1f/10 · la más floja: %s (%d/10)" % (len(res), sum(a for a, _ in res) / max(1, len(res)), res[0][1] if res else "-", res[0][0] if res else 0),

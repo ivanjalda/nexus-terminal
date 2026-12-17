@@ -43,6 +43,8 @@ def pagina(ctx, lang, ruta_es, ruta_en, title, desc, cuerpo, ld=None):
     if not m:
         return None
     url_es, url_en = SITE + "/" + ruta_es, SITE + "/" + ruta_en
+    # la dirección buena es la carpeta (/prensa/), igual que en el sitemap; /prensa/index.html es un duplicado para Google
+    url_es, url_en = [re.sub(r"(^|/)index\.html$", r"\1", u) for u in (url_es, url_en)]
     propio = url_es if lang == "es" else url_en
     cab = re.sub(r'<span class="lang">.*?</span>', ('<span class="lang"><b>ES</b> | <a href="%s" hreflang="en">EN</a></span>' % ("/" + ruta_en)) if lang == "es" else
                  ('<span class="lang"><b>EN</b> | <a href="%s" hreflang="es">ES</a></span>' % ("/" + ruta_es)), m["cab"], flags=re.S)
