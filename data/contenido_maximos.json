@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "maximos": [
   "BOXX",
   "CRNX",
   "WBD",
-  "USFR",
   "SGOV",
+  "USFR",
   "BIL",
   "VBIL",
   "SHV"
  ],
  "minimos": [
-  "BNY",
-  "STT",
-  "NVDL",
-  "NEE",
-  "EWT",
-  "CI",
-  "AAPL",
-  "COST"
+  "SBUX",
+  "UNP",
+  "NSC",
+  "EQT",
+  "AZN",
+  "BIL",
+  "SHV",
+  "SGOV"
  ]
 }

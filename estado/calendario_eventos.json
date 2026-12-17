@@ -1,13 +1,13 @@
 {
- "resumen": "4 eventos económicos en los próximos 14 días: 12-16 Advance Monthly Sales for Retail and Food Services; 12-16 G.17 Industrial Production and Capacity Utilization; 12-23 Gross Domestic Product",
+ "resumen": "2 eventos económicos en los próximos 14 días: 12-23 Gross Domestic Product; 12-23 Personal Income and Outlays",
  "metricas": {
-  "eventos": 4
+  "eventos": 2
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.6,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "calendario_eventos",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

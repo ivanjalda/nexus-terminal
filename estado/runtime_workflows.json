@@ -1,24 +1,24 @@
 {
  "estado": "aviso",
- "resumen": "32.8 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 26.3, Kit de motores 1.6, Capa de aprendizaje (puntúa motores y pr 0.9",
+ "resumen": "40.1 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 32.0, Kit de motores 2.2, Noticias 1.5",
  "acciones": [
   "Espaciar o agrupar: pages build and deployment"
  ],
  "metricas": {
-  "minutos_24h": 32.8
+  "minutos_24h": 40.1
  },
  "detalle": [
-  "pages build and deployment: 26.3 min",
-  "Kit de motores: 1.6 min",
-  "Capa de aprendizaje (puntúa motores y pr: 0.9 min",
-  "Noticias: 0.8 min",
+  "pages build and deployment: 32.0 min",
+  "Kit de motores: 2.2 min",
+  "Noticias: 1.5 min",
+  "Director (informa a YARVIS): 1.2 min",
   "Motores del equipo Vector (una pasada di: 0.8 min",
-  "Director (informa a YARVIS): 0.8 min"
+  "Capa de aprendizaje (puntúa motores y pr: 0.8 min"
  ],
- "segundos": 2.0,
+ "segundos": 1.5,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "runtime_workflows",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
 }

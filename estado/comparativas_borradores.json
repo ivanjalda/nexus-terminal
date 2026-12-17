@@ -1,13 +1,13 @@
 {
- "resumen": "Borrador de comparativa «Nexus vs stockanalysis.com» listo (esquema con datos medidos)",
+ "resumen": "Borrador de comparativa «Nexus vs tradingview.com» listo (esquema con datos medidos)",
  "acciones": [
-  "Revisar y publicar la comparativa con stockanalysis.com"
+  "Revisar y publicar la comparativa con tradingview.com"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "comparativas_borradores",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

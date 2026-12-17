@@ -6,9 +6,9 @@
  ],
  "detalle": [
   "inalcanzable espacio.html",
+  "inalcanzable links/index.html",
   "inalcanzable en/espacio.html",
-  "inalcanzable en/links/index.html",
-  "inalcanzable links/index.html"
+  "inalcanzable en/links/index.html"
  ],
  "metricas": {
   "distribucion": {
@@ -18,10 +18,10 @@
   },
   "inalcanzables": 4
  },
- "segundos": 0.2,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "profundidad_clics",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

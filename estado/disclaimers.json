@@ -1,16 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "1 páginas de contenido sin aviso legal de inversión",
- "acciones": [
-  "Añadir el aviso a mapa-web.html"
- ],
- "detalle": [
-  "mapa-web.html"
- ],
+ "estado": "ok",
+ "resumen": "0 páginas de contenido sin aviso legal de inversión",
+ "acciones": [],
+ "detalle": [],
  "segundos": 0.3,
  "ventas": false,
  "rol": "Cumplimiento y Transparencia",
  "motor": "disclaimers",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Cumplimiento y Transparencia"
 }

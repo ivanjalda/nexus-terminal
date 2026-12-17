@@ -1,6 +1,6 @@
 # Enlaces con UTM por canal
 
-> medición · Equipo Vector · Nexus Terminal · generado el 2026-12-10
+> medición · Equipo Vector · Nexus Terminal · generado el 2026-12-17
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Usa estos enlaces en bios, correos y publicaciones (datos en `data/utm_enlaces.json`).

@@ -1,13 +1,11 @@
 {
- "estado": "aviso",
- "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 247, 'community16jalda@gmail.com': 2} · personales en páginas: 2 · de otras marcas: 1",
- "acciones": [
-  "Cambiar el correo personal por contacto@nexusterminalalerts.com en index.html"
- ],
- "segundos": 0.4,
+ "estado": "ok",
+ "resumen": "Correos visibles: {'contacto@nexusterminalalerts.com': 252} · personales en páginas: 0 · de otras marcas: 0",
+ "acciones": [],
+ "segundos": 0.3,
  "ventas": false,
  "rol": "Cumplimiento y Transparencia",
  "motor": "email_marca",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Cumplimiento y Transparencia"
 }

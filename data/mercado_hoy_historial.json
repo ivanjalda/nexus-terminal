@@ -226,5 +226,43 @@
    "suben_pct": 21.8,
    "valores": 948
   }
+ },
+ "2026-12-17": {
+  "de": {
+   "fecha": "2026-12-17",
+   "sobre50_pct": 94.7,
+   "suben_pct": 70.3,
+   "valores": 37
+  },
+  "es": {
+   "fecha": "2026-12-17",
+   "sobre50_pct": 78.9,
+   "suben_pct": 76.5,
+   "valores": 34
+  },
+  "fr": {
+   "fecha": "2026-12-17",
+   "sobre50_pct": 81.0,
+   "suben_pct": 57.9,
+   "valores": 38
+  },
+  "gb": {
+   "fecha": "2026-12-17",
+   "sobre50_pct": 50.0,
+   "suben_pct": 63.9,
+   "valores": 36
+  },
+  "jp": {
+   "fecha": "2026-12-17",
+   "sobre50_pct": 81.8,
+   "suben_pct": 75.0,
+   "valores": 40
+  },
+  "stocks": {
+   "fecha": "2026-12-16",
+   "sobre50_pct": 36.6,
+   "suben_pct": 58.3,
+   "valores": 948
+  }
  }
 }

@@ -3,51 +3,51 @@
  "detalle": {
   "stocks": {
    "estado": "sin_ventaja",
-   "acierto": 51.84,
-   "azar": 48.75,
-   "exceso": 1.91,
-   "t": 1.17,
-   "n": 12693
+   "acierto": 51.81,
+   "azar": 48.68,
+   "exceso": 1.97,
+   "t": 1.2,
+   "n": 12726
   },
   "es": {
    "estado": "sin_ventaja",
-   "acierto": 55.41,
-   "azar": 52.96,
-   "exceso": 3.11,
-   "t": 2.23,
-   "n": 2624
+   "acierto": 55.43,
+   "azar": 52.95,
+   "exceso": 3.21,
+   "t": 2.29,
+   "n": 2625
   },
   "gb": {
    "estado": "sin_ventaja",
-   "acierto": 50.15,
-   "azar": 53.02,
-   "exceso": -2.79,
-   "t": -1.22,
-   "n": 646
+   "acierto": 50.91,
+   "azar": 52.55,
+   "exceso": -0.63,
+   "t": -0.28,
+   "n": 713
   },
   "de": {
    "estado": "sin_ventaja",
-   "acierto": 46.18,
-   "azar": 48.57,
-   "exceso": -3.97,
-   "t": -1.56,
-   "n": 628
+   "acierto": 46.28,
+   "azar": 48.44,
+   "exceso": -3.7,
+   "t": -1.45,
+   "n": 631
   },
   "fr": {
    "estado": "sin_ventaja",
-   "acierto": 51.21,
-   "azar": 48.13,
-   "exceso": 3.43,
-   "t": 1.29,
-   "n": 580
+   "acierto": 51.12,
+   "azar": 48.06,
+   "exceso": 3.4,
+   "t": 1.28,
+   "n": 581
   },
   "jp": {
    "estado": "sin_ventaja",
-   "acierto": 49.19,
-   "azar": 48.96,
-   "exceso": 0.4,
-   "t": 0.21,
-   "n": 1047
+   "acierto": 49.14,
+   "azar": 48.94,
+   "exceso": 0.34,
+   "t": 0.18,
+   "n": 1048
   }
  },
  "estado": "ok",
@@ -55,6 +55,6 @@
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calibracion_pronosticos",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

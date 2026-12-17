@@ -2,17 +2,17 @@
  "estado": "aviso",
  "resumen": "8 páginas con imágenes sin tamaño o sin lazy (ver detalle)",
  "acciones": [
-  "Declarar ancho/alto y loading=lazy en sesion.html"
+  "Declarar ancho/alto y loading=lazy en aprender.html"
  ],
  "detalle": [
-  "sesion.html: 3 imágenes por mejorar",
   "aprender.html: 3 imágenes por mejorar",
-  "espacio.html: 3 imágenes por mejorar",
-  "como.html: 3 imágenes por mejorar",
   "herramientas.html: 3 imágenes por mejorar",
+  "sesion.html: 3 imágenes por mejorar",
+  "como.html: 3 imágenes por mejorar",
   "historico.html: 3 imágenes por mejorar",
-  "en/sesion.html: 3 imágenes por mejorar",
-  "en/aprender.html: 3 imágenes por mejorar"
+  "espacio.html: 3 imágenes por mejorar",
+  "en/aprender.html: 3 imágenes por mejorar",
+  "en/herramientas.html: 3 imágenes por mejorar"
  ],
  "metricas": {
   "imagenes": 259,
@@ -22,6 +22,6 @@
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "imagenes_lazy_dims",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Vector · Nexus Terminal, Ingeniería Web"
 }
