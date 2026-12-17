@@ -10,18 +10,18 @@
    "data/signals_mundo.json"
   ]
  },
- "fecha": "2026-12-16",
- "valor_cartera_usd": 8111.19,
- "beneficio_total_usd": -1888.81,
- "beneficio_total_pct": -18.89,
- "perdida_maxima_pct": -26.1,
+ "fecha": "2026-12-17",
+ "valor_cartera_usd": 8136.77,
+ "beneficio_total_usd": -1863.23,
+ "beneficio_total_pct": -18.63,
+ "perdida_maxima_pct": -25.86,
  "total": {
-  "operaciones_cerradas": 2803,
-  "operaciones_abiertas": 400,
-  "aciertos_pct": 48.7,
-  "beneficio_cerradas_usd": -1762.37,
-  "beneficio_abiertas_usd": -126.44,
-  "beneficio_medio_por_operacion_pct": -0.63,
+  "operaciones_cerradas": 2809,
+  "operaciones_abiertas": 402,
+  "aciertos_pct": 48.8,
+  "beneficio_cerradas_usd": -1744.23,
+  "beneficio_abiertas_usd": -119.0,
+  "beneficio_medio_por_operacion_pct": -0.62,
   "mejor_operacion_pct": 91.92,
   "peor_operacion_pct": -169.56
  },
@@ -38,31 +38,31 @@
   },
   "de": {
    "operaciones_cerradas": 43,
-   "operaciones_abiertas": 12,
+   "operaciones_abiertas": 15,
    "aciertos_pct": 46.5,
    "beneficio_cerradas_usd": -49.33,
-   "beneficio_abiertas_usd": 5.41,
+   "beneficio_abiertas_usd": 14.62,
    "beneficio_medio_por_operacion_pct": -1.15,
    "mejor_operacion_pct": 8.16,
    "peor_operacion_pct": -12.75
   },
   "es": {
-   "operaciones_cerradas": 44,
-   "operaciones_abiertas": 18,
-   "aciertos_pct": 47.7,
-   "beneficio_cerradas_usd": -22.33,
-   "beneficio_abiertas_usd": 26.81,
-   "beneficio_medio_por_operacion_pct": -0.51,
+   "operaciones_cerradas": 48,
+   "operaciones_abiertas": 15,
+   "aciertos_pct": 50.0,
+   "beneficio_cerradas_usd": -10.78,
+   "beneficio_abiertas_usd": 17.91,
+   "beneficio_medio_por_operacion_pct": -0.22,
    "mejor_operacion_pct": 11.02,
    "peor_operacion_pct": -16.97
   },
   "fr": {
-   "operaciones_cerradas": 42,
-   "operaciones_abiertas": 20,
-   "aciertos_pct": 52.4,
-   "beneficio_cerradas_usd": 18.67,
-   "beneficio_abiertas_usd": -4.56,
-   "beneficio_medio_por_operacion_pct": 0.44,
+   "operaciones_cerradas": 43,
+   "operaciones_abiertas": 21,
+   "aciertos_pct": 51.2,
+   "beneficio_cerradas_usd": 17.48,
+   "beneficio_abiertas_usd": 6.78,
+   "beneficio_medio_por_operacion_pct": 0.41,
    "mejor_operacion_pct": 8.64,
    "peor_operacion_pct": -9.35
   },
@@ -77,12 +77,12 @@
    "peor_operacion_pct": -1.07
   },
   "gb": {
-   "operaciones_cerradas": 49,
-   "operaciones_abiertas": 14,
-   "aciertos_pct": 49.0,
-   "beneficio_cerradas_usd": -4.55,
-   "beneficio_abiertas_usd": 18.09,
-   "beneficio_medio_por_operacion_pct": -0.09,
+   "operaciones_cerradas": 50,
+   "operaciones_abiertas": 15,
+   "aciertos_pct": 50.0,
+   "beneficio_cerradas_usd": 3.23,
+   "beneficio_abiertas_usd": 14.36,
+   "beneficio_medio_por_operacion_pct": 0.06,
    "mejor_operacion_pct": 15.57,
    "peor_operacion_pct": -9.06
   },
@@ -91,7 +91,7 @@
    "operaciones_abiertas": 13,
    "aciertos_pct": 27.7,
    "beneficio_cerradas_usd": -78.4,
-   "beneficio_abiertas_usd": 0.79,
+   "beneficio_abiertas_usd": 0.31,
    "beneficio_medio_por_operacion_pct": -1.67,
    "mejor_operacion_pct": 17.73,
    "peor_operacion_pct": -13.57
@@ -109,22 +109,22 @@
  },
  "por_lado": {
   "long": {
-   "operaciones_cerradas": 1254,
+   "operaciones_cerradas": 1257,
    "operaciones_abiertas": 177,
    "aciertos_pct": 44.9,
-   "beneficio_cerradas_usd": -1913.78,
-   "beneficio_abiertas_usd": -221.62,
-   "beneficio_medio_por_operacion_pct": -1.53,
+   "beneficio_cerradas_usd": -1911.52,
+   "beneficio_abiertas_usd": -261.38,
+   "beneficio_medio_por_operacion_pct": -1.52,
    "mejor_operacion_pct": 51.61,
    "peor_operacion_pct": -57.94
   },
   "short": {
-   "operaciones_cerradas": 1549,
-   "operaciones_abiertas": 223,
-   "aciertos_pct": 51.8,
-   "beneficio_cerradas_usd": 151.41,
-   "beneficio_abiertas_usd": 95.18,
-   "beneficio_medio_por_operacion_pct": 0.1,
+   "operaciones_cerradas": 1552,
+   "operaciones_abiertas": 225,
+   "aciertos_pct": 51.9,
+   "beneficio_cerradas_usd": 167.29,
+   "beneficio_abiertas_usd": 142.38,
+   "beneficio_medio_por_operacion_pct": 0.11,
    "mejor_operacion_pct": 91.92,
    "peor_operacion_pct": -169.56
   }
@@ -189,6 +189,12 @@
    "valor_usd": 8111.19,
    "aciertos_pct": 48.7,
    "cerradas": 2803
+  },
+  {
+   "fecha": "2026-12-17",
+   "valor_usd": 8136.77,
+   "aciertos_pct": 48.8,
+   "cerradas": 2809
   }
  ],
  "curva_realizada": [
@@ -410,7 +416,11 @@
   },
   {
    "fecha": "2026-12-16",
-   "valor_usd": 8111.19
+   "valor_usd": 8255.77
+  },
+  {
+   "fecha": "2026-12-17",
+   "valor_usd": 8136.77
   }
  ]
 }
