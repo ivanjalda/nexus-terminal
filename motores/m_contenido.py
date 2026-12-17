@@ -145,6 +145,58 @@ IND = [
 ]
 
 
+HUB = {
+ "rsi": ("Oscilador de 0 a 100 que resume la fuerza de las subidas y bajadas de las últimas 14 sesiones. Los niveles 70 y 30 son solo convenciones.",
+         "Oscillator from 0 to 100 that summarizes the strength of gains and losses over the last 14 sessions. The 70 and 30 levels are conventions only."),
+ "sma": ("Promedio del precio de cierre de las últimas 20 o 50 sesiones. Suaviza el ruido y muestra hacia dónde va la tendencia de fondo.",
+         "Average of the closing price over the last 20 or 50 sessions. It smooths noise and shows the direction of the underlying trend."),
+ "atr": ("Mide cuánto se mueve de media un activo en una sesión. Mide volatilidad, no dirección, y ayuda a pensar en distancias de stop.",
+         "Measures how much an asset moves on average in a session. It measures volatility, not direction, and helps think about stop distances."),
+ "soportes": ("Zonas donde el precio ha frenado caídas o subidas anteriores. El escáner las aproxima con los máximos y mínimos de 20 sesiones.",
+              "Zones where price has stopped earlier declines or rallies. The scanner approximates them with 20-session highs and lows."),
+ "tendencia": ("Hacia dónde se ha movido el precio en las últimas semanas: alcista, bajista o lateral. Es contexto, no una previsión.",
+               "Where price has moved over recent weeks: uptrend, downtrend or sideways. It is context, not a forecast."),
+ "riesgo": ("Decidir de antemano cuánto estás dispuesto a perder en una operación y qué tamaño de posición encaja. Contenido educativo.",
+            "Deciding in advance how much you are willing to lose on a trade and what position size fits. Educational content."),
+}
+
+HUB_TXT = {
+ "es": {"intro": "Un indicador técnico es una fórmula aplicada al precio (y a veces al volumen) para resumir algo concreto: el impulso, la tendencia, la volatilidad o la distancia a un nivel. Ninguno predice el futuro. Sirven para describir con orden lo que el mercado ya ha hecho y para comparar activos con el mismo criterio. Estas seis guías explican los que usa el escáner de Nexus Terminal, con sus límites.",
+        "cuando": "Cómo se combinan",
+        "cuando_p": ["Un indicador aislado cuenta poco. Una forma ordenada de leer un activo es empezar por la tendencia (medias móviles), mirar después el impulso (RSI), situar el precio respecto a sus máximos y mínimos recientes (soportes y resistencias) y terminar con la volatilidad (ATR) para entender cuánto suele moverse.",
+                     "El último paso no es un indicador, sino una decisión tuya: cuánto capital estás dispuesto a arriesgar. Por eso la guía de gestión del riesgo va incluida en la serie y la calculadora de riesgo está en Herramientas."],
+        "orden": "Por dónde empezar", "orden_l": ["Si empiezas de cero: el glosario con los términos básicos y la guía «por dónde empezar».", "Si ya conoces lo básico: prueba el escáner gratis y mira cómo se ve cada indicador en un activo real.", "Si quieres comprobar si funciona: el historial de señales y la página de transparencia muestran aciertos y fallos medidos, también los negativos."],
+        "faq": [("¿Qué indicador es el mejor?", "Ninguno es el mejor. Cada uno mide algo distinto y todos fallan en algún tipo de mercado. Conviene combinar pocos y conocer sus límites."),
+                ("¿Los indicadores predicen el precio?", "No. Resumen el pasado reciente. Nexus Terminal mide en público si sus lecturas anticipan algo y, por ahora, no hemos demostrado que superen al mercado."),
+                ("¿Necesito pagar para aprender esto?", "No. Las guías, el glosario, las herramientas y el escáner básico son gratis. Pro añade el escáner completo y los avisos.")]},
+ "en": {"intro": "A technical indicator is a formula applied to price (and sometimes volume) to summarize something specific: momentum, trend, volatility or distance to a level. None of them predicts the future. They describe in an orderly way what the market has already done and let you compare assets with the same yardstick. These six guides explain the ones the Nexus Terminal scanner uses, along with their limits.",
+        "cuando": "How they fit together",
+        "cuando_p": ["A single indicator tells you little. An orderly way to read an asset is to start with the trend (moving averages), then look at momentum (RSI), place the price against its recent highs and lows (support and resistance) and finish with volatility (ATR) to understand how much it usually moves.",
+                     "The last step is not an indicator but your own decision: how much capital you are willing to risk. That is why the risk management guide is part of the series and the risk calculator is in Tools."],
+        "orden": "Where to start", "orden_l": ["If you are starting from zero: the glossary with the basic terms and the “where to start” guide.", "If you know the basics: try the free scanner and see how each indicator looks on a real asset.", "If you want to check whether it works: the signal history and the transparency page show measured hits and misses, including the negative ones."],
+        "faq": [("Which indicator is the best?", "None is the best. Each measures something different and all of them fail in some kind of market. It is better to combine a few and know their limits."),
+                ("Do indicators predict price?", "No. They summarize the recent past. Nexus Terminal measures publicly whether its readings anticipate anything and, so far, we have not shown that they beat the market."),
+                ("Do I need to pay to learn this?", "No. The guides, the glossary, the tools and the basic scanner are free. Pro adds the full scanner and alerts.")]},
+}
+
+CTA_TXT = {
+ "es": ("Pruébalo con datos reales", "Abre el escáner y mira estos indicadores sobre acciones, criptomonedas y divisas. La cuenta gratis no cuesta nada y te da acceso al canal de alertas por Telegram; Pro añade el escáner completo y los avisos.",
+        "Crear cuenta gratis", "Ver planes: Gratis y Pro", "Abrir el escáner gratis"),
+ "en": ("Try it with real data", "Open the scanner and see these indicators on stocks, cryptocurrencies and currencies. The free account costs nothing and gives you access to the alerts channel on Telegram; Pro adds the full scanner and alerts.",
+        "Create a free account", "See plans: Free and Pro", "Open the free scanner"),
+}
+
+
+def cta_bloque(lang):
+    """Llamada a la acción con SOLO enlaces ya existentes en la web: Telegram/cuenta gratis, planes (#planes) y escáner."""
+    t, p, b1, b2, b3 = CTA_TXT[lang]
+    pl = "/#planes" if lang == "es" else "/en/#planes"
+    esc_ = "/escaner.html" if lang == "es" else "/en/escaner.html"
+    return ('<section class="pl pro" style="margin:32px 0 8px;max-width:860px"><b>Nexus Terminal</b><h2 style="margin:6px 0 8px">%s</h2><p style="margin:0 0 16px;color:var(--muted)">%s</p>'
+            '<div class="btns"><a class="btn gold" href="https://t.me/nexus_terminal_Alerts" target="_blank" rel="noopener" data-acc="telegram">%s</a><a class="btn ghost" href="%s">%s</a><a class="btn ghost" href="%s">%s</a></div></section>') % (
+        esc(t), esc(p), esc(b1), pl, esc(b2), esc_, esc(b3))
+
+
 @motor("indicadores_hub", R_ED, "Publica las guías de indicadores (RSI, medias, ATR, soportes, tendencia, riesgo) ES/EN con FAQ y datos estructurados, enlazadas al escáner", "contenido educativo propio",
        ventas=True, aplica=True)
 def indicadores_hub(ctx):
@@ -160,9 +212,9 @@ def indicadores_hub(ctx):
             secs = "".join("<h2>%s</h2><p>%s</p>" % (esc(s["h"]), esc(s["p"])) for s in L["sec"])
             faq = '<h2>%s</h2><div class="faq">%s</div>' % ("Preguntas frecuentes" if lang == "es" else "Frequently asked questions", "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in L["faq"]))
             otros = "".join('<a href="/%s/%s.html">%s</a>' % (d1, x[lang]["slug"], esc(x[lang]["h1"].split(":")[0])) for x in IND if x["id"] != it["id"])
-            cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section>%s%s<h2>%s</h2><div class="xl"><a href="/%s">%s</a>%s<a href="/%s">%s</a></div><div class="fine">%s</div>') % (
+            cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section>%s%s<h2>%s</h2><div class="xl"><a href="/%s">%s</a>%s<a href="/%s">%s</a></div>%s<div class="fine">%s</div>') % (
                 esc(L["h1"]), esc(L["intro"]), secs, faq, "Sigue explorando" if lang == "es" else "Keep exploring", "escaner.html" if lang == "es" else "en/escaner.html",
-                "Ver el escáner" if lang == "es" else "Open the scanner", otros, "historico.html" if lang == "es" else "en/historico.html", "Historial de señales" if lang == "es" else "Signal history", esc(AVISO[lang]))
+                "Ver el escáner" if lang == "es" else "Open the scanner", otros, "historico.html" if lang == "es" else "en/historico.html", "Historial de señales" if lang == "es" else "Signal history", cta_bloque(lang), esc(AVISO[lang]))
             ld = {"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": L["h1"], "description": L["desc"], "inLanguage": lang, "dateModified": HOY,
                   "author": {"@type": "Organization", "name": "Nexus Terminal"}, "publisher": {"@type": "Organization", "name": "Nexus Terminal", "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}}},
                   {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]}]}
@@ -176,9 +228,24 @@ def indicadores_hub(ctx):
         hub_es, hub_en = "indicadores/index.html", "en/indicators/index.html"
         titulo = "Guías de indicadores técnicos" if lang == "es" else "Technical indicator guides"
         desc = "RSI, medias móviles, ATR, soportes y resistencias, tendencia y gestión del riesgo, explicados sin humo." if lang == "es" else "RSI, moving averages, ATR, support and resistance, trend and risk management, explained without hype."
-        cuerpo = '<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><div class="xl">%s</div><div class="fine">%s</div>' % (esc(titulo), esc(desc), "".join(idx), esc(AVISO[lang]))
-        p = pagina(ctx, lang, hub_es, hub_en, titulo, desc, cuerpo)
-        n += ctx.aplicar(hub_es if lang == "es" else hub_en, p)
+        T = HUB_TXT[lang]
+        i_ = 0 if lang == "es" else 1
+        tarjetas = "".join('<div class="pl"><h3 style="margin:0 0 6px"><a href="/%s/%s.html" style="text-decoration:none">%s</a></h3><p style="margin:0;color:var(--muted)">%s</p></div>' % (
+            d1, it[lang]["slug"], esc(it[lang]["h1"].split(":")[0]), esc(HUB[it["id"]][i_])) for it in IND)
+        glos, emp, trans, herr = (("/glosario/", "/empezar/", "/transparencia/", "/herramientas.html") if lang == "es" else ("/en/glossary/", "/en/start/", "/en/transparency/", "/en/herramientas.html"))
+        etq = (("Glosario", "Por dónde empezar", "Transparencia", "Herramientas gratis", "Escáner gratis", "Historial de señales") if lang == "es" else ("Glossary", "Where to start", "Transparency", "Free tools", "Free scanner", "Signal history"))
+        esc_, hist = ("/escaner.html", "/historico.html") if lang == "es" else ("/en/escaner.html", "/en/historico.html")
+        enl = '<div class="xl"><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a></div>' % (
+            glos, etq[0], emp, etq[1], trans, etq[2], herr, etq[3], esc_, etq[4], hist, etq[5])
+        faq = '<h2>%s</h2><div class="faq">%s</div>' % ("Preguntas frecuentes" if lang == "es" else "Frequently asked questions", "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in T["faq"]))
+        cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><p>%s</p><div class="g">%s</div><h2>%s</h2>%s<h2>%s</h2><ul>%s</ul>%s%s%s%s<div class="fine">%s</div>') % (
+            esc(titulo), esc(desc), esc(T["intro"]), tarjetas, esc(T["cuando"]), "".join("<p>%s</p>" % esc(x) for x in T["cuando_p"]), esc(T["orden"]),
+            "".join("<li>%s</li>" % esc(x) for x in T["orden_l"]), enl, faq, cta_bloque(lang), "", esc(AVISO[lang]))
+        ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": titulo, "description": desc, "inLanguage": lang},
+              {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in T["faq"]]}]}
+        p = pagina(ctx, lang, hub_es, hub_en, titulo, desc, cuerpo, ld)
+        if claims_ok(texto_plano(p))[0]:
+            n += ctx.aplicar(hub_es if lang == "es" else hub_en, p)
         urls.append(SITE + "/" + (hub_es if lang == "es" else hub_en).replace("index.html", ""))
     sitemap(ctx, urls)
     return {"resumen": "%d guías de indicadores ES/EN publicadas (%d nuevas o cambiadas), con FAQ y enlaces al escáner" % (len(urls), n), "metricas": {"paginas": len(urls)}}
