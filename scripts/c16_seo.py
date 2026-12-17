@@ -196,6 +196,9 @@ def section_name(key):
     return unquote(key).replace("-", " ").replace("_", " ").strip().capitalize()
 
 
+NOTA_PIE = ""  # texto opcional del pie (p. ej. aviso legal del sector), con --nota-pie
+
+
 def build_map(S, entries):
     """entries: list of (url, title)."""
     brand, logo = brand_and_logo(S)
@@ -226,6 +229,7 @@ def build_map(S, entries):
 <meta property="og:url" content="{E(canon)}">
 <meta property="og:site_name" content="{E(brand)}">
 {f'<meta property="og:image" content="{E(logo)}">' if logo else ''}
+<meta name="twitter:card" content="summary">
 <script type="application/ld+json">{ld}</script>
 <style>
 *{{box-sizing:border-box}}body{{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1a1a1a;background:#fafafa;line-height:1.45}}
@@ -249,7 +253,7 @@ footer{{width:100%;padding:18px 4vw;font-size:13px;color:#555;border-top:1px sol
             label = (t or urlparse(u).path)[:120]
             parts.append(f'<li><a href="{E(u)}">{E(label)}</a></li>\n')
         parts.append("</ul>\n")
-    parts.append(f'</main>\n<footer><a href="/">{E(brand)}</a></footer>\n</body>\n</html>\n')
+    parts.append(f'</main>\n<footer><a href="/">{E(brand)}</a>{(' · ' + E(NOTA_PIE)) if NOTA_PIE else ''}</footer>\n</body>\n</html>\n')
     return "".join(parts)
 
 
@@ -322,7 +326,10 @@ def main():
     ap.add_argument("--indexnow", choices=["all", "extra", "none"], default="none")
     ap.add_argument("--key", default="")
     ap.add_argument("--home", action="append", default=[], help="portadas donde enlazar el mapa")
+    ap.add_argument("--nota-pie", default="", help="texto que se añade al pie del mapa del sitio")
     a = ap.parse_args()
+    global NOTA_PIE
+    NOTA_PIE = a.nota_pie.strip()
     S = Site(a.site)
     robots_txt, robots_sm, disallow = robots_info()
     sm_urls, sm_files = sitemap_urls(S, robots_sm)
