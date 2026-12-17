@@ -1,19 +1,19 @@
-# Evolución del equipo de motores · 2026-12-16
+# Evolución del equipo de motores · 2026-12-17
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Vector · Nexus Terminal
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **alt_imagenes** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **calibracion_pronosticos** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cobertura_legal** (motor, 70/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **uptime_urls** (motor, 70/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **ancho_pantalla_completa** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **auditoria_enlaces_afiliados** (motor, 71/100, área: Marketplaces y afiliados). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **consistencia_barra** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **contenido_mixto** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cuadro_mando_datos_tabla** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **alt_imagenes** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **calibracion_pronosticos** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cobertura_legal** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **uptime_urls** (motor, 69/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **ancho_pantalla_completa** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **auditoria_enlaces_afiliados** (motor, 70/100, área: Marketplaces y afiliados). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **consistencia_barra** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **contenido_mixto** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cuadro_mando_datos_tabla** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **aprendizaje.yml** (workflow, 95/100, área: Datos y producto). Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.
 
 ## Motores nuevos propuestos hoy para los huecos
@@ -28,5 +28,7 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - `cuadro_de_mando_datos` (2026-12-15): Panel único con frescura, cobertura y errores de cada conjunto de datos
 - `revision_claims_ia` (2026-12-15): Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo
 - `auditoria_enlaces_afiliados` (2026-12-15): Comprobar que cada enlace de afiliación lleve su aviso visible
+- `programas_afiliados_nuevos` (2026-12-16): Buscar cada mes 5 programas de afiliación gratuitos del sector y valorarlos por comisión y reputación
+- `listados_comparadores` (2026-12-16): Fichas para listados y comparadores gratuitos donde ya buscan los clientes
 
 — Equipo Vector · Nexus Terminal
