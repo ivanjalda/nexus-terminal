@@ -39,7 +39,7 @@ jobs:
             !*.zip
 
       - name: Mapa del sitio, sitemap extra y aviso IndexNow
-        run: python3 scripts/c16_seo.py --site https://nexusterminalalerts.com/ --map --extra --indexnow extra --home index.html --home en/index.html
+        run: python3 scripts/c16_seo.py --site https://nexusterminalalerts.com/ --map --extra --indexnow extra --home index.html --home en/index.html --nota-pie "Contenido informativo — no es asesoramiento financiero; invertir conlleva riesgo de pérdida. Informational content, not financial advice; investing involves risk of loss."
 
       - name: Guardar cambios
         id: guardar
