@@ -108,8 +108,8 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/technical-analysis-for-beginners.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/analisis-tecnico-para-principiantes.html"/>
 </url>
-<url><loc>https://nexusterminalalerts.com/legal.html</loc></url>
-<url><loc>https://nexusterminalalerts.com/en/legal.html</loc></url>
+<url><loc>https://nexusterminalalerts.com/legal.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://nexusterminalalerts.com/legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/legal.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/legal.html"/></url>
+<url><loc>https://nexusterminalalerts.com/en/legal.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://nexusterminalalerts.com/legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/legal.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/legal.html"/></url>
   <url><loc>https://nexusterminalalerts.com/preguntas/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://nexusterminalalerts.com/en/faq/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://nexusterminalalerts.com/indicadores/rsi.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -333,5 +333,17 @@
 <xhtml:link rel="alternate" hreflang="es" href="https://nexusterminalalerts.com/alternativa-gratis-a-finviz.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/finviz-alternative-free.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/alternativa-gratis-a-finviz.html"/>
+</url>
+<url>
+<loc>https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/tradingview-alternative-free.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html"/>
+</url>
+<url>
+<loc>https://nexusterminalalerts.com/en/tradingview-alternative-free.html</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://nexusterminalalerts.com/en/tradingview-alternative-free.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html"/>
 </url>
 </urlset>
