@@ -268,7 +268,7 @@ def pagina_links_bio(ctx):
                  if lang == "es" else ["Open the free scanner and look up a symbol you know (for example AAPL or BTC).", "Read the explanation of each reading and use the glossary if a term is unfamiliar.", "Create your free account to join the Telegram channel; if you later want the full scanner and alerts, look at the Pro plan."])
         cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><ul style="list-style:none;padding:0">%s</ul><h2>%s</h2><ol>%s</ol>%s<div class="fine">%s</div>') % (
             esc(h1), esc(intro), lis, esc(pasos_h), "".join("<li>%s</li>" % esc(x) for x in pasos), cta_bloque(lang), esc(AVISO[lang]))
-        h = pagina(ctx, lang, "links/index.html", "en/links/index.html", h1, "Enlaces de Nexus Terminal." if lang == "es" else "Nexus Terminal links.", cuerpo)
+        h = pagina(ctx, lang, "links/index.html", "en/links/index.html", h1, "Enlaces de Nexus Terminal: escáner gratis, guía para empezar, resultados en público, glosario y canal de Telegram." if lang == "es" else "Nexus Terminal links: free scanner, getting-started guide, public results, glossary and Telegram channel.", cuerpo)
         if h:
             h = re.sub(r'<link rel="canonical"[^>]*>', '<meta name="robots" content="noindex,follow">', h, 1)
             n += ctx.aplicar("links/index.html" if lang == "es" else "en/links/index.html", h)
