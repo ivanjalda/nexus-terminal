@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
  "resumen": "10 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -48,7 +48,7 @@
   {
    "unidad": "ancho_pantalla_completa",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -58,7 +58,7 @@
   {
    "unidad": "auditoria_enlaces_afiliados",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Marketplaces y afiliados",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -68,7 +68,7 @@
   {
    "unidad": "consistencia_barra",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -78,7 +78,7 @@
   {
    "unidad": "contenido_mixto",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -88,7 +88,7 @@
   {
    "unidad": "cuadro_mando_datos_tabla",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",

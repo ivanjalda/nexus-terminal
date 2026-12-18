@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -65,6 +65,15 @@
     "h": "8fd65bbfee",
     "v": 0,
     "r": "0 fallos básicos en 233 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9aca213c26",
+    "v": 0,
+    "r": "0 fallos básicos en 241 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
    }
   ],
   "actions_salud": [
@@ -130,6 +139,15 @@
     "h": "d55c2f3845",
     "v": 0,
     "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.4,
+    "a": 0,
+    "h": "d55c2f3845",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
    }
   ],
   "afiliados_brokers": [
@@ -176,6 +194,15 @@
     "e": "ok",
     "s": 0.1,
     "a": 0,
+    "h": "6048707c4c",
+    "v": 1,
+    "r": "Mensaje de alianzas con educadores preparado"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.1,
+    "a": 1,
     "h": "6048707c4c",
     "v": 1,
     "r": "Mensaje de alianzas con educadores preparado"
@@ -238,6 +265,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "263a7f8d91",
+    "v": 0,
+    "r": "0 imágenes sin alt arregladas en 0 páginas de contenido · quedan 0 en páginas generadas por otros motores"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -309,6 +345,15 @@
     "h": "29fa3aa7ac",
     "v": 1,
     "r": "Amplitud: 58.3 % suben, 26.8 % sobre media de 50. Texto diario listo."
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d692a3a97b",
+    "v": 1,
+    "r": "Amplitud: 79.7 % suben, 29.5 % sobre media de 50. Texto diario listo."
    }
   ],
   "backlinks_prospectos": [
@@ -354,7 +399,7 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "097f61259d",
     "v": 1,
     "r": "Calendario con 2 hitos económicos próximos"
@@ -423,6 +468,15 @@
     "h": "3c0f2424fe",
     "v": 1,
     "r": "2 eventos económicos en los próximos 14 días: 12-23 Gross Domestic Product; 12-23 Personal Income and Outlays"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3c0f2424fe",
+    "v": 1,
+    "r": "2 eventos económicos en los próximos 14 días: 12-23 Gross Domestic Product; 12-23 Personal Income and Outlays"
    }
   ],
   "calibracion_pronosticos": [
@@ -482,6 +536,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "452ede2928",
+    "v": 0,
+    "r": "Calibración: {'stocks': 'sin_ventaja', 'es': 'sin_ventaja', 'gb': 'sin_ventaja', 'de': 'sin_ventaja', 'fr': 'sin_ventaja', 'jp': 'sin_ventaj"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -553,6 +616,15 @@
     "h": "5948245e97",
     "v": 0,
     "r": "4614 activos revisados · 51 con datos dudosos (1.11 %)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 0,
+    "h": "bdc83f1640",
+    "v": 0,
+    "r": "4665 activos revisados · 53 con datos dudosos (1.14 %)"
    }
   ],
   "cerca_maximos": [
@@ -612,6 +684,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "bbc12989e6",
+    "v": 1,
+    "r": "8 cerca de máximos de 20 sesiones y 8 cerca de mínimos entre los más líquidos"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -683,6 +764,15 @@
     "h": "7575711f14",
     "v": 0,
     "r": "236 archivos revisados · 0 con frases que parecen promesa de ganancias"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "fb063e2c14",
+    "v": 0,
+    "r": "244 archivos revisados · 0 con frases que parecen promesa de ganancias"
    }
   ],
   "cobertura_legal": [
@@ -742,6 +832,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ddcf42be26",
+    "v": 0,
+    "r": "Páginas legales presentes · 0 páginas de contenido sin enlace legal en el pie"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -813,6 +912,15 @@
     "h": "e696041898",
     "v": 0,
     "r": "Cobertura: {'stocks': 4568, 'crypto': 18, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "537a927afc",
+    "v": 0,
+    "r": "Cobertura: {'stocks': 4618, 'crypto': 19, 'fx': 28, 'es': 34, 'gb': 36, 'de': 37, 'fr': 38, 'jp': 40}"
    }
   ],
   "competencia_posicion": [
@@ -898,6 +1006,15 @@
     "h": "8a3729afb9",
     "v": 0,
     "r": "Fechas de cierre EE. UU.: {'results': '2026-12-16', 'mercado_hoy': '2026-12-16', 'prediccion': '2026-12-16'} · coherentes"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d264a8da60",
+    "v": 0,
+    "r": "Fechas de cierre EE. UU.: {'results': '2026-12-17', 'mercado_hoy': '2026-12-17', 'prediccion': '2026-12-17'} · coherentes"
    }
   ],
   "contenido_delgado": [
@@ -957,6 +1074,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "357963266f",
+    "v": 0,
+    "r": "0 páginas con menos de 150 palabras (la más corta: -)"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.1,
     "a": 0,
@@ -1028,6 +1154,15 @@
     "h": "ca995c2536",
     "v": 1,
     "r": "6 páginas puntuadas · media 9.8/10 · la más floja: como.html (9/10)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "edd561f682",
+    "v": 1,
+    "r": "6 páginas puntuadas · media 10.0/10 · la más floja: analisis-tecnico-para-principiantes.html (10/10)"
    }
   ],
   "cruces_sma": [
@@ -1093,6 +1228,15 @@
     "h": "84420e6a64",
     "v": 1,
     "r": "114 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: BIL, SGOV, VBIL, VCLT, VGSH"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "9828caff75",
+    "v": 1,
+    "r": "110 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: JAAA, SGOV, VGSH, TMO, KMB"
    }
   ],
   "cta_variantes": [
@@ -1207,6 +1351,15 @@
     "h": "6177d67a8a",
     "v": 0,
     "r": "0 páginas de contenido sin aviso legal de inversión"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "6177d67a8a",
+    "v": 0,
+    "r": "0 páginas de contenido sin aviso legal de inversión"
    }
   ],
   "email_bienvenida": [
@@ -1312,6 +1465,15 @@
     "h": "aa1ab5025e",
     "v": 0,
     "r": "Correos visibles: {'contacto@nexusterminalalerts.com': 252} · personales en páginas: 0 · de otras marcas: 0"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "139273957b",
+    "v": 0,
+    "r": "Correos visibles: {'contacto@nexusterminalalerts.com': 264} · personales en páginas: 0 · de otras marcas: 0"
    }
   ],
   "embudo_gratis_pro": [
@@ -1373,6 +1535,15 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 2.7,
+    "a": 0,
+    "h": "c910efe75e",
+    "v": 1,
+    "r": "9 páginas clave revisadas · sin botón de cuenta gratis: ninguna"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.5,
     "a": 0,
     "h": "c910efe75e",
     "v": 1,
@@ -1442,6 +1613,15 @@
     "h": "4977beb7b9",
     "v": 0,
     "r": "12 páginas con problemas de encabezados de 233"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "cdf721faf6",
+    "v": 0,
+    "r": "0 páginas con problemas de encabezados de 241"
    }
   ],
   "enlaces_externos": [
@@ -1536,6 +1716,15 @@
     "h": "3f3b55f933",
     "v": 0,
     "r": "3871 enlaces internos revisados · 0 destinos rotos"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "a050bb887f",
+    "v": 0,
+    "r": "4023 enlaces internos revisados · 0 destinos rotos"
    }
   ],
   "faq_nexus": [
@@ -1595,6 +1784,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "30b1386a46",
+    "v": 1,
+    "r": "FAQ pública ES/EN publicada (7 preguntas) con datos estructurados"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1666,6 +1864,15 @@
     "h": "058a637c66",
     "v": 0,
     "r": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 0, 'pronosticos': 0}"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "058a637c66",
+    "v": 0,
+    "r": "Edad en días: {'stocks': 1, 'crypto': 1, 'fx': 1, 'noticias': 0, 'pronosticos': 0}"
    }
   ],
   "historial_integridad": [
@@ -1731,6 +1938,15 @@
     "h": "aa2a471035",
     "v": 0,
     "r": "2634 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "595e602cd3",
+    "v": 0,
+    "r": "2697 señales cerradas vigiladas · 0 desaparecidas · 0 modificadas · 0 ids duplicados (el historial no se retoca)"
    }
   ],
   "hreflang_pares": [
@@ -1796,6 +2012,15 @@
     "h": "996e79af7d",
     "v": 0,
     "r": "233 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.7,
+    "a": 0,
+    "h": "85bce412c2",
+    "v": 0,
+    "r": "241 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
    }
   ],
   "i18n_pares": [
@@ -1861,6 +2086,15 @@
     "h": "d998a7993a",
     "v": 0,
     "r": "3 páginas sin hreflang · 0 hreflang a páginas inexistentes"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "23710eb3e5",
+    "v": 0,
+    "r": "1 páginas sin hreflang · 0 hreflang a páginas inexistentes"
    }
   ],
   "indicadores_hub": [
@@ -1926,6 +2160,15 @@
     "h": "91ed0b27a4",
     "v": 1,
     "r": "14 guías de indicadores ES/EN publicadas (0 nuevas o cambiadas), con FAQ y enlaces al escáner"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.6,
+    "a": 0,
+    "h": "75f11b4c74",
+    "v": 1,
+    "r": "14 guías de indicadores ES/EN publicadas (12 nuevas o cambiadas), con FAQ y enlaces al escáner"
    }
   ],
   "instagram_carruseles": [
@@ -2011,6 +2254,15 @@
     "h": "b75491d520",
     "v": 0,
     "r": "32 JSON revisados · 0 inválidos · 0 con «generado» de hace más de 3 días"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "b75491d520",
+    "v": 0,
+    "r": "32 JSON revisados · 0 inválidos · 0 con «generado» de hace más de 3 días"
    }
   ],
   "landing_hispanos": [
@@ -2048,6 +2300,15 @@
     "e": "ok",
     "s": 0.6,
     "a": 1,
+    "h": "8113d19f91",
+    "v": 1,
+    "r": "3 imanes propuestos para captar suscriptores"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 2.1,
+    "a": 2,
     "h": "8113d19f91",
     "v": 1,
     "r": "3 imanes propuestos para captar suscriptores"
@@ -2145,6 +2406,15 @@
     "h": "4f788e0f7b",
     "v": 0,
     "r": "0 de 1039 señales de EE. UU. (0.0 %) están en activos con menos de 2 M$ de volumen diario"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "4e621ad555",
+    "v": 0,
+    "r": "0 de 705 señales de EE. UU. (0.0 %) están en activos con menos de 2 M$ de volumen diario"
    }
   ],
   "newsletter_semanal": [
@@ -2239,6 +2509,15 @@
     "h": "b3ff83f07a",
     "v": 0,
     "r": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 5, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3,"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b3ff83f07a",
+    "v": 0,
+    "r": "Noticias: {'es': {'titulares': 24, 'duplicados': 0, 'fuentes': 5, 'con_promesas': 0}, 'en': {'titulares': 18, 'duplicados': 0, 'fuentes': 3,"
    }
   ],
   "paginas_simbolos": [
@@ -2304,6 +2583,15 @@
     "h": "331004e909",
     "v": 1,
     "r": "82 páginas de valores publicadas/actualizadas con el cierre del 2026-12-16 (40 valores × 2 idiomas + hubs)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.7,
+    "a": 0,
+    "h": "d41cb05f5d",
+    "v": 1,
+    "r": "82 páginas de valores publicadas/actualizadas con el cierre del 2026-12-17 (40 valores × 2 idiomas + hubs)"
    }
   ],
   "peores_senales": [
@@ -2363,6 +2651,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "2f05d8e4c2",
+    "v": 0,
+    "r": "10 peores señales analizadas: RSI medio 43.4, fuerza media -14.9"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 2,
@@ -2434,6 +2731,15 @@
     "h": "a34f767eb5",
     "v": 0,
     "r": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1819 KB) · página HTML más pesada: aprender.html (76 KB)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.0,
+    "a": 0,
+    "h": "1c100a21c3",
+    "v": 0,
+    "r": "3 imágenes (0 de más de 400 KB) · JSON más pesado: results.json (1832 KB) · página HTML más pesada: aprender.html (76 KB)"
    }
   ],
   "prensa_pitches": [
@@ -2511,6 +2817,15 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
+    "h": "03ff548f73",
+    "v": 1,
+    "r": "Respuestas tipo preparadas"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.8,
+    "a": 1,
     "h": "03ff548f73",
     "v": 1,
     "r": "Respuestas tipo preparadas"
@@ -2599,6 +2914,15 @@
     "h": "e4ababacee",
     "v": 0,
     "r": "2634 señales cerradas · acierto 50.4 % · retorno medio -0.7 % · exceso sobre la base -6.46 % (publicado tal cual, sea bueno o malo)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a35410cb8f",
+    "v": 0,
+    "r": "2697 señales cerradas · acierto 50.6 % · retorno medio -0.65 % · exceso sobre la base -6.42 % (publicado tal cual, sea bueno o malo)"
    }
   ],
   "resenas_reales": [
@@ -2693,6 +3017,15 @@
     "h": "5464991386",
     "v": 1,
     "r": "Resumen diario del 2026-12-16 preparado para aprobar (correo y Telegram)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "1e97a22d35",
+    "v": 1,
+    "r": "Resumen diario del 2026-12-17 preparado para aprobar (correo y Telegram)"
    }
   ],
   "rsi_extremos": [
@@ -2758,6 +3091,15 @@
     "h": "5e907e7fa0",
     "v": 1,
     "r": "RSI más alto: MOD 94, LSCC 91, USFR 91 · más bajo: GIS 5, KRE 8, FITB 10"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "dd5690957d",
+    "v": 1,
+    "r": "RSI más alto: MOD 94, LSCC 92, CBRG 91 · más bajo: KRE 10, OTIS 11, RF 11"
    }
   ],
   "schema_json": [
@@ -2823,6 +3165,15 @@
     "h": "6f8671739d",
     "v": 0,
     "r": "228 bloques JSON-LD · 0 inválidos · tipos: {'Article': 188, 'FAQPage': 24, 'WebPage': 18, 'BreadcrumbList': 4, 'CollectionPage': 3, 'WebSite"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "14b95a51b6",
+    "v": 0,
+    "r": "236 bloques JSON-LD · 0 inválidos · tipos: {'Article': 192, 'FAQPage': 28, 'WebPage': 18, 'BreadcrumbList': 8, 'CollectionPage': 3, 'WebSite"
    }
   ],
   "secretos_pii": [
@@ -2888,6 +3239,15 @@
     "h": "9e7fac18bc",
     "v": 0,
     "r": "2 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 1.5,
+    "a": 1,
+    "h": "e73b59a168",
+    "v": 0,
+    "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
    }
   ],
   "senales_abiertas_riesgo": [
@@ -2953,6 +3313,15 @@
     "h": "94e553c05a",
     "v": 0,
     "r": "384 señales abiertas (largos 160, cortos 224) · por mercado {'stocks': 374, 'fx': 8, 'crypto': 2} · 2 con más de 20 días"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8a28ec133b",
+    "v": 0,
+    "r": "394 señales abiertas (largos 161, cortos 233) · por mercado {'stocks': 386, 'fx': 6, 'crypto': 2} · 2 con más de 20 días"
    }
   ],
   "seo_brechas": [
@@ -3047,6 +3416,15 @@
     "h": "7aa3252c09",
     "v": 0,
     "r": "228 URLs en sitemap · 1 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.7,
+    "a": 1,
+    "h": "160450f77e",
+    "v": 0,
+    "r": "236 URLs en sitemap · 1 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
    }
   ],
   "telegram_comunidad": [
@@ -3132,6 +3510,15 @@
     "h": "8af8438270",
     "v": 0,
     "r": "Cartera de prueba: 2026-12-17 · valor 8136.77 USD (-18.63 %) · operaciones 2809 · aviso de dinero ficticio presente · sumas coherentes"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3234177bbd",
+    "v": 0,
+    "r": "Cartera de prueba: 2026-12-18 · valor 8065.14 USD (-19.35 %) · operaciones 2877 · aviso de dinero ficticio presente · sumas coherentes"
    }
   ],
   "tiktok_guiones": [
@@ -3149,6 +3536,15 @@
     "e": "ok",
     "s": 0.1,
     "a": 0,
+    "h": "2120f777d0",
+    "v": 1,
+    "r": "3 guiones de TikTok"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 3.7,
+    "a": 1,
     "h": "2120f777d0",
     "v": 1,
     "r": "3 guiones de TikTok"
@@ -3217,6 +3613,15 @@
     "h": "9e02899121",
     "v": 0,
     "r": "233 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "1e0ca4799b",
+    "v": 0,
+    "r": "241 páginas revisadas · 27 avisos de longitud/vacíos · 0 títulos duplicados"
    }
   ],
   "transparencia_pagina": [
@@ -3282,6 +3687,15 @@
     "h": "844f359cf1",
     "v": 1,
     "r": "Página de transparencia actualizada: 2634 señales cerradas, acierto 50.4 %, exceso -6.46 % (se publica aunque sea negativo)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "5bb61a06c3",
+    "v": 1,
+    "r": "Página de transparencia actualizada: 2697 señales cerradas, acierto 50.6 %, exceso -6.42 % (se publica aunque sea negativo)"
    }
   ],
   "uptime_urls": [
@@ -3347,6 +3761,15 @@
     "h": "5815e38079",
     "v": 0,
     "r": "8/8 direcciones responden 200"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.5,
+    "a": 0,
+    "h": "5815e38079",
+    "v": 0,
+    "r": "8/8 direcciones responden 200"
    }
   ],
   "verificacion_fuentes": [
@@ -3406,6 +3829,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "df9dfa28c1",
+    "v": 0,
+    "r": "6 mercados con verificación · sin datos de verificación: es, gb, de, fr, jp · con diferencias: ninguno"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -3477,6 +3909,15 @@
     "h": "160f5b0116",
     "v": 0,
     "r": "ATR mediano de los 300 más líquidos: 3.08 %; más volátiles: SOXS 17.6%, SNXX 16.2%, SOXL 15.9%, MUU 13.2%"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "f2f74d25aa",
+    "v": 0,
+    "r": "ATR mediano de los 300 más líquidos: 3.09 %; más volátiles: SOXS 24.4%, SNXX 15.4%, MSTZ 14.3%, SOXL 13.4%"
    }
   ],
   "x_hilos_diarios": [
@@ -3538,6 +3979,15 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.0,
+    "a": 1,
+    "h": "657209d084",
+    "v": 1,
+    "r": "Hilo diario preparado"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.9,
     "a": 1,
     "h": "657209d084",
     "v": 1,
@@ -3627,6 +4077,15 @@
     "h": "e0e6caa85b",
     "v": 1,
     "r": "es: 44 % sobre su SMA50 (RSI mediano 44); gb: 33 % sobre su SMA50 (RSI mediano 42); de: 49 % sobre su SMA50 (RSI mediano 42); fr: 45 % sobre"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "42a6e6eeb5",
+    "v": 1,
+    "r": "es: 47 % sobre su SMA50 (RSI mediano 44); gb: 36 % sobre su SMA50 (RSI mediano 44); de: 38 % sobre su SMA50 (RSI mediano 41); fr: 47 % sobre"
    }
   ],
   "ancho_pantalla_completa": [
@@ -3679,6 +4138,15 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "e2cacb9ec2",
+    "v": 0,
+    "r": "Todas las páginas usan el ancho completo de la pantalla"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
     "h": "e2cacb9ec2",
     "v": 0,
@@ -3739,6 +4207,15 @@
     "h": "8067b04e96",
     "v": 0,
     "r": "0 enlaces de afiliación revisados, todos con aviso"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8067b04e96",
+    "v": 0,
+    "r": "0 enlaces de afiliación revisados, todos con aviso"
    }
   ],
   "benchmark_semanal": [
@@ -3750,6 +4227,15 @@
     "h": "3495f42d65",
     "v": 1,
     "r": "Nexus: 212 páginas con datos estructurados, 18 con FAQ, 222 con hreflang; competidores medidos: 3"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "27ce57081a",
+    "v": 1,
+    "r": "Nexus: 231 páginas con datos estructurados, 28 con FAQ, 240 con hreflang; competidores medidos: 3"
    }
   ],
   "bienvenida_pro": [
@@ -3828,6 +4314,15 @@
     "h": "b4485f7eb4",
     "v": 0,
     "r": "229 páginas con canonical correcto"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.6,
+    "a": 0,
+    "h": "3a4b24d773",
+    "v": 0,
+    "r": "239 páginas con canonical correcto"
    }
   ],
   "certificado_tls": [
@@ -3904,6 +4399,15 @@
     "h": "eb137a392f",
     "v": 1,
     "r": "6 páginas con enlace de pago, todas con condiciones visibles"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "995fe28f7f",
+    "v": 1,
+    "r": "10 páginas con enlace de pago, todas con condiciones visibles"
    }
   ],
   "colaboraciones_micro": [
@@ -3931,7 +4435,7 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.1,
-    "a": 2,
+    "a": 1,
     "h": "1c3f732350",
     "v": 1,
     "r": "Borrador de comparativa «Nexus vs tradingview.com» listo (esquema con datos medidos)"
@@ -3985,6 +4489,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "0df8ca206b",
+    "v": 0,
+    "r": "6 valores de la barra coinciden con el escáner (±1,5 %)"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.1,
     "a": 0,
@@ -4067,6 +4580,15 @@
     "h": "51bd27f8bf",
     "v": 0,
     "r": "Ningún recurso http:// en páginas https"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "51bd27f8bf",
+    "v": 0,
+    "r": "Ningún recurso http:// en páginas https"
    }
   ],
   "cookies_aviso": [
@@ -4143,6 +4665,15 @@
     "h": "daa425614b",
     "v": 1,
     "r": "18 criptos: 2 en tendencia alcista, RSI mediano 30; RSI>70: ninguna; RSI<30: BTCEUR, BTCGBP, BTCUSD, LINKUSD, NEARUSD, QNTUSD, SOLUSD, TAOUS"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "e644aef6d1",
+    "v": 1,
+    "r": "19 criptos: 3 en tendencia alcista, RSI mediano 38; RSI>70: ninguna; RSI<30: NEARUSD, ZECUSD; más volátiles: ZECUSD 13.1 %, XMRUSD 11.8 %, N"
    }
   ],
   "cta_sobre_el_pliegue": [
@@ -4193,6 +4724,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d5f01319a8",
+    "v": 1,
+    "r": "0 páginas con botón tarde y 0 sin botón"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -4255,6 +4795,15 @@
     "h": "c351c0622e",
     "v": 0,
     "r": "175 archivos con fecha, ninguno viejo (12 sin campo de fecha)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "c351c0622e",
+    "v": 0,
+    "r": "175 archivos con fecha, ninguno viejo (12 sin campo de fecha)"
    }
   ],
   "cuadro_mando_datos_tabla": [
@@ -4305,6 +4854,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0,
+    "a": 0,
+    "h": "d41d8cd98f",
+    "v": 0,
+    "r": ""
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0,
     "a": 0,
@@ -4367,6 +4925,15 @@
     "h": "391224c577",
     "v": 1,
     "r": "Retornos de 2634 señales: mediana 0.03 %, 5 % peores por debajo de -18.77 %, peor -554.29 %, mejor 92.02 %; 24.1 % perdieron más del 5 %"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.7,
+    "a": 0,
+    "h": "aca16f9df1",
+    "v": 1,
+    "r": "Retornos de 2697 señales: mediana 0.03 %, 5 % peores por debajo de -18.06 %, peor -554.29 %, mejor 92.02 %; 23.9 % perdieron más del 5 %"
    }
   ],
   "distribucion_retornos_tabla": [
@@ -4417,6 +4984,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0,
+    "a": 0,
+    "h": "d41d8cd98f",
+    "v": 0,
+    "r": ""
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0,
     "a": 0,
@@ -4530,6 +5106,15 @@
     "h": "5e26a213c7",
     "v": 1,
     "r": "Franja de enlaces internos en la portada al día"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "5e26a213c7",
+    "v": 1,
+    "r": "Franja de enlaces internos en la portada al día"
    }
   ],
   "enlaces_rel_externos": [
@@ -4582,6 +5167,15 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "cdf33f66aa",
+    "v": 0,
+    "r": "Todos los enlaces externos con pestaña nueva llevan noopener"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
     "h": "cdf33f66aa",
     "v": 0,
@@ -4673,6 +5267,15 @@
     "h": "e4a4fa7d6f",
     "v": 1,
     "r": "Segunda fuente: sin respuesta hoy (red o fuente); se repite mañana"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.5,
+    "a": 0,
+    "h": "e4a4fa7d6f",
+    "v": 1,
+    "r": "Segunda fuente: sin respuesta hoy (red o fuente); se repite mañana"
    }
   ],
   "fx_resumen": [
@@ -4729,6 +5332,15 @@
     "h": "73606331e5",
     "v": 1,
     "r": "Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.6), más débil AUD (-2.0). Descriptivo; no predice."
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9f5551804a",
+    "v": 1,
+    "r": "Fuerza relativa (tendencia media frente al resto): más fuerte USD (+1.7), más débil AUD (-2.0). Descriptivo; no predice."
    }
   ],
   "glosario_trading": [
@@ -4827,6 +5439,15 @@
     "h": "7288975da2",
     "v": 0,
     "r": "8 páginas con imágenes sin tamaño o sin lazy (ver detalle)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "7288975da2",
+    "v": 0,
+    "r": "8 páginas con imágenes sin tamaño o sin lazy (ver detalle)"
    }
   ],
   "indexnow_cobertura": [
@@ -4883,6 +5504,15 @@
     "h": "7f9a9a9015",
     "v": 1,
     "r": "100 % del sitemap avisado a IndexNow (228 de 228) · archivo de clave: sí"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b0b525bbcf",
+    "v": 1,
+    "r": "97 % del sitemap avisado a IndexNow (232 de 238) · archivo de clave: sí"
    }
   ],
   "intencion_comercial": [
@@ -4899,7 +5529,7 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.1,
-    "a": 2,
+    "a": 1,
     "h": "6f8172b968",
     "v": 1,
     "r": "6 búsquedas de comprador sin página propia de 14"
@@ -4953,6 +5583,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "38ea3edd3e",
+    "v": 1,
+    "r": "Cada clase de página tiene su tipo de dato estructurado"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -5066,6 +5705,15 @@
     "h": "04ca357cc9",
     "v": 1,
     "r": "Sin fechas europeas en páginas EN; 6 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "0d644852d5",
+    "v": 1,
+    "r": "Sin fechas europeas en páginas EN; 8 páginas EN muestran euros (el precio de Pro es en euros: dejarlo claro con la moneda)"
    }
   ],
   "mercado_hoy_pagina": [
@@ -5122,6 +5770,15 @@
     "h": "8c3fb0cee1",
     "v": 1,
     "r": "Mercado hoy: 6 mercados, historial de 7 días"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "c645f7af06",
+    "v": 1,
+    "r": "Mercado hoy: 6 mercados, historial de 8 días"
    }
   ],
   "moderacion_comunidad": [
@@ -5198,6 +5855,15 @@
     "h": "1c9041415f",
     "v": 1,
     "r": "33 evaluaciones; 14 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "1c9041415f",
+    "v": 1,
+    "r": "33 evaluaciones; 14 sin ventaja clara sobre la regla trivial (exceso < 2 puntos) y así se comunica"
    }
   ],
   "nap_consistencia": [
@@ -5268,6 +5934,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "f3c64a420c",
+    "v": 0,
+    "r": "Ninguna página importante tiene noindex"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -5361,6 +6036,15 @@
     "h": "16c8b21baf",
     "v": 1,
     "r": "Todas las páginas se comparten bien en redes (sin twitter:card: 0)"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "16c8b21baf",
+    "v": 1,
+    "r": "Todas las páginas se comparten bien en redes (sin twitter:card: 0)"
    }
   ],
   "pagina_404_recupera": [
@@ -5411,6 +6095,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "bf9b7e8b8b",
+    "v": 1,
+    "r": "Página 404 de la marca al día"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -5493,6 +6186,15 @@
     "h": "877058cc2f",
     "v": 1,
     "r": "34 páginas escritas/actualizadas (16 activos × 2 idiomas + hubs) con el cierre del 2026-12-16"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "84b3ae8adc",
+    "v": 1,
+    "r": "36 páginas escritas/actualizadas (17 activos × 2 idiomas + hubs) con el cierre del 2026-12-17"
    }
   ],
   "paginas_forex": [
@@ -5549,6 +6251,15 @@
     "h": "79c51c4013",
     "v": 1,
     "r": "58 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-16"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 1.0,
+    "a": 0,
+    "h": "36b04777ab",
+    "v": 1,
+    "r": "58 páginas escritas/actualizadas (28 activos × 2 idiomas + hubs) con el cierre del 2026-12-17"
    }
   ],
   "paginas_huerfanas": [
@@ -5599,6 +6310,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "e1084fe92a",
+    "v": 1,
+    "r": "Todas las páginas reciben algún enlace interno"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.1,
     "a": 0,
@@ -5681,6 +6401,15 @@
     "h": "25b8b09f0c",
     "v": 0,
     "r": "58 pares ES/EN con contenido equilibrado"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3e36f141f2",
+    "v": 0,
+    "r": "61 pares ES/EN con contenido equilibrado"
    }
   ],
   "pixels_medicion": [
@@ -5777,6 +6506,15 @@
     "h": "9827b8bf74",
     "v": 0,
     "r": "4 páginas a más de 3 clics o fuera del alcance de la portada"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "9827b8bf74",
+    "v": 0,
+    "r": "4 páginas a más de 3 clics o fuera del alcance de la portada"
    }
   ],
   "programas_afiliados_nuevos": [
@@ -5785,6 +6523,15 @@
     "e": "ok",
     "s": 2.7,
     "a": 0,
+    "h": "55aa2ab7f6",
+    "v": 1,
+    "r": "Marco de afiliación y programa propio de embajadores redactado"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 2.7,
+    "a": 1,
     "h": "55aa2ab7f6",
     "v": 1,
     "r": "Marco de afiliación y programa propio de embajadores redactado"
@@ -5944,6 +6691,15 @@
     "h": "9260ab0953",
     "v": 0,
     "r": "Ninguna propuesta contiene promesas de rentabilidad ni presenta la cartera de prueba como real"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "9260ab0953",
+    "v": 0,
+    "r": "Ninguna propuesta contiene promesas de rentabilidad ni presenta la cartera de prueba como real"
    }
   ],
   "rss_mercado_hoy": [
@@ -6000,6 +6756,15 @@
     "h": "ecb9d44dd2",
     "v": 1,
     "r": "Feed RSS con 7 entradas actualizado"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "4da503bb4c",
+    "v": 1,
+    "r": "Feed RSS con 8 entradas actualizado"
    }
   ],
   "runtime_workflows": [
@@ -6056,6 +6821,15 @@
     "h": "ca7c1d4375",
     "v": 0,
     "r": "40.1 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 32.0, Kit de motores 2.2, Noticias 1"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "aviso",
+    "s": 1.8,
+    "a": 1,
+    "h": "5da979789a",
+    "v": 0,
+    "r": "38.2 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: pages build and deployment 30.0, Kit de motores 2.3, Noticias 2"
    }
   ],
   "ruta_aprendizaje": [
@@ -6174,6 +6948,15 @@
     "h": "41e3376b50",
     "v": 1,
     "r": "Duración media de una señal cerrada: 7.1 días (mediana 7.0, máx. 10) sobre 2634 señales"
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "57c02e49f0",
+    "v": 1,
+    "r": "Duración media de una señal cerrada: 7.1 días (mediana 7, máx. 10) sobre 2697 señales"
    }
   ],
   "senales_duracion_tabla": [
@@ -6230,6 +7013,15 @@
     "h": "d41d8cd98f",
     "v": 0,
     "r": ""
+   },
+   {
+    "f": "2026-12-18",
+    "e": "ok",
+    "s": 0,
+    "a": 0,
+    "h": "d41d8cd98f",
+    "v": 0,
+    "r": ""
    }
   ],
   "texto_anchor_generico": [
@@ -6266,7 +7058,7 @@
     "f": "2026-12-17",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "ddc263ab7b",
     "v": 1,
     "r": "6 destinos × 9 canales con UTM (sin cambios)"
@@ -6320,6 +7112,15 @@
    },
    {
     "f": "2026-12-17",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "d95e1db49b",
+    "v": 1,
+    "r": "PSI móvil: sin respuesta de la API hoy (cuota o red)"
+   },
+   {
+    "f": "2026-12-18",
     "e": "ok",
     "s": 0.1,
     "a": 0,
