@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "maximos": [
   "BOXX",
   "CRNX",
+  "ARM",
+  "MRVL",
   "WBD",
   "SGOV",
-  "USFR",
-  "BIL",
-  "VBIL",
-  "SHV"
+  "ANET",
+  "USFR"
  ],
  "minimos": [
-  "SBUX",
-  "UNP",
-  "NSC",
-  "EQT",
-  "AZN",
+  "VBIL",
+  "VGSH",
+  "VCSH",
+  "VTEB",
   "BIL",
-  "SHV",
-  "SGOV"
+  "SGOV",
+  "VCIT",
+  "SHV"
  ]
 }

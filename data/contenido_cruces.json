@@ -1,20 +1,12 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "cerca": [
   {
-   "s": "BIL",
+   "s": "JAAA",
    "dif_pct": 0.0
   },
   {
    "s": "SGOV",
-   "dif_pct": 0.0
-  },
-  {
-   "s": "VBIL",
-   "dif_pct": 0.0
-  },
-  {
-   "s": "VCLT",
    "dif_pct": 0.0
   },
   {
@@ -26,20 +18,28 @@
    "dif_pct": 0.01
   },
   {
-   "s": "NRG",
+   "s": "KMB",
    "dif_pct": -0.01
+  },
+  {
+   "s": "BIL",
+   "dif_pct": -0.01
+  },
+  {
+   "s": "XLV",
+   "dif_pct": 0.01
   },
   {
    "s": "SHY",
    "dif_pct": 0.01
   },
   {
-   "s": "SHV",
-   "dif_pct": -0.02
+   "s": "VBIL",
+   "dif_pct": -0.01
   },
   {
-   "s": "JAAA",
-   "dif_pct": 0.02
+   "s": "USFR",
+   "dif_pct": -0.02
   }
  ]
 }

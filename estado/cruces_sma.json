@@ -1,10 +1,10 @@
 {
- "resumen": "114 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: BIL, SGOV, VBIL, VCLT, VGSH",
+ "resumen": "110 valores líquidos con SMA20 y SMA50 a menos de 1 % de cruzarse; ej.: JAAA, SGOV, VGSH, TMO, KMB",
  "estado": "ok",
  "segundos": 0.1,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "cruces_sma",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

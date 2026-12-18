@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "58 pares ES/EN con contenido equilibrado",
+ "resumen": "61 pares ES/EN con contenido equilibrado",
  "acciones": [],
  "detalle": [],
- "segundos": 0.2,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Editor de Contenido Educativo",
  "motor": "paridad_idiomas",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

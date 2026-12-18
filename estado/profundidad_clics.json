@@ -14,7 +14,8 @@
   "distribucion": {
    "0": 1,
    "1": 16,
-   "2": 212
+   "2": 216,
+   "3": 6
   },
   "inalcanzables": 4
  },
@@ -22,6 +23,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "profundidad_clics",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

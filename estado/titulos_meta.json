@@ -1,9 +1,29 @@
 {
  "estado": "aviso",
- "resumen": "233 páginas revisadas · 20 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "241 páginas revisadas · 27 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
+   [
+    "escaner-de-acciones-gratis.html",
+    "título largo (73)"
+   ],
+   [
+    "escaner-de-acciones-gratis.html",
+    "descripción fuera de 40-175 (193)"
+   ],
+   [
+    "index.html",
+    "título largo (82)"
+   ],
+   [
+    "alternativa-gratis-a-tradingview.html",
+    "título largo (97)"
+   ],
+   [
+    "alternativa-gratis-a-tradingview.html",
+    "descripción fuera de 40-175 (202)"
+   ],
    [
     "analisis-tecnico-para-principiantes.html",
     "título largo (78)"
@@ -13,16 +33,12 @@
     "descripción fuera de 40-175 (181)"
    ],
    [
-    "index.html",
-    "título largo (82)"
+    "alternativa-gratis-a-finviz.html",
+    "título largo (72)"
    ],
    [
-    "escaner-de-acciones-gratis.html",
-    "título largo (73)"
-   ],
-   [
-    "escaner-de-acciones-gratis.html",
-    "descripción fuera de 40-175 (193)"
+    "alternativa-gratis-a-finviz.html",
+    "descripción fuera de 40-175 (194)"
    ],
    [
     "acciones/index.html",
@@ -33,8 +49,8 @@
     "descripción fuera de 40-175 (26)"
    ],
    [
-    "indicadores/rsi.html",
-    "título largo (72)"
+    "indicadores/soportes-y-resistencias.html",
+    "título largo (74)"
    ],
    [
     "indicadores/gestion-del-riesgo-basica.html",
@@ -45,20 +61,12 @@
     "título largo (72)"
    ],
    [
-    "indicadores/soportes-y-resistencias.html",
-    "título largo (74)"
-   ],
-   [
     "indicadores/medias-moviles.html",
     "título largo (76)"
    ],
    [
-    "en/free-stock-scanner.html",
-    "descripción fuera de 40-175 (177)"
-   ],
-   [
-    "en/escaner.html",
-    "descripción fuera de 40-175 (181)"
+    "indicadores/rsi.html",
+    "título largo (72)"
    ],
    [
     "en/index.html",
@@ -69,28 +77,48 @@
     "título largo (81)"
    ],
    [
+    "en/escaner.html",
+    "descripción fuera de 40-175 (181)"
+   ],
+   [
+    "en/free-stock-scanner.html",
+    "descripción fuera de 40-175 (177)"
+   ],
+   [
+    "en/tradingview-alternative-free.html",
+    "título largo (94)"
+   ],
+   [
+    "en/tradingview-alternative-free.html",
+    "descripción fuera de 40-175 (200)"
+   ],
+   [
+    "en/finviz-alternative-free.html",
+    "descripción fuera de 40-175 (199)"
+   ],
+   [
     "en/links/index.html",
     "descripción fuera de 40-175 (21)"
    ],
    [
-    "en/indicators/rsi.html",
-    "título largo (83)"
+    "en/indicators/moving-averages.html",
+    "título largo (89)"
    ],
    [
     "en/indicators/basic-risk-management.html",
     "título largo (73)"
    ],
    [
-    "en/indicators/moving-averages.html",
-    "título largo (89)"
+    "en/indicators/rsi.html",
+    "título largo (83)"
    ]
   ],
   "duplicados": []
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

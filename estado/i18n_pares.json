@@ -1,21 +1,19 @@
 {
  "estado": "ok",
- "resumen": "3 páginas sin hreflang · 0 hreflang a páginas inexistentes",
+ "resumen": "1 páginas sin hreflang · 0 hreflang a páginas inexistentes",
  "acciones": [
-  "Añadir hreflang a legal.html"
+  "Añadir hreflang a mapa-web.html"
  ],
  "detalle": {
   "sin": [
-   "legal.html",
-   "mapa-web.html",
-   "en/legal.html"
+   "mapa-web.html"
   ],
   "rotos": []
  },
- "segundos": 0.2,
+ "segundos": 0.3,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "i18n_pares",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

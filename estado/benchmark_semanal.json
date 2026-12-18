@@ -1,5 +1,5 @@
 {
- "resumen": "Nexus: 212 páginas con datos estructurados, 18 con FAQ, 222 con hreflang; competidores medidos: 3",
+ "resumen": "Nexus: 231 páginas con datos estructurados, 28 con FAQ, 240 con hreflang; competidores medidos: 3",
  "historial": [
   {
    "fecha": "2026-12-10",
@@ -20,6 +20,16 @@
     "paginas_en": 112,
     "paginas": 224
    }
+  },
+  {
+   "fecha": "2026-12-18",
+   "propios": {
+    "json_ld": 231,
+    "faq": 28,
+    "hreflang": 240,
+    "paginas_en": 120,
+    "paginas": 241
+   }
   }
  ],
  "estado": "ok",
@@ -27,6 +37,6 @@
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "benchmark_semanal",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
 }

@@ -1,14 +1,14 @@
 {
- "resumen": "Mercado hoy: 6 mercados, historial de 7 días",
+ "resumen": "Mercado hoy: 6 mercados, historial de 8 días",
  "metricas": {
   "mercados": 6,
-  "dias_historial": 7
+  "dias_historial": 8
  },
  "estado": "ok",
- "segundos": 2.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "mercado_hoy_pagina",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

@@ -1,63 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "12 páginas con problemas de encabezados de 233",
- "detalle": [
-  [
-   "aprender.html",
-   "salto de nivel"
-  ],
-  [
-   "escaner.html",
-   "salto de nivel"
-  ],
-  [
-   "herramientas.html",
-   "salto de nivel"
-  ],
-  [
-   "como.html",
-   "salto de nivel"
-  ],
-  [
-   "espacio.html",
-   "salto de nivel"
-  ],
-  [
-   "indicadores/index.html",
-   "salto de nivel"
-  ],
-  [
-   "en/aprender.html",
-   "salto de nivel"
-  ],
-  [
-   "en/escaner.html",
-   "salto de nivel"
-  ],
-  [
-   "en/herramientas.html",
-   "salto de nivel"
-  ],
-  [
-   "en/como.html",
-   "salto de nivel"
-  ],
-  [
-   "en/espacio.html",
-   "salto de nivel"
-  ],
-  [
-   "en/indicators/index.html",
-   "salto de nivel"
-  ]
- ],
- "acciones": [
-  "Corregir encabezados de aprender.html"
- ],
+ "estado": "ok",
+ "resumen": "0 páginas con problemas de encabezados de 241",
+ "detalle": [],
+ "acciones": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "encabezados",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

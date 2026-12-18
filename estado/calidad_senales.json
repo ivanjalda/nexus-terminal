@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "4614 activos revisados · 51 con datos dudosos (1.11 %)",
+ "resumen": "4665 activos revisados · 53 con datos dudosos (1.14 %)",
  "detalle": {
   "AGLT|stocks": [
    "medias"
@@ -8,10 +8,16 @@
   "AIOK|stocks": [
    "medias"
   ],
+  "ANT|stocks": [
+   "medias"
+  ],
   "APGE|stocks": [
    "medias"
   ],
   "APOpA|stocks": [
+   "medias"
+  ],
+  "ASPE|stocks": [
    "medias"
   ],
   "ATEST|stocks": [
@@ -70,21 +76,15 @@
   ],
   "ISSC|stocks": [
    "medias"
-  ],
-  "LBRDA|stocks": [
-   "medias"
-  ],
-  "LBRDK|stocks": [
-   "medias"
   ]
  },
  "metricas": {
-  "dudosos": 51
+  "dudosos": 53
  },
  "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "calidad_senales",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

@@ -1,10 +1,10 @@
 {
  "estado": "ok",
- "resumen": "Fechas de cierre EE. UU.: {'results': '2026-12-16', 'mercado_hoy': '2026-12-16', 'prediccion': '2026-12-16'} · coherentes",
+ "resumen": "Fechas de cierre EE. UU.: {'results': '2026-12-17', 'mercado_hoy': '2026-12-17', 'prediccion': '2026-12-17'} · coherentes",
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "consistencia_mercados",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }
