@@ -70,25 +70,25 @@ def S(h, p):
 
 
 IND = [
- {"id": "rsi", "es": {"slug": "rsi", "h1": "RSI (índice de fuerza relativa): qué mide y cómo leerlo", "desc": "Qué es el RSI, cómo se interpreta por encima de 70 y por debajo de 30 y qué límites tiene, con el criterio que usa el escáner de Nexus Terminal.",
+ {"id": "rsi", "es": {"slug": "rsi", "h1": "RSI (índice de fuerza relativa): qué mide y cómo leerlo", "title": "RSI: qué mide y cómo leerlo", "desc": "Qué es el RSI, cómo se interpreta por encima de 70 y por debajo de 30 y qué límites tiene, con el criterio que usa el escáner de Nexus Terminal.",
     "intro": "El RSI es un indicador de momento que oscila entre 0 y 100 y resume cuánto han subido o bajado los precios en las últimas 14 sesiones. No predice el futuro: describe lo que ya ha pasado con el impulso del precio.",
     "sec": [S("Cómo se lee", "Por convención, un RSI por encima de 70 indica un impulso alcista muy fuerte (a veces llamado «sobrecompra») y por debajo de 30 un impulso bajista muy fuerte («sobreventa»). Pero en tendencias fuertes un activo puede mantenerse en esas zonas durante semanas."),
             S("Cómo lo usa Nexus", "El escáner calcula el RSI de 14 sesiones con el último cierre y lo combina con la tendencia y la distancia a máximos y mínimos de 20 sesiones. Un RSI extremo no es una señal por sí solo: sirve para entender si el movimiento ya está muy estirado."),
             S("Límites", "El RSI funciona peor en mercados muy laterales o con saltos bruscos de precio. Por eso conviene mirarlo siempre junto a la tendencia y a la volatilidad, y medir en público si las lecturas funcionan, como hacemos en el historial de señales.")],
     "faq": [["¿Qué RSI es «bueno»?", "No hay un valor bueno o malo: 70 y 30 son solo convenciones. Lo importante es el contexto: tendencia, volatilidad y horizonte."], ["¿El RSI sirve para predecir?", "No. Describe el impulso reciente. Medimos en público si sus lecturas anticipan algo, y por ahora no hemos demostrado ventaja."]]},
-  "en": {"slug": "rsi", "h1": "RSI (relative strength index): what it measures and how to read it", "desc": "What the RSI is, how to read it above 70 and below 30 and what its limits are, using the criteria of the Nexus Terminal scanner.",
+  "en": {"slug": "rsi", "h1": "RSI (relative strength index): what it measures and how to read it", "title": "RSI: what it measures and how to read it", "desc": "What the RSI is, how to read it above 70 and below 30 and what its limits are, using the criteria of the Nexus Terminal scanner.",
     "intro": "The RSI is a momentum indicator that oscillates between 0 and 100 and summarizes how much prices have risen or fallen over the last 14 sessions. It does not predict the future: it describes what has already happened to price momentum.",
     "sec": [S("How to read it", "By convention, an RSI above 70 shows very strong upward momentum (sometimes called “overbought”) and below 30 very strong downward momentum (“oversold”). In strong trends an asset can stay in those zones for weeks."),
             S("How Nexus uses it", "The scanner calculates the 14-session RSI from the latest close and combines it with the trend and the distance to 20-session highs and lows. An extreme RSI is not a signal by itself: it helps you see whether the move is already stretched."),
             S("Limits", "The RSI works worse in very sideways markets or with sharp price gaps. That is why it should always be read with the trend and volatility, and why we publicly measure whether its readings work, as in our signal history.")],
     "faq": [["What RSI value is “good”?", "There is no good or bad value: 70 and 30 are just conventions. Context matters: trend, volatility and time horizon."], ["Does the RSI predict?", "No. It describes recent momentum. We measure publicly whether its readings anticipate anything, and so far we have not shown an edge."]]}},
- {"id": "sma", "es": {"slug": "medias-moviles", "h1": "Medias móviles (SMA 20 y SMA 50): qué son y para qué sirven", "desc": "Qué es una media móvil simple, qué indican la SMA de 20 y de 50 sesiones y cómo se interpretan sus cruces, con el enfoque de Nexus Terminal.",
+ {"id": "sma", "es": {"slug": "medias-moviles", "h1": "Medias móviles (SMA 20 y SMA 50): qué son y para qué sirven", "title": "Medias móviles SMA 20 y SMA 50: qué son", "desc": "Qué es una media móvil simple, qué indican la SMA de 20 y de 50 sesiones y cómo se interpretan sus cruces, con el enfoque de Nexus Terminal.",
     "intro": "Una media móvil simple (SMA) es el promedio del precio de cierre de las últimas N sesiones. Suaviza el ruido diario y permite ver la dirección general de un activo.",
     "sec": [S("SMA 20 y SMA 50", "La media de 20 sesiones refleja la tendencia de corto plazo (aprox. un mes de mercado) y la de 50 la de medio plazo. Si el precio está por encima de ambas y la de 20 sobre la de 50, la tendencia se considera alcista; lo contrario, bajista."),
             S("Los cruces", "Cuando la media corta cruza a la larga se habla de cruce alcista o bajista. Son lecturas retrasadas: confirman un cambio que ya ha empezado y generan falsas alarmas en mercados laterales."),
             S("Cómo lo usa Nexus", "El escáner compara el precio con la SMA 20 y la SMA 50 para clasificar la tendencia y la mide junto al RSI y la volatilidad. Los resultados de esa clasificación se publican en el historial de señales.")],
     "faq": [["¿SMA o EMA?", "La EMA da más peso a los datos recientes; la SMA los pondera igual. Nexus usa SMA por simplicidad y transparencia."], ["¿Un cruce es una señal de compra?", "No. Es una descripción de la tendencia reciente, con retraso. No es una recomendación."]]},
-  "en": {"slug": "moving-averages", "h1": "Moving averages (SMA 20 and SMA 50): what they are and what they are for", "desc": "What a simple moving average is, what the 20- and 50-session SMAs show and how their crossovers are read, with the Nexus Terminal approach.",
+  "en": {"slug": "moving-averages", "h1": "Moving averages (SMA 20 and SMA 50): what they are and what they are for", "title": "Moving averages SMA 20 and SMA 50 explained", "desc": "What a simple moving average is, what the 20- and 50-session SMAs show and how their crossovers are read, with the Nexus Terminal approach.",
     "intro": "A simple moving average (SMA) is the average closing price over the last N sessions. It smooths daily noise and shows the general direction of an asset.",
     "sec": [S("SMA 20 and SMA 50", "The 20-session average reflects the short-term trend (about one month of trading) and the 50-session one the medium term. If price is above both and the 20 is above the 50, the trend is considered up; the opposite, down."),
             S("Crossovers", "When the short average crosses the long one it is called a bullish or bearish crossover. These are lagging readings: they confirm a change that has already started and give false alarms in sideways markets."),
@@ -106,7 +106,7 @@ IND = [
             S("What it is for", "It helps compare assets and think about reasonable distances: a stop too close on a very volatile asset will trigger from pure noise. In Nexus, the “suggested stop” in each row is based on the ATR."),
             S("Limits", "The ATR looks at the recent past and can fall short in extreme events. It does not replace your own risk decision or protect against losses.")],
     "faq": [["Is a high ATR good or bad?", "Neither: more volatility means more opportunity and more risk of loss at the same time."], ["Is the suggested stop a recommendation?", "No. It is a distance reference based on past volatility, for information only."]]}},
- {"id": "soportes", "es": {"slug": "soportes-y-resistencias", "h1": "Soportes y resistencias: máximos y mínimos de 20 sesiones", "desc": "Qué son los soportes y resistencias, cómo se aproximan con máximos y mínimos de 20 sesiones y qué señal NO son.",
+ {"id": "soportes", "es": {"slug": "soportes-y-resistencias", "h1": "Soportes y resistencias: máximos y mínimos de 20 sesiones", "title": "Soportes y resistencias de 20 sesiones", "desc": "Qué son los soportes y resistencias, cómo se aproximan con máximos y mínimos de 20 sesiones y qué señal NO son.",
     "intro": "Un soporte es un nivel donde el precio ha frenado caídas anteriores; una resistencia, un nivel donde ha frenado subidas. Son zonas, no líneas exactas.",
     "sec": [S("Cómo los aproxima Nexus", "El escáner usa el máximo y el mínimo de las últimas 20 sesiones y mide la distancia del precio a cada uno. Un precio muy cerca del máximo de 20 sesiones puede estar «rompiendo» o chocando con su techo reciente."),
             S("Qué hay que tener en cuenta", "Los niveles se rompen con frecuencia. Una ruptura no garantiza continuación, y muchas rupturas fallan. Conviene combinar el nivel con la tendencia y el volumen."),
@@ -118,7 +118,7 @@ IND = [
             S("What to keep in mind", "Levels are broken often. A breakout does not guarantee continuation, and many breakouts fail. It helps to combine the level with the trend and volume."),
             S("Why we measure it", "We want to know whether being near highs or lows anticipates anything. We measure it publicly, and the results are in the signal history.")],
     "faq": [["What if price breaks a high?", "It can continue, or it can reverse. No breakout guarantees anything."], ["Why 20 sessions?", "It is roughly one trading month: a short, understandable horizon."]]}},
- {"id": "tendencia", "es": {"slug": "tendencia-alcista-y-bajista", "h1": "Tendencia alcista, bajista o lateral: cómo se clasifica", "desc": "Cómo clasifica Nexus Terminal la tendencia de un activo a partir de precio y medias móviles, y por qué la tendencia no es una predicción.",
+ {"id": "tendencia", "es": {"slug": "tendencia-alcista-y-bajista", "h1": "Tendencia alcista, bajista o lateral: cómo se clasifica", "title": "Tendencia alcista, bajista o lateral", "desc": "Cómo clasifica Nexus Terminal la tendencia de un activo a partir de precio y medias móviles, y por qué la tendencia no es una predicción.",
     "intro": "La tendencia describe hacia dónde se ha movido el precio en las últimas semanas. Reconocerla ayuda a no ir contra el contexto, pero no garantiza que continúe.",
     "sec": [S("Reglas del escáner", "Tendencia alcista: precio sobre la SMA 20 y la SMA 20 sobre la SMA 50. Bajista: lo contrario. Lateral: mezcla de señales. La «fuerza de la tendencia» mide cuánto se separan precio y medias."),
             S("Qué NO es", "No es una previsión: los mercados cambian de tendencia sin aviso. Una tendencia alcista fuerte puede acabar con una corrección brusca."),
@@ -130,13 +130,13 @@ IND = [
             S("What it is NOT", "It is not a forecast: markets change trend without warning. A strong uptrend can end in a sharp pullback."),
             S("How we verify", "We log each signal with its date and, five sessions later, what price did versus the market average. Everything is in the public history.")],
     "faq": [["What does “trend strength” mean?", "How far price and the averages are from each other, as a percentage. More strength does not mean a higher chance of being right."], ["Can I trade on trend?", "It is context data. This website does not recommend trading."]]}},
- {"id": "riesgo", "es": {"slug": "gestion-del-riesgo-basica", "h1": "Gestión del riesgo básica: cuánto puede perderse en una operación", "desc": "Conceptos básicos de gestión del riesgo: tamaño de posición, porcentaje de capital en riesgo y por qué conviene decidirlo antes de operar. Contenido educativo.",
+ {"id": "riesgo", "es": {"slug": "gestion-del-riesgo-basica", "h1": "Gestión del riesgo básica: cuánto puede perderse en una operación", "title": "Gestión del riesgo básica por operación", "desc": "Conceptos básicos de gestión del riesgo: tamaño de posición, porcentaje de capital en riesgo y por qué conviene decidirlo antes de operar. Contenido educativo.",
     "intro": "La gestión del riesgo consiste en decidir de antemano cuánto estás dispuesto a perder si una operación sale mal. Es lo que separa una pérdida asumible de una pérdida que daña la cuenta. Contenido educativo; no es asesoramiento.",
     "sec": [S("El capital en riesgo", "Una regla de uso común entre traders es arriesgar solo una pequeña fracción del capital por operación. Cuánto sea esa fracción es una decisión personal que depende de tu situación."),
             S("Tamaño de posición", "Se calcula con la distancia entre la entrada y el stop: capital en riesgo dividido entre esa distancia. Nuestra calculadora de riesgo de la sección Herramientas hace ese cálculo."),
             S("Lo que no se puede evitar", "Los stops no garantizan salir al precio previsto: en saltos bruscos (gaps) la pérdida puede ser mayor. Operar siempre conlleva riesgo de perder capital.")],
     "faq": [["¿Qué porcentaje arriesgar?", "No damos cifras recomendadas: depende de tu situación, tu experiencia y tu tolerancia al riesgo."], ["¿Dónde está la calculadora?", "En la sección Herramientas de esta web, gratis."]]},
-  "en": {"slug": "basic-risk-management", "h1": "Basic risk management: how much can be lost in one trade", "desc": "Basic risk-management concepts: position size, percentage of capital at risk and why to decide it before trading. Educational content.",
+  "en": {"slug": "basic-risk-management", "h1": "Basic risk management: how much can be lost in one trade", "title": "Basic risk management per trade", "desc": "Basic risk-management concepts: position size, percentage of capital at risk and why to decide it before trading. Educational content.",
     "intro": "Risk management means deciding in advance how much you are willing to lose if a trade goes wrong. It separates a bearable loss from one that damages the account. Educational content; not advice.",
     "sec": [S("Capital at risk", "A rule commonly used by traders is to risk only a small fraction of capital per trade. How much that fraction is, is a personal decision that depends on your situation."),
             S("Position size", "It is calculated from the distance between entry and stop: capital at risk divided by that distance. Our risk calculator in the Tools section does that math."),
@@ -218,7 +218,7 @@ def indicadores_hub(ctx):
             ld = {"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": L["h1"], "description": L["desc"], "inLanguage": lang, "dateModified": HOY,
                   "author": {"@type": "Organization", "name": "Nexus Terminal"}, "publisher": {"@type": "Organization", "name": "Nexus Terminal", "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}}},
                   {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]}]}
-            p = pagina(ctx, lang, ruta_es, ruta_en, L["h1"], L["desc"], cuerpo, ld)
+            p = pagina(ctx, lang, ruta_es, ruta_en, L.get("title", L["h1"]), L["desc"], cuerpo, ld)
             if p is None:
                 return {"estado": "aviso", "resumen": "No se pudo leer la página de referencia para el diseño"}
             if claims_ok(texto_plano(p))[0]:
@@ -312,10 +312,10 @@ def paginas_simbolos(ctx):
                 n += ctx.aplicar(ruta_es if lang == "es" else ruta_en, p)
                 urls.append(SITE + "/" + (ruta_es if lang == "es" else ruta_en))
             filas.append('<li><a href="/%s/%s.html">%s</a> · RSI %.0f · %s</li>' % (d1, sym, sym, x["rsi"], TREND.get(x.get("trend"), ("—", "—"))[0 if lang == "es" else 1]))
-        titulo = plural + ": lectura técnica diaria"
+        titulo = plural + (": lectura técnica diaria" if lang == "es" else ": daily technical reading")
         desc = "Lectura técnica automática de los valores más líquidos de EE. UU. tras cada cierre." if lang == "es" else "Automatic technical reading of the most liquid U.S. assets after each close."
         cuerpo = '<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><ul>%s</ul><div class="fine">%s</div>' % (esc(titulo), esc(desc), "".join(filas), esc(AVISO[lang]))
-        hub = pagina(ctx, lang, "acciones/index.html", "en/stocks/index.html", titulo, desc, cuerpo)
+        hub = pagina(ctx, lang, "acciones/index.html", "en/stocks/index.html", plural + (": lectura técnica" if lang == "es" else ": daily technical reading"), desc, cuerpo)
         n += ctx.aplicar(("acciones" if lang == "es" else "en/stocks") + "/index.html", hub)
         urls.append(SITE + "/" + ("acciones/" if lang == "es" else "en/stocks/"))
     sitemap(ctx, urls)
