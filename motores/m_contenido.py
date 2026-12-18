@@ -238,8 +238,8 @@ def indicadores_hub(ctx):
         enl = '<div class="xl"><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a></div>' % (
             glos, etq[0], emp, etq[1], trans, etq[2], herr, etq[3], esc_, etq[4], hist, etq[5])
         faq = '<h2>%s</h2><div class="faq">%s</div>' % ("Preguntas frecuentes" if lang == "es" else "Frequently asked questions", "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in T["faq"]))
-        cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><p>%s</p><div class="g">%s</div><h2>%s</h2>%s<h2>%s</h2><ul>%s</ul>%s%s%s%s<div class="fine">%s</div>') % (
-            esc(titulo), esc(desc), esc(T["intro"]), tarjetas, esc(T["cuando"]), "".join("<p>%s</p>" % esc(x) for x in T["cuando_p"]), esc(T["orden"]),
+        cuerpo = ('<section class="hero"><h1>%s</h1><p class="lead">%s</p></section><p>%s</p><h2>%s</h2><div class="g">%s</div><h2>%s</h2>%s<h2>%s</h2><ul>%s</ul>%s%s%s%s<div class="fine">%s</div>') % (
+            esc(titulo), esc(desc), esc(T["intro"]), ("Las %d guías" if lang == "es" else "The %d guides") % len(IND), tarjetas, esc(T["cuando"]), "".join("<p>%s</p>" % esc(x) for x in T["cuando_p"]), esc(T["orden"]),
             "".join("<li>%s</li>" % esc(x) for x in T["orden_l"]), enl, faq, cta_bloque(lang), "", esc(AVISO[lang]))
         ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": titulo, "description": desc, "inLanguage": lang},
               {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in T["faq"]]}]}
