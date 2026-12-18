@@ -110,5 +110,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "nx09-2026-12-18",
+  "origen": "nx09",
+  "fecha": "2026-12-18",
+  "es": "Aviso: los datos son del último cierre, no en directo. Nexus sirve para análisis diario, no para operar minuto a minuto.\n\nInformación educativa, no es asesoramiento financiero.",
+  "en": "",
+  "gancho": "afirmacion",
+  "hora_utc": 16,
+  "salir_a": "2026-12-18T16:45+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]
