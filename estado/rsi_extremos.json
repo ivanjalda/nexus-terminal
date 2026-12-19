@@ -1,10 +1,10 @@
 {
- "resumen": "RSI más alto: MOD 94, LSCC 92, CBRG 91 · más bajo: KRE 10, OTIS 11, RF 11",
+ "resumen": "RSI más alto: MOD 93, CBRG 91, LSCC 91 · más bajo: KRE 10, CRM 13, GIS 13",
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.7,
  "ventas": true,
  "rol": "Editor de Contenido Educativo",
  "motor": "rsi_extremos",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Editor de Contenido Educativo"
 }

@@ -1,6 +1,6 @@
 # Peores señales cerradas (para revisar reglas)
 
-> análisis interno · Equipo Vector · Nexus Terminal · generado el 2026-12-18
+> análisis interno · Equipo Vector · Nexus Terminal · generado el 2026-12-19
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 - CYPH short (2026-12-08) retorno -554.3 % · RSI 36.83 · fuerza -27.95

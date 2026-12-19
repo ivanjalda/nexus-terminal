@@ -1,13 +1,13 @@
 {
  "resumen": "4 pruebas de título preparadas esta semana",
  "acciones": [
-  "Probar la variante A en herramientas.html"
+  "Probar la variante A en indicadores/medias-moviles.html"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "prueba_titulares",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Conversión"
 }

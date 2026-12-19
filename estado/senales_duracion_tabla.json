@@ -25,19 +25,19 @@
    "max": 7
   },
   "stocks/long": {
-   "n": 1124,
+   "n": 1160,
    "media_dias": 7.2,
    "mediana": 7.0,
    "max": 10
   },
   "stocks/short": {
-   "n": 1449,
+   "n": 1495,
    "media_dias": 7.2,
    "mediana": 7,
    "max": 10
   }
  },
  "motor": "senales_duracion_tabla",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, "
 }

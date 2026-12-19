@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "Cartera de prueba: 2026-12-18 · valor 8065.14 USD (-19.35 %) · operaciones 2877 · aviso de dinero ficticio presente · sumas coherentes",
+ "resumen": "Cartera de prueba: 2026-12-19 · valor 6752.88 USD (-32.47 %) · operaciones 2957 · aviso de dinero ficticio presente · sumas coherentes",
  "acciones": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "tesoreria_auditoria",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

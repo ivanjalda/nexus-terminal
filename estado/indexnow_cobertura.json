@@ -1,19 +1,12 @@
 {
  "estado": "ok",
- "resumen": "97 % del sitemap avisado a IndexNow (232 de 238) · archivo de clave: sí",
+ "resumen": "100 % del sitemap avisado a IndexNow (238 de 238) · archivo de clave: sí",
  "acciones": [],
- "detalle": [
-  "https://nexusterminalalerts.com/acciones/CRWV.html",
-  "https://nexusterminalalerts.com/alternativa-gratis-a-finviz.html",
-  "https://nexusterminalalerts.com/alternativa-gratis-a-tradingview.html",
-  "https://nexusterminalalerts.com/en/finviz-alternative-free.html",
-  "https://nexusterminalalerts.com/en/stocks/CRWV.html",
-  "https://nexusterminalalerts.com/en/tradingview-alternative-free.html"
- ],
+ "detalle": [],
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "indexnow_cobertura",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

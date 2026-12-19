@@ -1,21 +1,21 @@
 {
- "resumen": "2697 señales cerradas · acierto 50.6 % · retorno medio -0.65 % · exceso sobre la base -6.42 % (publicado tal cual, sea bueno o malo)",
+ "resumen": "2779 señales cerradas · acierto 49.8 % · retorno medio -0.75 % · exceso sobre la base -6.62 % (publicado tal cual, sea bueno o malo)",
  "detalle": {
   "total": {
-   "n": 2697,
-   "acierto_pct": 50.6,
-   "retorno_medio_pct": -0.65,
-   "mediana_pct": 0.03,
-   "base_media_pct": 5.77,
-   "exceso_pct": -6.42
+   "n": 2779,
+   "acierto_pct": 49.8,
+   "retorno_medio_pct": -0.75,
+   "mediana_pct": 0,
+   "base_media_pct": 5.87,
+   "exceso_pct": -6.62
   },
   "stocks": {
-   "n": 2573,
-   "acierto_pct": 49.7,
-   "retorno_medio_pct": -0.77,
-   "mediana_pct": 0,
-   "base_media_pct": 6.2,
-   "exceso_pct": -6.96
+   "n": 2655,
+   "acierto_pct": 49.0,
+   "retorno_medio_pct": -0.87,
+   "mediana_pct": -0.11,
+   "base_media_pct": 6.28,
+   "exceso_pct": -7.16
   },
   "crypto": {
    "n": 67,
@@ -34,35 +34,35 @@
    "exceso_pct": 1.34
   },
   "long": {
-   "n": 1168,
-   "acierto_pct": 45.6,
-   "retorno_medio_pct": -1.6,
-   "mediana_pct": -0.42,
-   "base_media_pct": 5.69,
-   "exceso_pct": -7.29
+   "n": 1204,
+   "acierto_pct": 45.3,
+   "retorno_medio_pct": -1.57,
+   "mediana_pct": -0.47,
+   "base_media_pct": 5.79,
+   "exceso_pct": -7.36
   },
   "short": {
-   "n": 1529,
-   "acierto_pct": 54.3,
-   "retorno_medio_pct": 0.09,
-   "mediana_pct": 0.76,
-   "base_media_pct": 5.84,
-   "exceso_pct": -5.75
+   "n": 1575,
+   "acierto_pct": 53.3,
+   "retorno_medio_pct": -0.12,
+   "mediana_pct": 0.53,
+   "base_media_pct": 5.93,
+   "exceso_pct": -6.05
   }
  },
  "metricas": {
-  "n": 2697,
-  "acierto_pct": 50.6,
-  "retorno_medio_pct": -0.65,
-  "mediana_pct": 0.03,
-  "base_media_pct": 5.77,
-  "exceso_pct": -6.42
+  "n": 2779,
+  "acierto_pct": 49.8,
+  "retorno_medio_pct": -0.75,
+  "mediana_pct": 0,
+  "base_media_pct": 5.87,
+  "exceso_pct": -6.62
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Analista de Datos y Señales",
  "motor": "rendimiento_senales",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Analista de Datos y Señales"
 }

@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "236 bloques JSON-LD · 0 inválidos · tipos: {'Article': 192, 'FAQPage': 28, 'WebPage': 18, 'BreadcrumbList': 8, 'CollectionPage': 3, 'WebSite': 2}",
+ "resumen": "238 bloques JSON-LD · 0 inválidos · tipos: {'Article': 194, 'FAQPage': 28, 'WebPage': 18, 'BreadcrumbList': 8, 'CollectionPage': 3, 'WebSite': 2}",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "schema_json",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }

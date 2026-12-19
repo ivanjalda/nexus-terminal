@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "maximos": [
+  "VZ",
+  "QQQ",
   "BOXX",
-  "CRNX",
+  "QQQM",
   "ARM",
-  "MRVL",
-  "WBD",
-  "SGOV",
-  "ANET",
-  "USFR"
+  "XLC",
+  "XLK",
+  "CRNX"
  ],
  "minimos": [
-  "VBIL",
-  "VGSH",
-  "VCSH",
-  "VTEB",
-  "BIL",
+  "GIS",
   "SGOV",
-  "VCIT",
-  "SHV"
+  "SHV",
+  "PSQ",
+  "SHY",
+  "SQQQ",
+  "QID",
+  "VGSH"
  ]
 }

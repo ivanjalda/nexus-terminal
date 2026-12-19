@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "motores_hoy": 86,
  "ok": 80,
  "avisos": 6,
  "errores": 0,
- "segundos": 5.6,
+ "segundos": 7.4,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
@@ -61,8 +61,6 @@
   "cripto/SOLUSD.html",
   "cripto/TAOUSD.html",
   "cripto/UNIUSD.html",
-  "cripto/USDCUSD.html",
-  "cripto/USDGUSD.html",
   "cripto/USTUSD.html",
   "cripto/XMRUSD.html",
   "cripto/ZECUSD.html",
@@ -115,8 +113,6 @@
   "en/crypto/SOLUSD.html",
   "en/crypto/TAOUSD.html",
   "en/crypto/UNIUSD.html",
-  "en/crypto/USDCUSD.html",
-  "en/crypto/USDGUSD.html",
   "en/crypto/USTUSD.html",
   "en/crypto/XMRUSD.html",
   "en/crypto/ZECUSD.html",
@@ -208,22 +204,19 @@
   "indicadores/soportes-y-resistencias.html",
   "indicadores/tendencia-alcista-y-bajista.html",
   "mercado-hoy/index.html",
-  "sitemap.xml",
   "transparencia/index.html"
  ],
  "propuestas": [
-  "propuestas/alianzas_educadores.md",
-  "propuestas/benchmark_semanal.md",
-  "propuestas/lead_magnets.md",
+  "propuestas/limites_gratis_pro.md",
+  "propuestas/newsletter_semanal.md",
   "propuestas/peores_senales.md",
-  "propuestas/programas_afiliados_nuevos.md",
-  "propuestas/reddit_respuestas.md",
+  "propuestas/prueba_titulares.md",
   "propuestas/resumen_diario_email.md",
-  "propuestas/tiktok_guiones.md",
-  "propuestas/x_hilos_diarios.md"
+  "propuestas/x_hilos_diarios.md",
+  "propuestas/youtube_guiones.md"
  ],
  "ia": {
   "claves_disponibles": 1,
-  "_groq": 6
+  "_groq": 1
  }
 }

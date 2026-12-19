@@ -1,14 +1,14 @@
 {
- "resumen": "36 páginas escritas/actualizadas (17 activos × 2 idiomas + hubs) con el cierre del 2026-12-17",
+ "resumen": "32 páginas escritas/actualizadas (15 activos × 2 idiomas + hubs) con el cierre del 2026-12-18",
  "metricas": {
-  "activos": 17,
-  "paginas": 36
+  "activos": 15,
+  "paginas": 32
  },
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 3.5,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "paginas_cripto",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal, Jefa de SEO"
 }
