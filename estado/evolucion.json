@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Vector · Nexus Terminal",
  "estado": "ok",
  "resumen": "10 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -8,7 +8,7 @@
   {
    "unidad": "alt_imagenes",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -18,7 +18,7 @@
   {
    "unidad": "calibracion_pronosticos",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -28,7 +28,7 @@
   {
    "unidad": "cobertura_legal",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -38,7 +38,7 @@
   {
    "unidad": "uptime_urls",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Fiabilidad y coste",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -108,14 +108,14 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 74,
+  "SEO y páginas nuevas": 75,
   "Ventas y conversión": 60,
   "Captación por email": 39,
   "Redes sociales": 32,
   "Marketplaces y afiliados": 19,
   "Comunidad y soporte": 36,
-  "Datos y producto": 83,
-  "Calidad y cumplimiento": 54,
+  "Datos y producto": 82,
+  "Calidad y cumplimiento": 55,
   "Fiabilidad y coste": 229,
   "Analítica y competencia": 18,
   "Retención y recuperación": 9,

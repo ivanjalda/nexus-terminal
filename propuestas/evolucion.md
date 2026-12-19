@@ -1,14 +1,14 @@
-# Evolución del equipo de motores · 2026-12-18
+# Evolución del equipo de motores · 2026-12-19
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Vector · Nexus Terminal
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **alt_imagenes** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **calibracion_pronosticos** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cobertura_legal** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **uptime_urls** (motor, 69/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **alt_imagenes** (motor, 68/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **calibracion_pronosticos** (motor, 68/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cobertura_legal** (motor, 68/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **uptime_urls** (motor, 68/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **ancho_pantalla_completa** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **auditoria_enlaces_afiliados** (motor, 69/100, área: Marketplaces y afiliados). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **consistencia_barra** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
