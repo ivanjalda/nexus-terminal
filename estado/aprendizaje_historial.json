@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -2701,7 +2701,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 1.8,
-    "a": 1,
+    "a": 0,
     "h": "b18f3cfc4c",
     "v": 1,
     "r": "Boletín semanal redactado"
@@ -2950,7 +2950,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 0.0,
-    "a": 2,
+    "a": 1,
     "h": "2f05d8e4c2",
     "v": 0,
     "r": "10 peores señales analizadas: RSI medio 43.4, fuerza media -14.9"
@@ -3337,7 +3337,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "7644fc118d",
     "v": 1,
     "r": "Resumen diario del 2026-12-18 preparado para aprobar (correo y Telegram)"
@@ -4411,7 +4411,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 1.3,
-    "a": 1,
+    "a": 0,
     "h": "657209d084",
     "v": 1,
     "r": "Hilo diario preparado"
@@ -4449,7 +4449,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 1.6,
-    "a": 1,
+    "a": 0,
     "h": "e36173511c",
     "v": 1,
     "r": "Guion de YouTube: Cómo medimos nuestras señales en público (y por qué)"
@@ -6255,7 +6255,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 0.1,
-    "a": 1,
+    "a": 0,
     "h": "a606d55e40",
     "v": 1,
     "r": "Planes coherentes en ES/EN (5 ventajas Gratis, 4 Pro; 1 pendientes de activar, avisadas)"
@@ -7298,7 +7298,7 @@
     "f": "2026-12-19",
     "e": "ok",
     "s": 0.1,
-    "a": 2,
+    "a": 1,
     "h": "0936d729a2",
     "v": 1,
     "r": "4 pruebas de título preparadas esta semana"

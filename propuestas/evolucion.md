@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-19
+# Evolución del equipo de motores · 2026-12-20
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Vector · Nexus Terminal
 
