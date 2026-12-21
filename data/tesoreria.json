@@ -10,29 +10,29 @@
    "data/signals_mundo.json"
   ]
  },
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "valor_cartera_usd": 6267.08,
  "beneficio_total_usd": -3732.92,
  "beneficio_total_pct": -37.33,
  "perdida_maxima_pct": -42.9,
  "total": {
-  "operaciones_cerradas": 3039,
-  "operaciones_abiertas": 373,
+  "operaciones_cerradas": 3040,
+  "operaciones_abiertas": 372,
   "aciertos_pct": 48.5,
-  "beneficio_cerradas_usd": -2464.53,
-  "beneficio_abiertas_usd": -1268.39,
+  "beneficio_cerradas_usd": -2464.63,
+  "beneficio_abiertas_usd": -1268.29,
   "beneficio_medio_por_operacion_pct": -0.81,
   "mejor_operacion_pct": 91.92,
   "peor_operacion_pct": -554.39
  },
  "por_mercado": {
   "crypto": {
-   "operaciones_cerradas": 67,
-   "operaciones_abiertas": 2,
-   "aciertos_pct": 53.7,
-   "beneficio_cerradas_usd": 192.17,
-   "beneficio_abiertas_usd": -0.19,
-   "beneficio_medio_por_operacion_pct": 2.87,
+   "operaciones_cerradas": 68,
+   "operaciones_abiertas": 1,
+   "aciertos_pct": 52.9,
+   "beneficio_cerradas_usd": 192.07,
+   "beneficio_abiertas_usd": -0.09,
+   "beneficio_medio_por_operacion_pct": 2.82,
    "mejor_operacion_pct": 16.54,
    "peor_operacion_pct": -8.94
   },
@@ -113,17 +113,17 @@
    "operaciones_abiertas": 152,
    "aciertos_pct": 43.9,
    "beneficio_cerradas_usd": -2087.42,
-   "beneficio_abiertas_usd": -65.68,
+   "beneficio_abiertas_usd": -65.67,
    "beneficio_medio_por_operacion_pct": -1.53,
    "mejor_operacion_pct": 51.61,
    "peor_operacion_pct": -57.94
   },
   "short": {
-   "operaciones_cerradas": 1678,
-   "operaciones_abiertas": 221,
-   "aciertos_pct": 52.3,
-   "beneficio_cerradas_usd": -377.11,
-   "beneficio_abiertas_usd": -1202.71,
+   "operaciones_cerradas": 1679,
+   "operaciones_abiertas": 220,
+   "aciertos_pct": 52.2,
+   "beneficio_cerradas_usd": -377.21,
+   "beneficio_abiertas_usd": -1202.62,
    "beneficio_medio_por_operacion_pct": -0.22,
    "mejor_operacion_pct": 91.92,
    "peor_operacion_pct": -554.39
@@ -213,6 +213,12 @@
    "valor_usd": 6267.08,
    "aciertos_pct": 48.5,
    "cerradas": 3039
+  },
+  {
+   "fecha": "2026-12-21",
+   "valor_usd": 6267.08,
+   "aciertos_pct": 48.5,
+   "cerradas": 3040
   }
  ],
  "curva_realizada": [
@@ -445,7 +451,11 @@
    "valor_usd": 7535.47
   },
   {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-19",
+   "valor_usd": 7535.37
+  },
+  {
+   "fecha": "2026-12-21",
    "valor_usd": 6267.08
   }
  ]
